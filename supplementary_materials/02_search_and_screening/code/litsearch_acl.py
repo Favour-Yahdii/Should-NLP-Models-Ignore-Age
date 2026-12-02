@@ -28,11 +28,8 @@ metadata-only (fast, a few MB of JSON). PDF downloading is opt-in and,
 by default, requires a --title-filter regex so you don't accidentally
 kick off a 50,000-file download.
 
-I was not able to test this against the live site: aclanthology.org is
-not in this sandbox's allowed network domains. The volume/event page
-scraping logic is based on directly-fetched real ACL Anthology HTML, but
-please run --discover-only first and sanity check the output before
-committing to a full run.
+The volume/event page scraping logic is based on directly-fetched real ACL Anthology HTML, but
+please run --discover-only first and sanity check the output before committing to a full run.
 
 Usage:
     pip install requests beautifulsoup4 tqdm
