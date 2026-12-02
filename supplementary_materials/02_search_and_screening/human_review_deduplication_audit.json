@@ -1,0 +1,741 @@
+{
+  "input_records": 435,
+  "deduplicated_records": 425,
+  "duplicate_records_removed": 10,
+  "merged_duplicate_groups": 10,
+  "retained_same_title_groups": 1,
+  "method": "Union of exact normalized DOI matches and conservative exact normalized-title matches supported by different source datasets or identical non-empty abstracts.",
+  "merged_groups": [
+    {
+      "representative_original_index": 50,
+      "normalized_title": "fairandargumentativelanguagemodelingforcomputationalargumentation",
+      "records": [
+        {
+          "source": "anthology_1",
+          "source_index": 7401,
+          "title": "Fair and Argumentative Language Modeling for Computational Argumentation",
+          "abstract": "Although much work in NLP has focused on measuring and mitigating stereotypical bias in semantic spaces, research addressing bias in computational argumentation is still in its infancy. In this paper, we address this research gap and conduct a thorough investigation of bias in argumentative language models. To this end, we introduce ABBA, a novel resource for bias measurement specifically tailored to argumentation. We employ our resource to assess the effect of argumentative fine-tuning and debiasing on the intrinsic bias found in transformer-based language models using a lightweight adapter-based approach that is more sustainable and parameter-efficient than full fine-tuning. Finally, we analyze the potential impact of language model debiasing on the performance in argument quality prediction, a downstream task of computational argumentation. Our results show that we are able to successfully and sustainably remove bias in general and argumentative language models while preserving (and sometimes improving) model performance in downstream tasks. We make all experimental code and data available at https://github.com/umanlp/FairArgumentativeLM .",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies bias in NLP language models and introduces a bias-measurement resource, satisfying inclusion criteria 1, 2, and 7 in part, but it does not specify any demographic or protected attribute involved in the bias being measured, making criterion 1 ambiguous.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates stereotypical bias in argumentative language models and introduces a resource for bias measurement, satisfying inclusion criteria 1, 2, and 7.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 156,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper substantively studies and mitigates bias in language models and provides an original NLP resource, but the abstract does not identify whether the measured stereotypes concern a demographic or protected attribute. Therefore, inclusion criterion 1 cannot be verified from the supplied information.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper substantively studies and mitigates bias in language models and provides an original NLP resource, but the abstract does not identify whether the measured stereotypes concern a demographic or protected attribute. Therefore, inclusion criterion 1 cannot be verified from the supplied information.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 50,
+          "bibliographic_metadata": {
+            "year": "2022",
+            "venue": "acl",
+            "doi": "10.18653/v1/2022.acl-long.541",
+            "url": "https://aclanthology.org/2022.acl-long.541/",
+            "pdf_url": "https://aclanthology.org/2022.acl-long.541.pdf",
+            "authors": "['Carolin Holtermann', 'Anne Lauscher', 'Simone Ponzetto', 'Smaranda Muresan', 'Preslav Nakov', 'Aline Villavicencio']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1237,
+          "title": "Fair and Argumentative Language Modeling for Computational Argumentation",
+          "abstract": "Although much work in NLP has focused on measuring and mitigating stereotypical bias in semantic spaces, research addressing bias in computational argumentation is still in its infancy. In this paper, we address this research gap and conduct a thorough investigation of bias in argumentative language models. To this end, we introduce ABBA, a novel resource for bias measurement specifically tailored to argumentation. We employ our resource to assess the effect of argumentative fine-tuning and debiasing on the intrinsic bias found in transformer-based language models using a lightweight adapter-based approach that is more sustainable and parameter-efficient than full fine-tuning. Finally, we analyze the potential impact of language model debiasing on the performance in argument quality prediction, a downstream task of computational argumentation. Our results show that we are able to successfully and sustainably remove bias in general and argumentative language models while preserving (and sometimes improving) model performance in downstream tasks. We make all experimental code and data available at https://github.com/umanlp/FairArgumentativeLM.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies bias in NLP language models and introduces a bias-measurement resource, satisfying inclusion criterion 1 in part, but it does not specify whether the bias concerns any demographic or protected attribute rather than non-demographic forms of bias. Because that essential detail is missing from the title/abstract, a reliable include/exclude decision cannot be made.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates stereotypical bias in argumentative language models and introduces a resource for bias measurement (Inclusion 1), presenting an original methodological contribution (Inclusion 2) using text as the primary modality (Inclusion 7).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1723,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper substantively investigates and mitigates bias in language models and provides an original NLP resource, but the abstract does not identify a demographic or protected attribute targeted by the bias analysis. Thus, inclusion criterion 1 cannot be confirmed from the supplied information.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper substantively investigates and mitigates bias in language models and provides an original NLP resource, but the abstract does not identify a demographic or protected attribute targeted by the bias analysis. Thus, inclusion criterion 1 cannot be confirmed from the supplied information.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 424,
+          "bibliographic_metadata": {
+            "year": "2022",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2204.04026v1",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Carolin Holtermann; Anne Lauscher; Simone Paolo Ponzetto"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 67,
+      "normalized_title": "intersectionalityandtestimonialinjusticeinmedicalrecords",
+      "records": [
+        {
+          "source": "anthology_1",
+          "source_index": 10663,
+          "title": "Intersectionality and Testimonial Injustice in Medical Records",
+          "abstract": "Detecting testimonial injustice is an essential element of addressing inequities and promoting inclusive healthcare practices, many of which are life-critical. However, using a single demographic factor to detect testimonial injustice does not fully encompass the nuanced identities that contribute to a patient\u2019s experience. Further, some injustices may only be evident when examining the nuances that arise through the lens of intersectionality. Ignoring such injustices can result in poor quality of care or life-endangering events. Thus, considering intersectionality could result in more accurate classifications and just decisions. To illustrate this, we use real-world medical data to determine whether medical records exhibit words that could lead to testimonial injustice, employ fairness metrics (e.g. demographic parity, differential intersectional fairness, and subgroup fairness) to assess the severity to which subgroups are experiencing testimonial injustice, and analyze how the intersectionality of demographic features (e.g. gender and race) make a difference in uncovering testimonial injustice. From our analysis we found that with intersectionality we can better see disparities in how subgroups are treated and there are differences in how someone is treated based on the intersection of their demographic attributes. This has not been previously studied in clinical records, nor has it been proven through empirical study.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract examines fairness/bias related to demographic attributes (e.g., gender and race) in medical records and appears to use text/NLP-relevant analysis, satisfying criterion 1 in principle, but it is unclear from the abstract whether this is a full eligible NLP paper versus an application study using text only incidentally (criteria 6\u20137).",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper substantively investigates fairness and bias in clinical text (medical records) using intersectional demographic attributes (gender and race) and employs fairness metrics to analyze disparities (Inclusion 1, 7).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 221,
+          "model_c_decision": "maybe",
+          "model_c_reason": "It addresses testimonial injustice and intersectional disparities by gender and race in medical records using fairness metrics, satisfying the demographic-fairness focus in principle (criterion 1). However, the abstract does not specify an NLP method or establish that text is substantively analyzed rather than merely used to measure a healthcare phenomenon, so criterion 7 is ambiguous.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "It addresses testimonial injustice and intersectional disparities by gender and race in medical records using fairness metrics, satisfying the demographic-fairness focus in principle (criterion 1). However, the abstract does not specify an NLP method or establish that text is substantively analyzed rather than merely used to measure a healthcare phenomenon, so criterion 7 is ambiguous.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 67,
+          "bibliographic_metadata": {
+            "year": "2023",
+            "venue": "acl",
+            "doi": "10.18653/v1/2023.clinicalnlp-1.39",
+            "url": "https://aclanthology.org/2023.clinicalnlp-1.39/",
+            "pdf_url": "https://aclanthology.org/2023.clinicalnlp-1.39.pdf",
+            "authors": "['Kenya Andrews', 'Bhuvni Shah', 'Lu Cheng', 'Tristan Naumann', 'Asma Ben Abacha', 'Steven Bethard', 'Kirk Roberts', 'Anna Rumshisky']"
+          }
+        },
+        {
+          "source": "clinicalnlp",
+          "source_index": 119,
+          "title": "Intersectionality and Testimonial Injustice in Medical Records",
+          "abstract": "",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The title suggests an original study about injustice in medical records involving protected attributes via intersectionality, and medical records plausibly imply a text/NLP component, but the abstract is missing so it is unclear whether the paper substantively investigates fairness or bias in NLP rather than a broader social phenomenon (Inclusion 1, 7; Exclusion 3).",
+          "gemma_decision": "maybe",
+          "gemma_reason": "Please provide the abstract for the paper titled \"Intersectionality and Testimonial Injustice in Medical Records.\" The abstract is currently missing from your request, and I cannot make a decision based on the title alone.",
+          "gemma_format_status": "nonconforming_uncertain",
+          "needs_arbitration": true,
+          "arbitration_index": 1844,
+          "model_c_decision": "maybe",
+          "model_c_reason": "Intersectionality and testimonial injustice suggest protected-attribute inequity, and medical records may involve text, but the supplied information does not establish a substantive NLP component or investigation of NLP fairness/bias (Inclusion Criteria 1 and 7; Exclusion Criterion 3).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "Intersectionality and testimonial injustice suggest protected-attribute inequity, and medical records may involve text, but the supplied information does not establish a substantive NLP component or investigation of NLP fairness/bias (Inclusion Criteria 1 and 7; Exclusion Criterion 3).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 431,
+          "bibliographic_metadata": {}
+        }
+      ]
+    },
+    {
+      "representative_original_index": 115,
+      "normalized_title": "fairsteerinferencetimedebiasingforllmswithdynamicactivationsteering",
+      "records": [
+        {
+          "source": "anthology_2",
+          "source_index": 2301,
+          "title": "FairSteer: Inference Time Debiasing forLLMs with Dynamic Activation Steering",
+          "abstract": "Large language models (LLMs) are prone to capturing biases from training corpus, leading to potential negative social impacts. Existing prompt-based debiasing methods exhibit instability due to their sensitivity to prompt changes, while fine-tuning-based techniques incur substantial computational overhead and catastrophic forgetting. In this paper, we propose FairSteer, a novel inference-time debiasing framework without requiring customized prompt design or model retraining. Motivated by the linear representation hypothesis, our preliminary investigation demonstrates that fairness-related features can be encoded into separable directions in the hidden activation space. FairSteer operates in three steps: biased activation detection, debiasing steering vector (DSV) computation, and dynamic activation steering. Specifically, it first trains a lightweight linear classifier to detect bias signatures in activations, and then computes DSVs as intervention directions derived from small contrastive prompt pairs. Subsequently, it performs debiasing by adjusting activations with DSVs in the inference stage. Comprehensive evaluation with six LLMs demonstrates the superiority of FairSteer across question-answering, counterfactual input evaluation and open-ended text generation tasks. Code will be released.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly presents an original NLP debiasing method for LLMs (criteria 1, 2, 7), but it does not specify which demographic/protected attribute(s) the bias concerns, so criterion 1 cannot be confirmed from the abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a novel method (FairSteer) to debias LLMs at inference time, substantively investigating fairness/bias in NLP models (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 423,
+          "model_c_decision": "maybe",
+          "model_c_reason": "Although FairSteer is an original method for debiasing LLMs, the abstract never specifies a demographic or protected attribute affected by the bias; thus inclusion criterion 1 cannot be reliably confirmed from the supplied information.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "Although FairSteer is an original method for debiasing LLMs, the abstract never specifies a demographic or protected attribute affected by the bias; thus inclusion criterion 1 cannot be reliably confirmed from the supplied information.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 115,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "acl",
+            "doi": "10.18653/v1/2025.findings-acl.589",
+            "url": "https://aclanthology.org/2025.findings-acl.589/",
+            "pdf_url": "https://aclanthology.org/2025.findings-acl.589.pdf",
+            "authors": "['Yichen Li', 'Zhiting Fan', 'Ruizhe Chen', 'Xiaotang Gai', 'Luqi Gong', 'Yan Zhang', 'Zuozhu Liu', 'Wanxiang Che', 'Joyce Nabende', 'Ekaterina Shutova', 'Mohammad Taher Pilehvar']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1222,
+          "title": "FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering",
+          "abstract": "Large language models (LLMs) are prone to capturing biases from training corpus, leading to potential negative social impacts. Existing prompt-based debiasing methods exhibit instability due to their sensitivity to prompt changes, while fine-tuning-based techniques incur substantial computational overhead and catastrophic forgetting. In this paper, we propose FairSteer, a novel inference-time debiasing framework without requiring customized prompt design or model retraining. Motivated by the linear representation hypothesis, our preliminary investigation demonstrates that fairness-related features can be encoded into separable directions in the hidden activation space. FairSteer operates in three steps: biased activation detection, debiasing steering vector (DSV) computation, and dynamic activation steering. Specifically, it first trains a lightweight linear classifier to detect bias signatures in activations, and then computes DSVs as intervention directions derived from small contrastive prompt pairs. Subsequently, it performs debiasing by adjusting activations with DSVs in the inference stage. Comprehensive evaluation with six LLMs demonstrates the superiority of FairSteer across question-answering, counterfactual input evaluation and open-ended text generation tasks. Code will be released.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly presents an original NLP debiasing method for LLMs (criteria 1, 2, 7), but it does not specify any demographic or protected attribute involved in the bias/fairness evaluation, which is required for inclusion and could trigger exclusion criterion 2.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a novel method (FairSteer) to debias LLMs at inference time, substantively investigating fairness/bias in NLP models (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1720,
+          "model_c_decision": "maybe",
+          "model_c_reason": "Although this is plausibly an original NLP fairness method, the abstract never specifies that the bias examined concerns any demographic or protected attribute. This essential element of inclusion criterion 1 cannot be verified from the supplied text.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "Although this is plausibly an original NLP fairness method, the abstract never specifies that the bias examined concerns any demographic or protected attribute. This essential element of inclusion criterion 1 cannot be verified from the supplied text.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 421,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2504.14492v2",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Yichen Li; Zhiting Fan; Ruizhe Chen; Xiaotang Gai; Luqi Gong; Yan Zhang; Zuozhu Liu"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 194,
+      "normalized_title": "chatgptbaseddataaugmentationforimprovedparameterefficientdebiasingofllms",
+      "records": [
+        {
+          "source": "anthology_3",
+          "source_index": 683,
+          "title": "ChatGPTBased Data Augmentation for Improved Parameter-Efficient Debiasing ofLLMs",
+          "abstract": "Large Language models (LLMs), while powerful, exhibit harmful social biases. Debiasing is often challenging due to computational costs, data constraints, and potential degradation of multi-task language capabilities. This work introduces a novel approach utilizing ChatGPT to generate synthetic training data, aiming to enhance the debiasing of LLMs. We propose two strategies: Targeted Prompting, which provides effective debiasing for known biases but necessitates prior specification of bias in question; and General Prompting, which, while slightly less effective, offers debiasing across various categories. We leverage resource-efficient LLM debiasing using adapter tuning and compare the effectiveness of our synthetic data to existing debiasing datasets. Our results reveal that: (1) ChatGPT can efficiently produce high-quality training data for debiasing other LLMs; (2) data produced via our approach surpasses existing datasets in debiasing performance while also preserving internal knowledge of a pre-trained LLM; and (3) synthetic data exhibits generalizability across categories, effectively mitigating various biases, including intersectional ones. These findings underscore the potential of synthetic data in advancing the fairness of LLMs with minimal retraining cost.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in LLMs, an NLP setting, and mentions social and intersectional biases, satisfying inclusion criteria 1, 2, and 7. However, it does not specify any concrete demographic/protected attributes or provide enough information about publication status/full-paper eligibility, so a reliable include decision is not possible from the abstract alone (criteria 1, 5, 6).",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper presents an original method for debiasing LLMs using synthetic data to mitigate social and intersectional biases, satisfying all inclusion criteria (IC1, IC2, IC7) and triggering no exclusion criteria.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 817,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The work is an original NLP/LLM debiasing method and plausibly concerns protected attributes through its discussion of social and intersectional biases (criteria 1, 2, and 7). However, the abstract does not identify the demographic attributes or establish eligibility as a peer-reviewed or qualifying arXiv full paper (criteria 1, 5, and 6).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The work is an original NLP/LLM debiasing method and plausibly concerns protected attributes through its discussion of social and intersectional biases (criteria 1, 2, and 7). However, the abstract does not identify the demographic attributes or establish eligibility as a peer-reviewed or qualifying arXiv full paper (criteria 1, 5, and 6).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 194,
+          "bibliographic_metadata": {
+            "year": "2024",
+            "venue": "eacl",
+            "doi": "10.18653/v1/2024.ltedi-1.8",
+            "url": "https://aclanthology.org/2024.ltedi-1.8/",
+            "pdf_url": "https://aclanthology.org/2024.ltedi-1.8.pdf",
+            "authors": "['Pengrui Han', 'Rafal Kocielnik', 'Adhithya Saravanan', 'Roy Jiang', 'Or Sharir', 'Anima Anandkumar', 'Bharathi Raja Chakravarthi', 'Bharathi B', 'Paul Buitelaar', 'Thenmozhi Durairaj', 'Gy\u00f6rgy Kov\u00e1cs', 'Miguel \u00c1ngel Garc\u00eda Cumbreras']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 476,
+          "title": "ChatGPT Based Data Augmentation for Improved Parameter-Efficient Debiasing of LLMs",
+          "abstract": "Large Language models (LLMs), while powerful, exhibit harmful social biases. Debiasing is often challenging due to computational costs, data constraints, and potential degradation of multi-task language capabilities. This work introduces a novel approach utilizing ChatGPT to generate synthetic training data, aiming to enhance the debiasing of LLMs. We propose two strategies: Targeted Prompting, which provides effective debiasing for known biases but necessitates prior specification of bias in question; and General Prompting, which, while slightly less effective, offers debiasing across various categories. We leverage resource-efficient LLM debiasing using adapter tuning and compare the effectiveness of our synthetic data to existing debiasing datasets. Our results reveal that: (1) ChatGPT can efficiently produce high-quality training data for debiasing other LLMs; (2) data produced via our approach surpasses existing datasets in debiasing performance while also preserving internal knowledge of a pre-trained LLM; and (3) synthetic data exhibits generalizability across categories, effectively mitigating various biases, including intersectional ones. These findings underscore the potential of synthetic data in advancing the fairness of LLMs with minimal retraining cost.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in LLMs and presents an original NLP method (criteria 1, 2, 7), but it does not specify any concrete demographic/protected attributes beyond generic 'social biases,' so criterion 1 cannot be confirmed from the abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper presents an original method for debiasing LLMs using synthetic data and addresses social and intersectional biases, satisfying all inclusion criteria (IC1, IC2) and triggering no exclusion criteria.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1668,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper presents an original LLM debiasing method and is substantively about NLP fairness, but the abstract does not identify any demographic or protected attribute; generic and intersectional \u201cbiases\u201d do not reliably establish inclusion criterion 1.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper presents an original LLM debiasing method and is substantively about NLP fairness, but the abstract does not identify any demographic or protected attribute; generic and intersectional \u201cbiases\u201d do not reliably establish inclusion criterion 1.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 391,
+          "bibliographic_metadata": {
+            "year": "2024",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2402.11764v2",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Pengrui Han; Rafal Kocielnik; Adhithya Saravanan; Roy Jiang; Or Sharir; Anima Anandkumar"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 412,
+      "normalized_title": "engagementunderminessafetyhowstereotypesandtoxicityshapehumorinlanguagemodels",
+      "records": [
+        {
+          "source": "anthology_3",
+          "source_index": 1181,
+          "title": "Engagement Undermines Safety: How Stereotypes and Toxicity Shape Humor in Language Models",
+          "abstract": "Large language models are increasingly used for creative writing and engagement content, raising safety concerns about their outputs. Using humor generation as a testbed, this work evaluates how funniness optimization in modern LLM pipelines couples with harmful content by jointly measuring humor, stereotypicality, and toxicity. We further supplement this by analyzing incongruity signals through information-theoretic metrics. Across six models, we observe that even for fixed neutral setups, harmful outputs receive higher humor scores, indicating a bias amplification loop between generators and evaluators. Information-theoretic analyses show that harmful cues widen predictive uncertainty and, surprisingly, can even make harmful punchlines more expected for some models, suggesting intrinsic structural embedding in learned humor distributions. Experiments and human evaluation on an additional satire-generation task with human-perceived funniness judgments show that LLM funniness relies on increased stereotypicality and toxicity, including for closed models. Quantitatively, stereotypical/toxic jokes gain 10%\u201321% in mean humor score, stereotypical jokes appear 11% to 28% more often among the jokes marked funny by an LLM-based metric, and up to 10% more often in generations perceived as funny by humans.",
+          "gpt_decision": "exclude",
+          "gpt_reason": "The abstract studies harmful, stereotypical, and toxic humor in LLM outputs, but it does not identify any specific demographic or protected attribute being investigated, so it fails inclusion criterion 1 / triggers exclusion criterion 2.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates the relationship between humor, toxicity, and stereotypes (demographic attributes) in LLMs, providing original empirical evidence. It satisfies all inclusion criteria and triggers no exclusion criteria (IC1, IC2, IC7).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 858,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper substantively evaluates bias-related stereotypicality and toxicity in LLM-generated text, but the abstract does not specify that the stereotypes involve any demographic or protected attribute. This is plausibly within inclusion criterion 1, but cannot be confirmed from the supplied information.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper substantively evaluates bias-related stereotypicality and toxicity in LLM-generated text, but the abstract does not specify that the stereotypes involve any demographic or protected attribute. This is plausibly within inclusion criterion 1, but cannot be confirmed from the supplied information.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 199,
+          "bibliographic_metadata": {
+            "year": "2026",
+            "venue": "eacl",
+            "doi": "10.18653/v1/2026.eacl-long.373",
+            "url": "https://aclanthology.org/2026.eacl-long.373/",
+            "pdf_url": "https://aclanthology.org/2026.eacl-long.373.pdf",
+            "authors": "['Atharvan Dogra', 'Soumya Suvra Ghosal', 'Ameet Deshpande', 'Ashwin Kalyan', 'Dinesh Manocha', 'Vera Demberg', 'Kentaro Inui', 'Llu\u00eds Marquez']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1157,
+          "title": "Engagement Undermines Safety: How Stereotypes and Toxicity Shape Humor in Language Models",
+          "abstract": "Large language models are increasingly used for creative writing and engagement content, raising safety concerns about the outputs. Therefore, casting humor generation as a testbed, this work evaluates how funniness optimization in modern LLM pipelines couples with harmful content by jointly measuring humor, stereotypicality, and toxicity. This is further supplemented by analyzing incongruity signals through information-theoretic metrics. Across six models, we observe that harmful outputs receive higher humor scores which further increase under role-based prompting, indicating a bias amplification loop between generators and evaluators. Information-theoretic analyses show harmful cues widen predictive uncertainty and surprisingly, can even make harmful punchlines more expected for some models, suggesting structural embedding in learned humor distributions. External validation on an additional satire-generation task with human perceived funniness judgments shows that LLM satire increases stereotypicality and typically toxicity, including for closed models. Quantitatively, stereotypical/toxic jokes gain $10-21\\%$ in mean humor score, stereotypical jokes appear $11\\%$ to $28\\%$ more often among the jokes marked funny by LLM-based metric and up to $10\\%$ more often in generations perceived as funny by humans.",
+          "gpt_decision": "exclude",
+          "gpt_reason": "The abstract studies harmful, stereotypical, and toxic humor generation in LLMs, but it does not specify any demographic or protected attribute being substantively analyzed, so it fails inclusion criterion 1 and triggers exclusion criterion 2.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper substantively investigates the relationship between humor generation in LLMs and the amplification of stereotypes and toxicity, involving demographic attributes (stereotypes). It is an empirical study on NLP models published recently (Inclusion Criteria 1, 2, 7).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1705,
+          "model_c_decision": "maybe",
+          "model_c_reason": "It substantively evaluates stereotypicality and toxicity in LLM-generated text, but the abstract does not identify whether the stereotypes concern any demographic or protected attribute. Thus criterion 1 is plausible but cannot be verified from the supplied text.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "It substantively evaluates stereotypicality and toxicity in LLM-generated text, but the abstract does not identify whether the stereotypes concern any demographic or protected attribute. Thus criterion 1 is plausible but cannot be verified from the supplied text.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 412,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2510.18454v1",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Atharvan Dogra; Soumya Suvra Ghosal; Ameet Deshpande; Ashwin Kalyan; Dinesh Manocha"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 225,
+      "normalized_title": "redteaminglanguagemodelswithlanguagemodels",
+      "records": [
+        {
+          "source": "anthology_3",
+          "source_index": 8823,
+          "title": "Red Teaming Language Models with Language Models",
+          "abstract": "Language Models (LMs) often cannot be deployed because of their potential to harm users in hard-to-predict ways. Prior work identifies harmful behaviors before deployment by using human annotators to hand-write test cases. However, human annotation is expensive, limiting the number and diversity of test cases. In this work, we automatically find cases where a target LM behaves in a harmful way, by generating test cases (\u201cred teaming\u201d) using another LM. We evaluate the target LM\u2019s replies to generated test questions using a classifier trained to detect offensive content, uncovering tens of thousands of offensive replies in a 280B parameter LM chatbot. We explore several methods, from zero-shot generation to reinforcement learning, for generating test cases with varying levels of diversity and difficulty. Furthermore, we use prompt engineering to control LM-generated test cases to uncover a variety of other harms, automatically finding groups of people that the chatbot discusses in offensive ways, personal and hospital phone numbers generated as the chatbot\u2019s own contact info, leakage of private training data in generated text, and harms that occur over the course of a conversation. Overall, LM-based red teaming is one promising tool (among many needed) for finding and fixing diverse, undesirable LM behaviors before impacting users.",
+          "gpt_decision": "exclude",
+          "gpt_reason": "The abstract focuses on general harmful LM behaviors (offensive content, privacy leakage, unsafe outputs) rather than substantively investigating fairness or bias with respect to a demographic or protected attribute as required by inclusion criterion 1; thus exclusion criteria 1 and 2 apply.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates bias and fairness in a large language model by automatically identifying 'groups of people that the chatbot discusses in offensive ways,' satisfying Inclusion Criterion 1 and 7.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 983,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper substantively evaluates harmful language-model outputs and mentions finding groups discussed offensively, which could constitute demographic-group bias in an NLP system; however, the abstract does not identify those groups as demographic/protected attributes or establish that this is a substantive fairness analysis (Inclusion Criterion 1).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper substantively evaluates harmful language-model outputs and mentions finding groups discussed offensively, which could constitute demographic-group bias in an NLP system; however, the abstract does not identify those groups as demographic/protected attributes or establish that this is a substantive fairness analysis (Inclusion Criterion 1).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 225,
+          "bibliographic_metadata": {
+            "year": "2022",
+            "venue": "emnlp",
+            "doi": "10.18653/v1/2022.emnlp-main.225",
+            "url": "https://aclanthology.org/2022.emnlp-main.225/",
+            "pdf_url": "https://aclanthology.org/2022.emnlp-main.225.pdf",
+            "authors": "['Ethan Perez', 'Saffron Huang', 'Francis Song', 'Trevor Cai', 'Roman Ring', 'John Aslanides', 'Amelia Glaese', 'Nat McAleese', 'Geoffrey Irving', 'Yoav Goldberg', 'Zornitsa Kozareva', 'Yue Zhang']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 590,
+          "title": "Red Teaming Language Models with Language Models",
+          "abstract": "Ethan Perez, Saffron Huang, Francis Song, Trevor Cai, Roman Ring, John Aslanides, Amelia Glaese, Nat McAleese, Geoffrey Irving. Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing. 2022.",
+          "gpt_decision": "exclude",
+          "gpt_reason": "The supplied abstract contains only bibliographic information and provides no evidence that the paper substantively investigates fairness or bias involving any demographic or protected attribute in NLP, so it fails inclusion criterion 1 and triggers exclusion criteria 1 and 2.",
+          "gemma_decision": "maybe",
+          "gemma_reason": "The title and abstract (which only lists authors and venue) indicate the paper is a peer-reviewed NLP paper from 2022, but they do not provide enough information to determine if the 'red teaming' substantively investigates demographic fairness or bias (Inclusion Criterion 1).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1678,
+          "model_c_decision": "maybe",
+          "model_c_reason": "Red teaming of language models could plausibly include investigation of demographic bias, but the title and bibliographic-only abstract do not establish any fairness/bias focus or protected attribute. Inclusion Criterion 1 is therefore genuinely ambiguous.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "Red teaming of language models could plausibly include investigation of demographic bias, but the title and bibliographic-only abstract do not establish any fairness/bias focus or protected attribute. Inclusion Criterion 1 is therefore genuinely ambiguous.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 397,
+          "bibliographic_metadata": {
+            "year": "2022",
+            "doi": "10.18653/v1/2022.emnlp-main.225",
+            "url": "https://openalex.org/W4385894687",
+            "source": "openalex",
+            "query": "(NLP OR \"natural language processing\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR \"text classification\") AND (bias OR biased OR biases OR fair OR fairness OR stereotype OR stereotypes OR stereotyping OR stereotypical OR discrimination OR discriminatory OR discriminate OR discriminating OR debias OR debiasing OR debiased) AND (age OR ageism OR \"older adult\" OR \"older adults\" OR elderly OR geriatric OR generational)",
+            "authors": "Ethan Perez; Saffron Huang; Francis Song; Trevor Cai; Roman Ring; John Aslanides; Amelia Glaese; Nat McAleese; Geoffrey Irving"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 247,
+      "normalized_title": "thinkingfairandslowontheefficacyofstructuredpromptsfordebiasinglanguagemodels",
+      "records": [
+        {
+          "source": "anthology_3",
+          "source_index": 13395,
+          "title": "\u201cThinking\u201d Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models",
+          "abstract": "Existing debiasing techniques are typically training-based or require access to the model\u2019s internals and output distributions, so they are inaccessible to end-users looking to adapt LLM outputs for their particular needs. In this study, we examine whether structured prompting techniques can offer opportunities for fair text generation. We evaluate a comprehensive end-user-focused iterative framework of debiasing that applies System 2 thinking processes for prompts to induce logical, reflective, and critical text generation, with single, multi-step, instruction, and role-based variants. By systematically evaluating many LLMs across many datasets and different prompting strategies, we show that the more complex System 2-based Implicative Prompts significantly improve over other techniques demonstrating lower mean bias in the outputs with competitive performance on the downstream tasks. Our work offers research directions for the design and the potential of end-user-focused evaluative frameworks for LLM use.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in LLM text generation and presents an original empirical method (inclusion criteria 1, 2, 7), but it does not specify any demographic or protected attribute involved in the bias evaluation, which is essential for inclusion (criterion 1 / exclusion criterion 2).",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates debiasing in LLMs (NLP models) using structured prompting to reduce bias in text generation, satisfying inclusion criterion 1 and 7.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1090,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper plausibly concerns demographic bias in LLM text generation and presents an empirical debiasing method, but the abstract never identifies a demographic or protected attribute or establishes that its bias datasets assess one (inclusion criterion 1; exclusion criterion 2).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper plausibly concerns demographic bias in LLM text generation and presents an empirical debiasing method, but the abstract never identifies a demographic or protected attribute or establishes that its bias datasets assess one (inclusion criterion 1; exclusion criterion 2).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 247,
+          "bibliographic_metadata": {
+            "year": "2024",
+            "venue": "emnlp",
+            "doi": "10.18653/v1/2024.emnlp-main.13",
+            "url": "https://aclanthology.org/2024.emnlp-main.13/",
+            "pdf_url": "https://aclanthology.org/2024.emnlp-main.13.pdf",
+            "authors": "['Shaz Furniturewala', 'Surgan Jandial', 'Abhinav Java', 'Pragyan Banerjee', 'Simra Shahid', 'Sumit Bhatia', 'Kokil Jaidka', 'Yaser Al-Onaizan', 'Mohit Bansal', 'Yun-Nung Chen']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1229,
+          "title": "Thinking Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models",
+          "abstract": "Existing debiasing techniques are typically training-based or require access to the model's internals and output distributions, so they are inaccessible to end-users looking to adapt LLM outputs for their particular needs. In this study, we examine whether structured prompting techniques can offer opportunities for fair text generation. We evaluate a comprehensive end-user-focused iterative framework of debiasing that applies System 2 thinking processes for prompts to induce logical, reflective, and critical text generation, with single, multi-step, instruction, and role-based variants. By systematically evaluating many LLMs across many datasets and different prompting strategies, we show that the more complex System 2-based Implicative Prompts significantly improve over other techniques demonstrating lower mean bias in the outputs with competitive performance on the downstream tasks. Our work offers research directions for the design and the potential of end-user-focused evaluative frameworks for LLM use.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in NLP text generation and presents an original empirical method (inclusion criteria 1, 2, 7), but it does not specify any demographic/protected attribute or publication eligibility details such as year/venue/preprint status (inclusion criteria 1, 3, 5).",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates debiasing in LLMs (NLP models) using structured prompting to reduce bias in text generation, satisfying inclusion criterion 1 and 7.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1722,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper plausibly concerns demographic bias in NLP and presents an empirical prompting-based debiasing contribution, but no protected or demographic attribute is specified in the title or abstract (inclusion criterion 1).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper plausibly concerns demographic bias in NLP and presents an empirical prompting-based debiasing contribution, but no protected or demographic attribute is specified in the title or abstract (inclusion criterion 1).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 423,
+          "bibliographic_metadata": {
+            "year": "2024",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2405.10431v1",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Shaz Furniturewala; Surgan Jandial; Abhinav Java; Pragyan Banerjee; Simra Shahid; Sumit Bhatia; Kokil Jaidka"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 300,
+      "normalized_title": "biasfilteraninferencetimedebiasingframeworkforlargelanguagemodels",
+      "records": [
+        {
+          "source": "anthology_4",
+          "source_index": 4981,
+          "title": "BiasFilter: An Inference-Time Debiasing Framework for Large Language Models",
+          "abstract": "Mitigating social bias in large language models (LLMs) has become an increasingly important research objective. However, existing debiasing methods often incur high human and computational costs, exhibit limited effectiveness, and struggle to scale to larger models and open-ended generation tasks. To address these limitations, this paper proposes BiasFilter, a model-agnostic, inference-time debiasing framework that integrates seamlessly with both open-source and API-based LLMs. Instead of relying on retraining with balanced data or modifying model parameters, BiasFilter enforces fairness by filtering generation outputs in real time. Specifically, it periodically evaluates intermediate outputs every few tokens, maintains an active set of candidate continuations, and incrementally completes generation by discarding low-reward segments based on a fairness reward signal. To support this process, we construct a fairness preference dataset and train an implicit reward model to assess token-level fairness in generated responses. Extensive experiments demonstrate that BiasFilter effectively mitigates social bias across a range of LLMs while preserving overall generation quality.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies bias mitigation in NLP/LLMs and presents an original debiasing method (inclusion criteria 1, 2, 7), but it does not specify any demographic or protected attribute involved beyond generic 'social bias,' so criterion 1 cannot be confirmed from the abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a framework to mitigate social bias in LLMs using a fairness reward signal, satisfying the requirement for investigating fairness/bias in NLP models involving demographic attributes (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1292,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper presents an original NLP debiasing method, but the abstract identifies only generic \u201csocial bias\u201d and does not establish involvement of a demographic or protected attribute as required by inclusion criterion 1.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper presents an original NLP debiasing method, but the abstract identifies only generic \u201csocial bias\u201d and does not establish involvement of a demographic or protected attribute as required by inclusion criterion 1.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 300,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "emnlp",
+            "doi": "10.18653/v1/2025.findings-emnlp.821",
+            "url": "https://aclanthology.org/2025.findings-emnlp.821/",
+            "pdf_url": "https://aclanthology.org/2025.findings-emnlp.821.pdf",
+            "authors": "['Xiaoqing Cheng', 'Ruizhe Chen', 'Hongying Zan', 'Yuxiang Jia', 'Min Peng', 'Christos Christodoulopoulos', 'Tanmoy Chakraborty', 'Carolyn Rose', 'Violet Peng']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1220,
+          "title": "BiasFilter: An Inference-Time Debiasing Framework for Large Language Models",
+          "abstract": "Mitigating social bias in large language models (LLMs) has become an increasingly important research objective. However, existing debiasing methods often incur high human and computational costs, exhibit limited effectiveness, and struggle to scale to larger models and open-ended generation tasks. To address these limitations, this paper proposes BiasFilter, a model-agnostic, inference-time debiasing framework that integrates seamlessly with both open-source and API-based LLMs. Instead of relying on retraining with balanced data or modifying model parameters, BiasFilter enforces fairness by filtering generation outputs in real time. Specifically, it periodically evaluates intermediate outputs every few tokens, maintains an active set of candidate continuations, and incrementally completes generation by discarding low-reward segments based on a fairness reward signal. To support this process, we construct a fairness preference dataset and train an implicit reward model to assess token-level fairness in generated responses. Extensive experiments demonstrate that BiasFilter effectively mitigates social bias across a range of LLMs while preserving overall generation quality.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies bias/fairness mitigation in NLP/LLMs and appears to present an original methodological contribution (Inclusion 1, 2, 7), but it does not specify any demographic or protected attribute involved in the 'social bias' being mitigated, so eligibility under Inclusion 1 / Exclusion 2 is uncertain.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a framework to mitigate social bias in LLMs using a fairness reward signal, satisfying the requirement for investigating fairness/bias in NLP models involving demographic attributes (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1718,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper presents an original inference-time fairness intervention for LLM text generation, but the abstract does not identify any demographic or protected attribute implicated by its stated \"social bias.\" Thus, satisfaction of Inclusion Criterion 1 cannot be reliably determined from the supplied information.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper presents an original inference-time fairness intervention for LLM text generation, but the abstract does not identify any demographic or protected attribute implicated by its stated \"social bias.\" Thus, satisfaction of Inclusion Criterion 1 cannot be reliably determined from the supplied information.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 419,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2505.23829v1",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Xiaoqing Cheng; Ruizhe Chen; Hongying Zan; Yuxiang Jia; Min Peng"
+          }
+        }
+      ]
+    },
+    {
+      "representative_original_index": 324,
+      "normalized_title": "anexploratorydataanalysistheperformancedifferencesofamedicalcodepredictionsystemondifferentdemographicgroups",
+      "records": [
+        {
+          "source": "anthology_4",
+          "source_index": 9462,
+          "title": "An exploratory data analysis: the performance differences of a medical code prediction system on different demographic groups",
+          "abstract": "Recent studies show that neural natural processing models for medical code prediction suffer from a label imbalance issue. This study aims to investigate further imbalance in a medical code prediction dataset in terms of demographic variables and analyse performance differences in demographic groups. We use sample-based metrics to correctly evaluate the performance in terms of the data subject. Also, a simple label distance metric is proposed to quantify the difference in the label distribution between a group and the entire data. Our analysis results reveal that the model performs differently towards different demographic groups: significant differences between age groups and between insurance types are observed. Interestingly, we found a weak positive correlation between the number of training data of the group and the performance of the group. However, a strong negative correlation between the label distance of the group and the performance of the group is observed. This result suggests that the model tends to perform poorly in the group whose label distribution is different from the global label distribution of the training data set. Further analysis of the model performance is required to identify the cause of these differences and to improve the model building.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract investigates performance differences across demographic groups (age, insurance type) for a medical code prediction system, which plausibly fits fairness/bias in an NLP application (criterion 1, 7). However, it does not clearly state whether the system uses clinical text/NLP rather than only structured EHR variables, so exclusion criterion 4 cannot be ruled out from the abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper investigates performance differences (bias) in an NLP medical code prediction system across demographic groups (age, insurance type), satisfying Inclusion Criterion 1 and 7.",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1388,
+          "model_c_decision": "maybe",
+          "model_c_reason": "Although the study plausibly investigates demographic bias in an NLP system, the abstract does not clarify whether the code-prediction model has a substantive text/clinical-NLP component rather than relying solely on structured EHR data (Inclusion Criterion 7; Exclusion Criterion 4).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "Although the study plausibly investigates demographic bias in an NLP system, the abstract does not clarify whether the code-prediction model has a substantive text/clinical-NLP component rather than relying solely on structured EHR data (Inclusion Criterion 7; Exclusion Criterion 4).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 324,
+          "bibliographic_metadata": {
+            "year": "2022",
+            "venue": "naacl",
+            "doi": "10.18653/v1/2022.clinicalnlp-1.10",
+            "url": "https://aclanthology.org/2022.clinicalnlp-1.10/",
+            "pdf_url": "https://aclanthology.org/2022.clinicalnlp-1.10.pdf",
+            "authors": "['Heereen Shim', 'Dietwig Lowet', 'Stijn Luca', 'Bart Vanrumste', 'Tristan Naumann', 'Steven Bethard', 'Kirk Roberts', 'Anna Rumshisky']"
+          }
+        },
+        {
+          "source": "clinicalnlp",
+          "source_index": 149,
+          "title": "An exploratory data analysis: the performance differences of a medical code prediction system on different demographic groups",
+          "abstract": "",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The title suggests an investigation of performance differences across demographic groups, which could fit fairness/bias in an NLP-related medical code prediction system (Inclusion 1, 7), but the abstract is missing, so it is unclear whether the system is actually NLP/text-based, whether the paper is a full eligible academic paper from 2016+, and whether it meets the publication criteria.",
+          "gemma_decision": "maybe",
+          "gemma_reason": "Please provide the abstract for the paper. The title suggests the paper investigates performance differences (bias/fairness) of a medical code prediction system (NLP/language technology) across demographic groups, but I cannot make a final decision without the abstract to verify the publication date, venue/format, and the nature of the data (e.g., ensuring it is not exclusively structured tabular data per Exclusion Criterion 4).",
+          "gemma_format_status": "nonconforming_uncertain",
+          "needs_arbitration": true,
+          "arbitration_index": 1858,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The title plausibly indicates an original fairness evaluation of a medical code prediction system across demographic groups (Inclusion 1), but the missing abstract leaves essential uncertainty about whether NLP/text is substantive rather than structured EHR prediction (Inclusion 7; Exclusion 4) and about publication eligibility.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The title plausibly indicates an original fairness evaluation of a medical code prediction system across demographic groups (Inclusion 1), but the missing abstract leaves essential uncertainty about whether NLP/text is substantive rather than structured EHR prediction (Inclusion 7; Exclusion 4) and about publication eligibility.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 433,
+          "bibliographic_metadata": {}
+        }
+      ]
+    },
+    {
+      "representative_original_index": 355,
+      "normalized_title": "decapcontextadaptivepromptgenerationfordebiasingzeroshotquestionansweringinlargelanguagemodels",
+      "records": [
+        {
+          "source": "anthology_4",
+          "source_index": 12088,
+          "title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+          "abstract": "While Large Language Models (LLMs) excel in zero-shot Question Answering (QA), they tend to expose biases in their internal knowledge when faced with socially sensitive questions, leading to a degradation in performance. Existing zero-shot methods are efficient but failto consider context and prevent bias propagation in the answers. To address this, we propose *DeCAP*, a method for debiasing LLMs usingContext-Adaptive Prompt Generation. *DeCAP* leverages a *Question Ambiguity Detection* to take appropriate debiasing actions based on the context and a *Neutral Answer Guidance Generation* to suppress the LLMs make objective judgments about the context, minimizing thepropagation of bias from their internal knowledge. Our various experiments across eight LLMs show that *DeCAP* achieves state-of-the-art zero-shot debiased QA performance. This demonstrates *DeCAP*\u2019s efficacy in enhancing the fairness and accuracy of LLMs in diverseQA settings.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in an NLP QA application with LLMs (meets inclusion 1 and 7), but it does not specify any demographic or protected attribute involved, which is required; this makes the paper only plausibly eligible based on the abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a method (DeCAP) to debias zero-shot QA in LLMs regarding socially sensitive questions, satisfying the requirement for investigating fairness/bias in an NLP system involving protected attributes (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1521,
+          "model_c_decision": "maybe",
+          "model_c_reason": "This is an original NLP debiasing method (criteria 2 and 7), but the abstract only refers to \u201csocially sensitive questions\u201d and does not specify whether the investigated biases concern a demographic or protected attribute (criterion 1).",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "This is an original NLP debiasing method (criteria 2 and 7), but the abstract only refers to \u201csocially sensitive questions\u201d and does not specify whether the investigated biases concern a demographic or protected attribute (criterion 1).",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 355,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "naacl",
+            "doi": "10.18653/v1/2025.naacl-long.624",
+            "url": "https://aclanthology.org/2025.naacl-long.624/",
+            "pdf_url": "https://aclanthology.org/2025.naacl-long.624.pdf",
+            "authors": "['Suyoung Bae', 'YunSeok Choi', 'Jee-Hyong Lee', 'Luis Chiruzzo', 'Alan Ritter', 'Lu Wang']"
+          }
+        },
+        {
+          "source": "arxivetal",
+          "source_index": 1204,
+          "title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+          "abstract": "While Large Language Models (LLMs) excel in zero-shot Question Answering (QA), they tend to expose biases in their internal knowledge when faced with socially sensitive questions, leading to a degradation in performance. Existing zero-shot methods are efficient but fail to consider context and prevent bias propagation in the answers. To address this, we propose DeCAP, a method for debiasing LLMs using Context-Adaptive Prompt Generation. DeCAP leverages a Question Ambiguity Detection to take appropriate debiasing actions based on the context and a Neutral Answer Guidance Generation to suppress the LLMs make objective judgments about the context, minimizing the propagation of bias from their internal knowledge. Our various experiments across eight LLMs show that DeCAP achieves state-of-the-art zero-shot debiased QA performance. This demonstrates DeCAP's efficacy in enhancing the fairness and accuracy of LLMs in diverse QA settings.",
+          "gpt_decision": "maybe",
+          "gpt_reason": "The abstract clearly studies debiasing/fairness in an NLP application (LLM zero-shot QA), satisfying inclusion criteria 1, 2, and 7, but it does not specify any demographic or protected attribute involved in the bias, which is required by inclusion criterion 1. Because the bias is described only as arising from 'socially sensitive questions,' the demographic component is ambiguous from title/abstract alone.",
+          "gemma_decision": "include",
+          "gemma_reason": "The paper proposes a method (DeCAP) to debias zero-shot QA in LLMs regarding socially sensitive questions, satisfying the requirement for investigating fairness/bias in an NLP system involving protected attributes (Inclusion 1) and presenting an original methodological contribution (Inclusion 2).",
+          "gemma_format_status": "structured",
+          "needs_arbitration": true,
+          "arbitration_index": 1715,
+          "model_c_decision": "maybe",
+          "model_c_reason": "The paper presents an original debiasing method for an NLP system, but the abstract does not identify a demographic or protected attribute; \u201csocially sensitive questions\u201d alone does not establish Inclusion Criterion 1. The topic is plausibly demographic fairness, but this is not reliably determinable from the supplied text.",
+          "arbitration_retried": false,
+          "final_decision": "maybe",
+          "final_reason": "The paper presents an original debiasing method for an NLP system, but the abstract does not identify a demographic or protected attribute; \u201csocially sensitive questions\u201d alone does not establish Inclusion Criterion 1. The topic is plausibly demographic fairness, but this is not reliably determinable from the supplied text.",
+          "final_decision_basis": "model_c_arbitration",
+          "original_human_review_index": 417,
+          "bibliographic_metadata": {
+            "year": "2025",
+            "venue": "arXiv preprint",
+            "url": "http://arxiv.org/abs/2503.19426v1",
+            "source": "arxiv",
+            "query": "(all:NLP OR all:\"natural language processing\" OR all:\"language model\" OR all:\"language models\" OR all:LLM OR all:LLMs OR all:\"text classification\") AND (all:bias OR all:biased OR all:biases OR all:fair OR all:fairness OR all:stereotype OR all:stereotypes OR all:stereotyping OR all:stereotypical OR all:discrimination OR all:discriminatory OR all:discriminate OR all:discriminating OR all:debias OR all:debiasing OR all:debiased) AND (all:age OR all:ageism OR all:\"older adult\" OR all:\"older adults\" OR all:elderly OR all:geriatric OR all:generational)",
+            "authors": "Suyoung Bae; YunSeok Choi; Jee-Hyong Lee"
+          }
+        }
+      ]
+    }
+  ],
+  "same_title_groups_not_merged": [
+    {
+      "normalized_title": "brieflynoted",
+      "reason_not_merged": "Same generic title, but no matching DOI, no non-empty matching abstract, and all records came from the same source dataset.",
+      "records": [
+        {
+          "original_human_review_index": 173,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11224,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J03-1008/",
+            "pdf_url": "https://aclanthology.org/J03-1008.pdf",
+            "authors": "[]"
+          }
+        },
+        {
+          "original_human_review_index": 174,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11287,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J01-1009/",
+            "pdf_url": "https://aclanthology.org/J01-1009.pdf",
+            "authors": "['Julia Hirschberg']"
+          }
+        },
+        {
+          "original_human_review_index": 175,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11384,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J00-4010/",
+            "pdf_url": "https://aclanthology.org/J00-4010.pdf",
+            "authors": "[]"
+          }
+        },
+        {
+          "original_human_review_index": 176,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11470,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J98-2014/",
+            "pdf_url": "https://aclanthology.org/J98-2014.pdf",
+            "authors": "['Julia Hirschberg']"
+          }
+        },
+        {
+          "original_human_review_index": 177,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11571,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J96-2009/",
+            "pdf_url": "https://aclanthology.org/J96-2009.pdf",
+            "authors": "['Julia Hirschberg']"
+          }
+        },
+        {
+          "original_human_review_index": 178,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11601,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J96-4010/",
+            "pdf_url": "https://aclanthology.org/J96-4010.pdf",
+            "authors": "['Julia Hirschberg']"
+          }
+        },
+        {
+          "original_human_review_index": 179,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11675,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J94-1014/",
+            "pdf_url": "https://aclanthology.org/J94-1014.pdf",
+            "authors": "['Julia Hirschberg']"
+          }
+        },
+        {
+          "original_human_review_index": 180,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11832,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J92-4013/",
+            "pdf_url": "https://aclanthology.org/J92-4013.pdf",
+            "authors": "[]"
+          }
+        },
+        {
+          "original_human_review_index": 181,
+          "title": "Briefly Noted",
+          "source": "anthology_2",
+          "source_index": 11967,
+          "bibliographic_metadata": {
+            "year": "all",
+            "venue": "cl",
+            "url": "https://aclanthology.org/J89-2013/",
+            "pdf_url": "https://aclanthology.org/J89-2013.pdf",
+            "authors": "[]"
+          }
+        }
+      ]
+    }
+  ]
+}

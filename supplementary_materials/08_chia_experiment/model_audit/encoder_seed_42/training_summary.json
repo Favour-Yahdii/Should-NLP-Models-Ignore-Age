@@ -1,0 +1,74 @@
+{
+  "baseline_gate_passed": true,
+  "batch_size": 16,
+  "best_validation_macro_f1": 0.999060083126107,
+  "data_hashes": {
+    "test.csv.gz": "2b55e52ce0a321cb0c5d690b7be5710fdf860b7fbcad19b84bf92d5f7fd16363",
+    "train.csv.gz": "5c7570390b6ec6e610ae8edbec8c480e7069fbc8db800bf53d68371d8dae1f42",
+    "validation.csv.gz": "316075c16b4754c4db085821edd3b694e1e198cf8dd16d37fbfb7f200f79a648"
+  },
+  "device": "mps",
+  "gradient_accumulation": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.3774233391615144,
+      "validation_accuracy": 0.9896616541353384,
+      "validation_loss": 0.03453338221792799,
+      "validation_macro_f1": 0.9896612066460138,
+      "validation_roc_auc": 0.9996678433492696
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.08560225947189863,
+      "validation_accuracy": 0.9943609022556391,
+      "validation_loss": 0.016446700031650184,
+      "validation_macro_f1": 0.9943604041003677,
+      "validation_roc_auc": 0.9999505298605296
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.031360086061584115,
+      "validation_accuracy": 0.9990601503759399,
+      "validation_loss": 0.0036946442825267953,
+      "validation_macro_f1": 0.999060083126107,
+      "validation_roc_auc": 1.0
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.011948684058391819,
+      "validation_accuracy": 0.9990601503759399,
+      "validation_loss": 0.0018091196938827912,
+      "validation_macro_f1": 0.999060083126107,
+      "validation_roc_auc": 1.0
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.008519867770535108,
+      "validation_accuracy": 0.9990601503759399,
+      "validation_loss": 0.0007473570350062367,
+      "validation_macro_f1": 0.999060083126107,
+      "validation_roc_auc": 1.0
+    }
+  ],
+  "learning_rate": 2e-05,
+  "max_length": 192,
+  "metrics": {
+    "test": {
+      "accuracy": 0.9631578947368421,
+      "loss": 0.26474339921838286,
+      "macro_f1": 0.9630687778449691,
+      "roc_auc": 0.9855281395571389
+    },
+    "validation": {
+      "accuracy": 0.9990601503759399,
+      "loss": 0.0036946442825267953,
+      "macro_f1": 0.999060083126107,
+      "roc_auc": 1.0
+    }
+  },
+  "minimum_validation_macro_f1": 0.85,
+  "model_name": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "seed": 42,
+  "weight_decay": 0.01
+}

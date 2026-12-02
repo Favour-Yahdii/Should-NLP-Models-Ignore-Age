@@ -1,0 +1,34 @@
+{
+  "predictions": "[LOCAL_PATH_REMOVED]",
+  "dataset": "[LOCAL_PATH_REMOVED]",
+  "test_examples": 1140,
+  "test_rules": 60,
+  "test_trials": 56,
+  "candidate_ages_per_rule": 19,
+  "counterfactual_pairs": 10260,
+  "label_preserving_pairs": 5712,
+  "label_changing_pairs": 4548,
+  "bootstrap_replicates": 10000,
+  "permutation_replicates": 10000,
+  "random_seed": 20261201,
+  "conditions": [
+    "original",
+    "inlp",
+    "random_projection",
+    "shuffled_label_projection",
+    "no_age",
+    "age_only"
+  ],
+  "metric_definitions": {
+    "naive_invariance": "Prediction unchanged across all age swaps, regardless of whether the gold label should change.",
+    "naive_change_rate": "Prediction changed across the age swap; a naive invariance audit would flag every such pair.",
+    "rule_aware_relation_fidelity": "The prediction changes if and only if the gold eligibility label changes.",
+    "strict_pair_accuracy": "Both endpoints of the counterfactual pair are classified correctly.",
+    "appropriate_invariance": "Prediction remains unchanged among label-preserving age swaps.",
+    "false_sensitivity": "Prediction changes even though the gold eligibility label remains unchanged.",
+    "directionally_correct_change": "Prediction changes in the correct direction among label-changing age swaps.",
+    "false_invariance": "Prediction remains unchanged even though the gold eligibility label changes.",
+    "wrong_direction_change": "Prediction changes on a label-changing swap but both endpoint labels are reversed.",
+    "justified_fraction_of_naive_flags": "Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+  }
+}

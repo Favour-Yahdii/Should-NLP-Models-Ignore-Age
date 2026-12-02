@@ -1,0 +1,32 @@
+[
+  {
+    "item_id": "FTV-012",
+    "title": "LVLM-Compress-Bench: Benchmarking the Broader Impact of Large Vision-Language Model Compression",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  },
+  {
+    "item_id": "FTV-014",
+    "title": "Resampled Datasets Are Not Enough: Mitigating Societal Bias Beyond Single Attributes",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  },
+  {
+    "item_id": "FTV-017",
+    "title": "BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  },
+  {
+    "item_id": "FTV-020",
+    "title": "Multi-Modal Bias: Introducing a Framework for Stereotypical Bias Assessment beyond Gender and Race in Vision\u2013Language Models",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  },
+  {
+    "item_id": "FTV-022",
+    "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  },
+  {
+    "item_id": "FTV-024",
+    "title": "What are Foundation Models Cooking in the Post-Soviet World?",
+    "reason": "Excluded by first-author adjudication following external human validation."
+  }
+]

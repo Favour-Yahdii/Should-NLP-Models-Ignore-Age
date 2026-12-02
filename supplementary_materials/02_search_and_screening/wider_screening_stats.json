@@ -1,0 +1,20 @@
+{
+  "total_screened": 58604,
+  "final_decisions": {
+    "exclude": 56639,
+    "include": 1540,
+    "maybe": 425
+  },
+  "decision_basis": {
+    "gpt_gemma_agreement": 56737,
+    "model_c_arbitration": 1857,
+    "human_metadata_date_override": 10
+  },
+  "arbitration_rows": 1867,
+  "arbitration_parse_failures_retried": 2,
+  "provisional_included_before_deduplication": 1540,
+  "excluded": 56639,
+  "remaining_human_review": 425,
+  "remaining_human_review_after_deduplication": 415,
+  "human_date_exclusions": 10
+}

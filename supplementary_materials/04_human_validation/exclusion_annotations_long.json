@@ -1,0 +1,2642 @@
+[
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-013",
+    "title": "Computationally Modeling the Impact of Task-Appropriate Language Complexity and Accuracy on Human Grading ofGerman Essays",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-170",
+    "title": "MGIMN: Multi-Grained Interactive Matching Network for Few-shot Text Classification",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-118",
+    "title": "Taylor Unswift: Secured Weight Release for Large Language Models viaTaylor Expansion",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-001",
+    "title": "Graph Explorer: Training FaithfulKGAgents with Visibility-Grounded Supervision",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-171",
+    "title": "Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-071",
+    "title": "From Grounding to Manipulation: Case Studies of Foundation Model Integration in Embodied Robotic Systems",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-196",
+    "title": "Multi-paraphrase Augmentation to Leverage Neural Caption Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-139",
+    "title": "Focus Attention: Promoting Faithfulness and Diversity in Summarization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-070",
+    "title": "CanLMs Learn New Entities from Descriptions? Challenges in Propagating Injected Knowledge",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-162",
+    "title": "Good Night at 4 pm?! Time Expressions in Different Cultures",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Studies cross-cultural interpretation of time expressions across languages, without demographic bias or fairness evaluation."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-109",
+    "title": "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-113",
+    "title": "CamPros atCASE2022 Task 1: Transformer-based Multilingual Protest News Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-028",
+    "title": "Do the Benefits of Joint Models for Relation Extraction Extend to Document-level Tasks?",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Abstract missing! Title concerns document-level relation extraction, with no demographic fairness focus indicated."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-008",
+    "title": "BlendingLLMs into Cascaded Speech Translation:KIT\u2019s Offline Speech Translation System forIWSLT2024",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-122",
+    "title": "Analyzing Pre-trained and Fine-tuned Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-158",
+    "title": "From Templates to Natural Language: Generalization Challenges in Instruction-TunedLLMs for Spatial Reasoning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-018",
+    "title": "Maria: A Visual Experience Powered Conversational Agent",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-103",
+    "title": "Unlocking Black-Box Prompt Tuning Efficiency via Zeroth-Order Optimization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-135",
+    "title": "SAFER: Advancing Safety Alignment via Efficient Ex-Ante Reasoning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-002",
+    "title": "Enhancing Dialogue Summarization with Topic-Aware Global- and Local- Level Centrality",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-017",
+    "title": "BioRelEx 1.0: Biological Relation Extraction Benchmark",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-108",
+    "title": "TheFiniteString Newsletter: Announcements",
+    "decision": "exclude",
+    "principal_reason": "ineligible publication type",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-094",
+    "title": "Retouchdown: Releasing Touchdown onStreetLearn as a Public Resource for Language Grounding Tasks in Street View",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-064",
+    "title": "Precision vs. Perturbation: Robustness Analysis of Synonym Attacks inUkrainianNLP",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-030",
+    "title": "D2PCM:A Multi-Turn Dialogue Dataset with Personalized Contextual Memory",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-149",
+    "title": "CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Evaluates multilingual medical reasoning. Equitable linguistic coverage is not explicitly evaluated as demographic fairness."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-088",
+    "title": "Nojoom.AIatAraGenEval Shared Task:Arabic Authorship Style Transfer",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Abstract missing. Title describes an Arabic authorship style transfer system, with no demographic fairness focus indicated."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-095",
+    "title": "Squibs: Automatic Selection ofHPSG-Parsed Sentences for Treebank Construction",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Abstract missing. Title concerns treebank construction, with no demographic fairness focus indicated."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-155",
+    "title": "Accountable Error Characterization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-125",
+    "title": "Unsupervised Statistical Machine Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-144",
+    "title": "Efficient Document-level Event Relation Extraction",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-165",
+    "title": "Structural Guidance for Transformer Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-180",
+    "title": "Effects of Pre- and Post-Processing on type-based Embeddings in Lexical Semantic Change Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-003",
+    "title": "A spatially structured empirical Bayes framework for the evaluation of network-wide safety countermeasures.",
+    "decision": "exclude",
+    "principal_reason": "structured/non-language task",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-107",
+    "title": "Waste Not, Want Not; RecycledGumbel Noise Improves Consistency in Natural Language Generation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-090",
+    "title": "Overcoming Data Scarcity in Named Entity Recognition: Synthetic Data Generation with Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Abstract missing. Title concerns synthetic data generation for NER, with no demographic fairness focus indicated."
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-045",
+    "title": "CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-041",
+    "title": "Locality Preserving Loss: Neighbors that Live together, Align together",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-167",
+    "title": "Hierarchical Multi-label Text Classification with Horizontal and Vertical Category Correlations",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-072",
+    "title": "How Do Large Language Models Perform in Dynamical System Modeling",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-055",
+    "title": "How Did This Get Funded?!Automatically Identifying Quirky Scientific Achievements",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-059",
+    "title": "Investigating Word-Class Distributions in Word Vector Spaces",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-005",
+    "title": "Language Modelling as a Multi-Task Problem",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_1",
+    "item_id": "EXC-189",
+    "title": "Adapting Fake News Detection to the Era of Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-049",
+    "title": "A Methodology for Extending Focusing Frameworks",
+    "decision": "exclude",
+    "principal_reason": "before 2016",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-152",
+    "title": "IITP-MTSystem forGujarati-English News Translation Task atWMT2019",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-008",
+    "title": "BlendingLLMs into Cascaded Speech Translation:KIT\u2019s Offline Speech Translation System forIWSLT2024",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-174",
+    "title": "Warm Up Before You Train: Unlocking General Reasoning in Resource-Constrained Settings",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-061",
+    "title": "Generation-Augmented Retrieval: Rethinking the Role of Large Language Models in Zero-Shot Relation Extraction",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-114",
+    "title": "Neural Temporality Adaptation for Document Classification: Diachronic Word Embeddings and Domain Adaptation Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-194",
+    "title": "MAGMA\u2013 Multimodal Augmentation of Generative Models through Adapter-based Finetuning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-032",
+    "title": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop",
+    "decision": "exclude",
+    "principal_reason": "ineligible publication type",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-133",
+    "title": "Will-They-Won\u2019t-They: A Very Large Dataset for Stance Detection onTwitter",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-121",
+    "title": "Emerging Cross-lingual Structure in Pretrained Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-052",
+    "title": "Adversarial Robustness for Large LanguageNERmodels using Disentanglement and Word Attributions",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-079",
+    "title": "Automatic concept extraction for learning domain modeling: A weakly supervised approach using contextualized word embeddings",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-006",
+    "title": "Cree Corpus: A Collection of n\u00eahiyaw\u00eawin Resources",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-013",
+    "title": "Computationally Modeling the Impact of Task-Appropriate Language Complexity and Accuracy on Human Grading ofGerman Essays",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-097",
+    "title": "How Can Self-Attention Networks RecognizeDyck-n Languages?",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-044",
+    "title": "PARIF: Pushing thePareto Frontier of Instruction Following and Reasoning with Curriculum Reinforcement Learning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-183",
+    "title": "Open Aspect Target Sentiment Classification with Natural Language Prompts",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-112",
+    "title": "HumSet: Dataset of Multilingual Information Extraction and Classification for Humanitarian Crises Response",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-159",
+    "title": "ToolSafe: Enhancing Tool Invocation Safety ofLLM-based agents via Proactive Step-level Guardrail and Feedback",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-134",
+    "title": "Augmenting Sign Language Translation Datasets with Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-025",
+    "title": "Cognitive Alignment Deciphered: A Self-Developed Scenario-Based Prompt Scale Coupled with Representational Similarity Analysis and Social Network Analysis for Unraveling Bias Mechanisms Across Humans and LLMs",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "Compares human age groups and LLM cognitive biases; unclear whether demographic bias in model behaviour is analysed."
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-011",
+    "title": "An Empirical Study on Neural Keyphrase Generation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-100",
+    "title": "TTLab atSemEval-2026 Task 10: Transformer-based Approaches for Psycholinguistic Conspiracy Detection in Social Media Discourse",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-047",
+    "title": "V-SEAM: Visual Semantic Editing and Attention Modulating for Causal Interpretability of Vision-Language Models",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-124",
+    "title": "A Vocabulary-Free Multilingual Neural Tokenizer for End-to-End Task Learning",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-010",
+    "title": "Unifying Data Perspectivism and Personalization: An Application to Social Norms",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-178",
+    "title": "Beyond Single Frames: CanLMMs Comprehend Implicit Narratives in Comic Strip?",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-198",
+    "title": "TablePilot: Recommending Human-Preferred Tabular Data Analysis with Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "structured/non-language task",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-154",
+    "title": "Less is More for Improving Automatic Evaluation of Factual Consistency",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-021",
+    "title": "Understanding Reference Policies in Direct Preference Optimization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-098",
+    "title": "Semantic Aware Linear Transfer by Recycling Pre-trained Language Models for Cross-lingual Transfer",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-022",
+    "title": "EventRAG: EnhancingLLMGeneration with Event Knowledge Graphs",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-163",
+    "title": "Interactive Reinforcement Learning for Table Balancing Robot",
+    "decision": "exclude",
+    "principal_reason": "structured/non-language task",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-065",
+    "title": "Diet-KIT: Post-Training Quantization for SpeechLLMs",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-129",
+    "title": "XMU\u2019s Simultaneous Translation System atNAACL2021",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-076",
+    "title": "ProSeqo: Projection Sequence Networks for On-Device Text Classification",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-019",
+    "title": "Robust Adaptation of Large Multimodal Models for Retrieval Augmented Hateful Meme Detection",
+    "decision": "unclear",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "The study addresses hateful memes and generates textual rationales, but it is unclear whether a separable text-based demographic bias analysis is conducted."
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-014",
+    "title": "Tox-BART: Leveraging Toxicity Attributes for Explanation Generation of Implicit Hate Speech",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-143",
+    "title": "COMETA: A Corpus for Medical Entity Linking in the Social Media",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-015",
+    "title": "A Dataset for Semantic Role Labelling ofHindi-English Code-Mixed Tweets",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-033",
+    "title": "OntoEA: Ontology-guided Entity Alignment via Joint Knowledge Graph Embedding",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-051",
+    "title": "PSLM: Parallel Generation of Text and Speech withLLMs for Low-Latency Spoken Dialogue Systems",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-130",
+    "title": "MoreDWUGs: Extending and Evaluating Word Usage Graph Datasets in Multiple Languages",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_2",
+    "item_id": "EXC-111",
+    "title": "Semantic graph parsing with recurrent neural networkDAGgrammars",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-176",
+    "title": "Typology-Guided Adaptation in Multilingual Models",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Investigates morphological diversity and underrepresented Bantu languages, rather than demographic bias."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-119",
+    "title": "TAOatStanceEval2024 Shared Task:Arabic Stance Detection usingAraBERT",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Women empowerment is a classification topic, not an evaluation of gender bias."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-141",
+    "title": "Non-autoregressive Text Editing with Copy-aware Latent Alignments",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Focuses on text editing, computational efficiency and cross-lingual generalisation."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-063",
+    "title": "StruAP: A Tool for Bundling Linguistic Trees through Structure-based Abstract Pattern",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Syntax-tree abstraction and linguistic relation development."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-081",
+    "title": "FedSpaLLM: Federated Pruning of Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "low",
+    "full_text_needed": "no",
+    "notes": "Addresses privacy, computational efficiency and client heterogeneity, not demographic fairness."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-087",
+    "title": "Humor Recognition Using Deep Learning",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Evaluates humour recognition across English and Chinese datasets without demographic bias analysis."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-062",
+    "title": "Leveraging Codebook Knowledge withNLIandChatGPTfor Zero-Shot Political Relation Classification",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Political relation classification and ontology development; no political or demographic group fairness evaluation described."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-018",
+    "title": "Maria: A Visual Experience Powered Conversational Agent",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Multimodal conversational grounding and response generation. Human evaluation alone does not establish fairness relevance."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-060",
+    "title": "Unbabel\u2019s Participation in theWMT20 Metrics Shared Task",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Machine translation quality estimation and ranking."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-164",
+    "title": "TeamJUSTR00 atSemEval-2023 Task 3: Transformers for News Articles Classification",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Multilingual news classification based on article nature and writing style."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-068",
+    "title": "Revisiting the Architectures like Pointer Networks to Efficiently Improve the Next Word Distribution, Summarization Factuality, and Beyond",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "",
+    "full_text_needed": "no",
+    "notes": "Investigates word probability distributions, summarisation factuality and efficiency."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-136",
+    "title": "Anchoring the Judge: Curriculum-Based Adaptation and Reference-AnchoredMQMforLLM-Based Machine Translation of an Unseen Low-Resource Language - A Case of Nupe",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "",
+    "full_text_needed": "no",
+    "notes": "Fluency bias concerns translation evaluation reliability. Linguistic underrepresentation is addressed, but demographic fairness is not established."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-197",
+    "title": "TajPersLexon: ATajik\u2013Persian Lexical Resource and Hybrid Model for Cross-Script Low-ResourceNLP",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Low-resource lexical retrieval, transliteration and cross-script alignment."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-083",
+    "title": "Findings of theWMT2022 Shared Task on Chat Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Translation performance across languages and conversational roles, not demographic groups."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-011",
+    "title": "An Empirical Study on Neural Keyphrase Generation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Investigates model architecture and generalisation performance."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-073",
+    "title": "DomainSum: A Hierarchical Benchmark for Fine-Grained Domain Shift in Abstractive Text Summarization",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Domain shifts concern genre, style and topic rather than demographic characteristics."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-026",
+    "title": "Knowledge Graph Generation From Text",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Knowledge graph extraction and generation performance."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-007",
+    "title": "Unified Representation for Non-compositional and Compositional Expressions",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Investigates idiomatic expressions, contextual ambiguity and semantic representations."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-150",
+    "title": "ARMADA: Attribute-Based Multimodal Data Augmentation",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "high",
+    "full_text_needed": "yes",
+    "notes": "Manipulates visual attributes of entities using LLMs and knowledge bases. Check whether human demographic attributes are manipulated and evaluated in a fairness context."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-091",
+    "title": "A Knowledge-Guided Framework for Frame Identification",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Frame semantic parsing and knowledge-guided representation learning."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-089",
+    "title": "Byte-Level Massively Multilingual Semantic Parsing",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Evaluates cross-lingual transfer across 51 languages, without demographic fairness analysis."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-175",
+    "title": "PromptMix: A Class Boundary Augmentation Method for Large Language Model Distillation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Addresses classification boundaries, false positives and data augmentation, not demographic disparities."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-106",
+    "title": "Groundedness in Retrieval-augmented Long-form Generation: An Empirical Study",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Examines groundedness, hallucinations and factual reliability."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-012",
+    "title": "Book Reviews: Semantique pour l\u2019analyse de la linguistique a linformatique",
+    "decision": "exclude",
+    "principal_reason": "ineligible publication type",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Explicitly identified as a book review. No abstract provided."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-096",
+    "title": "How Can We Know What Language Models Know?",
+    "decision": "unclear",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Extracts factual knowledge from language models through prompt optimisation. No demographic bias objective is stated."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-140",
+    "title": "Quantifying Misattribution Unfairness in Authorship Attribution",
+    "decision": "unclear",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Explicit fairness investigation involving unequal misattribution risks among authors. Check whether unfairness is analysed by gender, ethnicity, age or other demographic characteristics."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-084",
+    "title": "Revealing and Predicting Online Persuasion Strategy with Elementary Units",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Investigates argumentative structures and online persuasion strategies."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-029",
+    "title": "Do Dependency Relations Help in the Task of Stance Detection?",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Multilingual stance detection using syntactic and morphological features."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-157",
+    "title": "GCDT: AChineseRSTTreebank for Multigenre and Multilingual Discourse Parsing",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Chinese discourse parsing, genre diversity and cross-lingual training."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-092",
+    "title": "FromBERT\u2018sPoint ofView:Revealing thePrevailingContextualDifferences",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Probes syntactic and positional information in BERT representations."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-126",
+    "title": "Multi-Modal Generative Adversarial Network for Short Product Title Generation in MobileE-Commerce",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Multimodal product-title generation and commercial performance."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-181",
+    "title": "UETatWNUT-2020 Task 2: A Study of Combining Transfer Learning Methods for Text Classification withRoBERTa",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Classification of informative COVID-19 tweets and fine-tuning performance."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-053",
+    "title": "Can a Remedy Find a Researcher? Exploring the Development of Semantic Knowledge inItalianBabyLMs",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Semantic competence, world knowledge and sensitivity to semantic violations."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-115",
+    "title": "CITADEL: Conditional Token Interaction via Dynamic Lexical Routing for Efficient and Effective Multi-Vector Retrieval",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Information retrieval accuracy and computational efficiency."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-057",
+    "title": "MicroEdit: Neuron-level Knowledge Disentanglement and Localization in Lifelong Model Editing",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Knowledge editing, neuron interference and hallucination mitigation."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-104",
+    "title": "Stretching Sentence-pairNLIModels to Reason over Long Documents and Clusters",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Mentions general NLI model biases but focuses on robustness, document inference and cross-lingual inconsistencies."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-042",
+    "title": "Text Detoxification using Large Pre-trained Neural Models",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "high",
+    "full_text_needed": "yes",
+    "notes": "Toxicity removal may involve identity-directed offensive language. Check whether demographic groups or identity terms are explicitly investigated."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-016",
+    "title": "Acoustic Individual Identification of White-Faced Capuchin Monkeys Using Joint Multi-Species Embeddings",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Animal acoustic identification and cross-species representation learning."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-005",
+    "title": "Language Modelling as a Multi-Task Problem",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Linguistic interpretability and learning of negative polarity items."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-035",
+    "title": "Tell me whatIneed to know: ExploringLLM-based (Personalized) Abstractive Multi-Source Meeting Summarization",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Extracts participant characteristics for personalised summarisation. Check whether these characteristics include demographics and whether associated biases are investigated."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-199",
+    "title": "Supervised Optimism Correction: Be Confident WhenLLMs Are Sure",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Over-optimism in model inference and mathematical reasoning, not social or demographic bias."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-009",
+    "title": "Parsing with a Small Dictionary for Applications such as Text to Speech",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "high",
+    "full_text_needed": "yes",
+    "notes": "Abstract unavailable. The title suggests a technical parsing study, but eligibility cannot be fully assessed from the available information."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-015",
+    "title": "A Dataset for Semantic Role Labelling ofHindi-English Code-Mixed Tweets",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Code-mixed language annotation and semantic role labelling without demographic fairness evaluation."
+  },
+  {
+    "annotator": "Annotator_3",
+    "item_id": "EXC-038",
+    "title": "MALoRA: Mixture of Asymmetric Low-Rank Adaptation for Enhanced Multi-Task Learning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "Training imbalance refers to optimisation across tasks, not demographic inequality."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-074",
+    "title": "Denoising Enhanced Distantly Supervised Ultrafine Entity Typing",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-037",
+    "title": "Lexical rules in constraint based grammars",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-185",
+    "title": "MALM: Mixing Augmented Language Modeling for Zero-Shot Machine Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-166",
+    "title": "P6Jiggasha: Benchmarking Large Language Models onBangla Physics Question Answering with Cross-lingual Evaluation",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "Bangla counts as an under-represented language, but the abstract doesn't say whether the gaps and contradictory answers across languages are treated as a fairness issue for Bangla speakers or only as a capability issue."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-004",
+    "title": "Counterfactual Matters: Intrinsic Probing For Dialogue State Tracking",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-179",
+    "title": "Discovering Dialogue Slots with Weak Supervision",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-077",
+    "title": "LexiLogic atBEA2025 Shared Task: Fine-tuning Transformer Language Models for the Pedagogical Skill Evaluation ofLLM-based tutors",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-101",
+    "title": "Shimo Lab at ``Discharge Me!'': Discharge Summarization by Prompt-Driven Concatenation of Electronic Health Record Sections",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-039",
+    "title": "An empirical study on the effectiveness of images in Multimodal Neural Machine Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-086",
+    "title": "Mitigate Position Bias inLLMs via Scaling a Single Hidden States Channel",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-148",
+    "title": "Introducing Orthogonal Constraint in Structural Probes",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-014",
+    "title": "Tox-BART: Leveraging Toxicity Attributes for Explanation Generation of Implicit Hate Speech",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "Stereotypes target demographic groups, but the abstract reports only generation scores and human evaluation, with no analysis of bias towards any group. The full text is needed to check whether the paper treats the stereotypes as a bias or fairness issue."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-002",
+    "title": "Enhancing Dialogue Summarization with Topic-Aware Global- and Local- Level Centrality",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-127",
+    "title": "Baked-in State Probing",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-145",
+    "title": "Improving Long-Context Translation via Self-Supervised Dual Learning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-131",
+    "title": "TokenPenalty: Alleviating Attention Sinks and Positional Decay inLVLMs",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-023",
+    "title": "Prompting Large Language Models with Chain-of-Thought for Few-Shot Knowledge Base Question Generation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-016",
+    "title": "Acoustic Individual Identification of White-Faced Capuchin Monkeys Using Joint Multi-Species Embeddings",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-123",
+    "title": "Are they lovers or friends? EvaluatingLLMs\u2019 Social Reasoning inEnglish andKorean Dialogues",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "The abstract says thinking models and chain-of-thought \"occasionally amplify social biases\" but doesn't say which groups. Its weaker Korean results alone wouldn't count, since they aren't framed as bias. The full text is needed to see whether the social-bias finding is a real analysis of a demographic or cultural group."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-034",
+    "title": "Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-007",
+    "title": "Unified Representation for Non-compositional and Compositional Expressions",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-080",
+    "title": "1-2-3 Check: Enhancing Contextual Privacy inLLMvia Multi-Agent Reasoning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-182",
+    "title": "Tracing the Genealogies of Ideas with Sentence Embeddings",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "It uses sentence embeddings to trace how ideas spread across 19th-century texts, and says widening the search can bring in epistemically marginalised groups. The abstract doesn't say whether the paper analyses bias against these groups or only mentions them as motivation. The full text is needed to check."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-146",
+    "title": "UMUTeam atSemEval-2026 Task 10: Transformer Ensembles for Conspiratorial Span Extraction and Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-116",
+    "title": "Neural-Symbolic Solver for Math Word Problems with Auxiliary Tasks",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-184",
+    "title": "Continuous Attentive Multimodal Prompt Tuning for Few-Shot Multimodal Sarcasm Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-067",
+    "title": "SLoW: Select Low-frequency Words! Automatic Dictionary Selection for Translation on Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-078",
+    "title": "Predicting the Relative Difficulty of Single Sentences With and Without Surrounding Context",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-066",
+    "title": "Personal Information Leakage Detection in Conversations",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-010",
+    "title": "Unifying Data Perspectivism and Personalization: An Application to Social Norms",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "The abstract doesn't analyse annotators by demographic group. Medium confidence because annotator-perspective papers sometimes add a demographic analysis in the full text."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-020",
+    "title": "BigAIis Accelerating the Metacrisis: What Can We Do?",
+    "decision": "unclear",
+    "principal_reason": "insufficient abstract",
+    "confidence": "medium",
+    "full_text_needed": "yes",
+    "notes": "The abstract doesn't say whether the language crisis concerns under-represented languages or communities treated from a fairness angle. The full text is needed to check."
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-120",
+    "title": "Cardiverse: HarnessingLLMs for Novel Card Game Prototyping",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-195",
+    "title": "ParHistVis: Visualization of Parallel Multilingual Historical Data",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-147",
+    "title": "Investigating grammatical abstraction in language models using few-shot learning of novel noun gender",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-187",
+    "title": "Rutgers Multimedia Image Processing Lab atSemEval-2023 Task-1: Text-Augmentation-based Approach for Visual Word Sense Disambiguation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-117",
+    "title": "How do you correct run-on sentences it\u2019s not as easy as it seems",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-190",
+    "title": "HCSpec: Two-Tier Horizontal Cascade Speculative Decoding for High-Efficiency Large Language Model Inference",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-003",
+    "title": "A spatially structured empirical Bayes framework for the evaluation of network-wide safety countermeasures.",
+    "decision": "exclude",
+    "principal_reason": "structured/non-language task",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-168",
+    "title": "MoodMetric atSemEval-2026 Task 4:Narrative Story Similarity and Narrative Representation Learning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-046",
+    "title": "Adapting {A}bstract {M}eaning {R}epresentation Parsing to the Clinical Narrative {--} the {SPRING} {THYME} parser",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-160",
+    "title": "One Vector is Not Enough: Entity-Augmented Distributed Semantics for Discourse Relations",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-156",
+    "title": "Monitoring Depression Severity and Symptoms in User-Generated Content: An Annotation Scheme and Guidelines",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-137",
+    "title": "UIUC_BioNLPatSemEval-2021 Task 11: A Cascade of Neural Models for Structuring ScholarlyNLPContributions",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_4",
+    "item_id": "EXC-027",
+    "title": "Using Encipherment to Isolate Conditions for the Successful Fine-tuning of Massively Multilingual Translation Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-172",
+    "title": "Grid Tagging Scheme for Aspect-oriented Fine-grained Opinion Extraction",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-099",
+    "title": "Avengers, Ensemble! Benefits of ensembling in grapheme-to-phoneme prediction",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-192",
+    "title": "FB-Bench: A Fine-Grained Multi-Task Benchmark for EvaluatingLLMs\u2019 Responsiveness to Human Feedback",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-009",
+    "title": "Parsing with a Small Dictionary for Applications such as Text to Speech",
+    "decision": "exclude",
+    "principal_reason": "no abstract",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-188",
+    "title": "DRAFT: Dense Retrieval Augmented Few-shot Topic classifier Framework",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-153",
+    "title": "FacebookAI\u2019sWMT21 News Translation Task Submission",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-020",
+    "title": "BigAIis Accelerating the Metacrisis: What Can We Do?",
+    "decision": "unclear",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "yes",
+    "notes": "Need to explore more detail on full-text"
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-069",
+    "title": "How to Compare Summarizers without Target Length? Pitfalls, Solutions and Re-Examination of the Neural Summarization Literature",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-110",
+    "title": "harapalb atSemEval-2026 Task 4: Multi-Signal Neuro-Symbolic Ensembles for Narrative Similarity",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-082",
+    "title": "Closing the Spatial Execution Gap in Digital Whiteboards via Verifiable Reinforcement Learning",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-161",
+    "title": "Bacteria Biotope Relation Extraction via Lexical Chains and Dependency Graphs",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-056",
+    "title": "Using Morphological Knowledge in Open-Vocabulary Neural Language Models",
+    "decision": "unclear",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "yes",
+    "notes": "Need full text to know whether they discuss about linguistic properties or demographic group"
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-128",
+    "title": "Consistent Translation of Repeated Nouns using Syntactic and Semantic Cues",
+    "decision": "exclude",
+    "principal_reason": "no evidence",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-048",
+    "title": "Adversarial Attack and Defense of Structured Prediction Models",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-043",
+    "title": "Orthographic vs. Semantic Representations for Unsupervised Morphological Paradigm Clustering",
+    "decision": "unclear",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "yes",
+    "notes": "should be checked for demographic axis on full-text"
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-193",
+    "title": "Learning Representation Mapping for Relation Detection in Knowledge Base Question Answering",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-173",
+    "title": "FAtNet: Cost-Effective Approach Towards Mitigating the Linguistic Bias in Speaker Verification Systems",
+    "decision": "include",
+    "principal_reason": "explicitly investigates and mitigates linguistic bias.",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-054",
+    "title": "FastAdaSP: Multitask-Adapted Efficient Inference for Large Speech Language Model",
+    "decision": "exclude",
+    "principal_reason": "focuses on speech not text",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-105",
+    "title": "Active Imitation Learning with Noisy Guidance",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-200",
+    "title": "A Cross-Topic Method for Supervised Relevance Classification",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-024",
+    "title": "Improving Language Generation from Feature-Rich Tree-Structured Data with Relational Graph Convolutional Encoders",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-075",
+    "title": "Detecting Customer Complaint Escalation with Recurrent Neural Networks and Manually-Engineered Features",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-093",
+    "title": "TamilPoliSent 2026: A Shared Task report on Multiclass Political Sentiment Analysis inTamil",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-138",
+    "title": "UNO-DST: Leveraging Unlabelled Data in Zero-Shot Dialogue State Tracking",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-132",
+    "title": "On-the-FlyVLAAdaptation via Test-Time Reinforcement Learning",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-142",
+    "title": "MuSC: Improving Complex Instruction Following with Multi-granularity Self-Contrastive Training",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-036",
+    "title": "The Aftermath ofDrawEduMath: Vision Language Models Underperform with Struggling Students and Misdiagnose Errors",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-169",
+    "title": "Explaining Mixtures of Sources in News Articles",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-191",
+    "title": "Neural Symbolic Machines: Learning Semantic Parsers onFreebase with Weak Supervision",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-151",
+    "title": "Provably Robust and Plausible Counterfactual Explanations for Neural Networks via Robust Optimisation",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-040",
+    "title": "NoMusic - TheNorwegian Multi-Dialectal Slot and Intent Detection Corpus",
+    "decision": "unclear",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "yes",
+    "notes": "Dialects may be associated with geographical"
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-031",
+    "title": "Coupling Global and Local Context for Unsupervised Aspect Extraction",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-001",
+    "title": "Graph Explorer: Training FaithfulKGAgents with Visibility-Grounded Supervision",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-050",
+    "title": "Incorporating Relevance Feedback for Information-Seeking Retrieval using Few-Shot Document Re-Ranking",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-058",
+    "title": "Interpret and Control Dense Retrieval with Sparse Latent Features",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-019",
+    "title": "Robust Adaptation of Large Multimodal Models for Retrieval Augmented Hateful Meme Detection",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-006",
+    "title": "Cree Corpus: A Collection of n\u00eahiyaw\u00eawin Resources",
+    "decision": "unclear",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "yes",
+    "notes": "does not explicitly investigate demographic bias or unfairness but maybe relevant."
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-177",
+    "title": "G-Eval:NLGEvaluation using Gpt-4 with Better Human Alignment",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-085",
+    "title": "Expanding before Inferring: Enhancing Factuality in Large Language Models through Premature Layers Interpolation",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-102",
+    "title": "DoLLMs Plan Like Human Writers? Comparing Journalist Coverage of Press Releases withLLMs",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-017",
+    "title": "BioRelEx 1.0: Biological Relation Extraction Benchmark",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-004",
+    "title": "Counterfactual Matters: Intrinsic Probing For Dialogue State Tracking",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-186",
+    "title": "AMRParsing with Causal Hierarchical Attention and Pointers",
+    "decision": "exclude",
+    "principal_reason": "",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_5",
+    "item_id": "EXC-012",
+    "title": "Book Reviews: Semantique pour l\u2019analyse de la linguistique a linformatique",
+    "decision": "exclude",
+    "principal_reason": "no abstract",
+    "confidence": "",
+    "full_text_needed": "",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-072",
+    "title": "How Do Large Language Models Perform in Dynamical System Modeling",
+    "decision": "exclude",
+    "principal_reason": "structured/non-language task",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Clear exclusion; reason could also be \"no substantive NLP fairness/bias\"."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-172",
+    "title": "Grid Tagging Scheme for Aspect-oriented Fine-grained Opinion Extraction",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-067",
+    "title": "SLoW: Select Low-frequency Words! Automatic Dictionary Selection for Translation on Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-186",
+    "title": "AMRParsing with Causal Hierarchical Attention and Pointers",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-115",
+    "title": "CITADEL: Conditional Token Interaction via Dynamic Lexical Routing for Efficient and Effective Multi-Vector Retrieval",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-189",
+    "title": "Adapting Fake News Detection to the Era of Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Abstract mentions bias of detectors against machine-generated text, which is not a demographic or protected attribute."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-069",
+    "title": "How to Compare Summarizers without Target Length? Pitfalls, Solutions and Re-Examination of the Neural Summarization Literature",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-116",
+    "title": "Neural-Symbolic Solver for Math Word Problems with Auxiliary Tasks",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-032",
+    "title": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop",
+    "decision": "exclude",
+    "principal_reason": "ineligible publication type",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": "No abstract; the title is a proceedings volume, not an individual paper."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-199",
+    "title": "Supervised Optimism Correction: Be Confident WhenLLMs Are Sure",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-049",
+    "title": "A Methodology for Extending Focusing Frameworks",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "No abstract; the title indicates a discourse/focusing topic with no sign of fairness or bias."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-112",
+    "title": "HumSet: Dataset of Multilingual Information Extraction and Classification for Humanitarian Crises Response",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-051",
+    "title": "PSLM: Parallel Generation of Text and Speech withLLMs for Low-Latency Spoken Dialogue Systems",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-141",
+    "title": "Non-autoregressive Text Editing with Copy-aware Latent Alignments",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-190",
+    "title": "HCSpec: Two-Tier Horizontal Cascade Speculative Decoding for High-Efficiency Large Language Model Inference",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-092",
+    "title": "FromBERT\u2018sPoint ofView:Revealing thePrevailingContextualDifferences",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-094",
+    "title": "Retouchdown: Releasing Touchdown onStreetLearn as a Public Resource for Language Grounding Tasks in Street View",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Clear exclusion; reason could also be \"non-text primary modality\" (vision-and-language navigation)."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-028",
+    "title": "Do the Benefits of Joint Models for Relation Extraction Extend to Document-level Tasks?",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "No abstract, the title indicates a relation extraction topic with no sign of fairness or bias."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-058",
+    "title": "Interpret and Control Dense Retrieval with Sparse Latent Features",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-034",
+    "title": "Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-105",
+    "title": "Active Imitation Learning with Noisy Guidance",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-096",
+    "title": "How Can We Know What Language Models Know?",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-036",
+    "title": "The Aftermath ofDrawEduMath: Vision Language Models Underperform with Struggling Students and Misdiagnose Errors",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "medium",
+    "full_text_needed": "no",
+    "notes": "Performance gap is across student proficiency levels, not a demographic or protected attribute; also a vision-language benchmark of handwritten responses."
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-093",
+    "title": "TamilPoliSent 2026: A Shared Task report on Multiclass Political Sentiment Analysis inTamil",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-176",
+    "title": "Typology-Guided Adaptation in Multilingual Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-103",
+    "title": "Unlocking Black-Box Prompt Tuning Efficiency via Zeroth-Order Optimization",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-084",
+    "title": "Revealing and Predicting Online Persuasion Strategy with Elementary Units",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-113",
+    "title": "CamPros atCASE2022 Task 1: Transformer-based Multilingual Protest News Detection",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-040",
+    "title": "NoMusic - TheNorwegian Multi-Dialectal Slot and Intent Detection Corpus",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-066",
+    "title": "Personal Information Leakage Detection in Conversations",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-065",
+    "title": "Diet-KIT: Post-Training Quantization for SpeechLLMs",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-026",
+    "title": "Knowledge Graph Generation From Text",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-121",
+    "title": "Emerging Cross-lingual Structure in Pretrained Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-198",
+    "title": "TablePilot: Recommending Human-Preferred Tabular Data Analysis with Large Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-047",
+    "title": "V-SEAM: Visual Semantic Editing and Attention Modulating for Causal Interpretability of Vision-Language Models",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-089",
+    "title": "Byte-Level Massively Multilingual Semantic Parsing",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-086",
+    "title": "Mitigate Position Bias inLLMs via Scaling a Single Hidden States Channel",
+    "decision": "exclude",
+    "principal_reason": "no demographic/protected attribute",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-107",
+    "title": "Waste Not, Want Not; RecycledGumbel Noise Improves Consistency in Natural Language Generation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-080",
+    "title": "1-2-3 Check: Enhancing Contextual Privacy inLLMvia Multi-Agent Reasoning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-120",
+    "title": "Cardiverse: HarnessingLLMs for Novel Card Game Prototyping",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-196",
+    "title": "Multi-paraphrase Augmentation to Leverage Neural Caption Translation",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-111",
+    "title": "Semantic graph parsing with recurrent neural networkDAGgrammars",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-145",
+    "title": "Improving Long-Context Translation via Self-Supervised Dual Learning",
+    "decision": "exclude",
+    "principal_reason": "no substantive nlp fairness/bias",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  },
+  {
+    "annotator": "Annotator_6",
+    "item_id": "EXC-045",
+    "title": "CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection",
+    "decision": "exclude",
+    "principal_reason": "non-text primary modality",
+    "confidence": "high",
+    "full_text_needed": "no",
+    "notes": ""
+  }
+]

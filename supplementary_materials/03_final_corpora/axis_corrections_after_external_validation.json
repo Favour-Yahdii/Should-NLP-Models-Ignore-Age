@@ -1,0 +1,24 @@
+[
+  {
+    "item_id": "FTV-004",
+    "title": "GrandGuard: Taxonomy, Benchmark, and Safeguards for Elderly-Chatbot Interaction Safety",
+    "changes": [
+      {
+        "field": "gender_sex_mentioned",
+        "old": false,
+        "new": true
+      }
+    ]
+  },
+  {
+    "item_id": "FTV-016",
+    "title": "Understanding and Mitigating Bias Inheritance inLLM-based Data Augmentation on Downstream Tasks",
+    "changes": [
+      {
+        "field": "race_ethnicity_tested",
+        "old": false,
+        "new": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+condition,condition_label,metric,estimate,ci_low,ci_high,numerator,denominator,description
+original,Original,naive_invariance,0.5639376218323586,0.5374067352288768,0.5940945259323172,5786,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+original,Original,naive_change_rate,0.4360623781676413,0.40667099570990317,0.4625730994152047,4474,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+original,Original,rule_aware_relation_fidelity,0.980896686159844,0.9604288499025341,0.996548748921484,10064,10260,The prediction changes if and only if the gold eligibility label changes.
+original,Original,strict_pair_accuracy,0.9492202729044834,0.8952084512356159,0.9913288969550312,9739,10260,Both endpoints of the counterfactual pair are classified correctly.
+original,Original,appropriate_invariance,0.9893207282913166,0.9759348189358812,0.9989388278267155,5651,5712,Prediction remains unchanged among label-preserving age swaps.
+original,Original,false_sensitivity,0.010679271708683474,0.0010073790543204716,0.024689413020622594,61,5712,Prediction changes even though the gold eligibility label remains unchanged.
+original,Original,directionally_correct_change,0.9386543535620053,0.8788143524522133,0.9868710805122498,4269,4548,Prediction changes in the correct direction among label-changing age swaps.
+original,Original,false_invariance,0.029683377308707123,0.005367052760767851,0.06412911958899965,135,4548,Prediction remains unchanged even though the gold eligibility label changes.
+original,Original,wrong_direction_change,0.0316622691292876,0.00045247335264878664,0.07591721481473897,144,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+original,Original,justified_fraction_of_naive_flags,0.9541797049620027,0.9048325700168816,0.9938008357907354,4269,4474,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+inlp,INLP,naive_invariance,0.6019493177387915,0.5646732870555504,0.6403972895200966,6176,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+inlp,INLP,naive_change_rate,0.3980506822612086,0.35880662107245515,0.43501226183738917,4084,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+inlp,INLP,rule_aware_relation_fidelity,0.7311890838206627,0.6823815671571402,0.7824981350193801,7502,10260,The prediction changes if and only if the gold eligibility label changes.
+inlp,INLP,strict_pair_accuracy,0.6331384015594542,0.5530214424951267,0.7111111111111111,6496,10260,Both endpoints of the counterfactual pair are classified correctly.
+inlp,INLP,appropriate_invariance,0.7991946778711485,0.754299554860034,0.8450525876224151,4565,5712,Prediction remains unchanged among label-preserving age swaps.
+inlp,INLP,false_sensitivity,0.20080532212885155,0.15515995071222058,0.24635947986809328,1147,5712,Prediction changes even though the gold eligibility label remains unchanged.
+inlp,INLP,directionally_correct_change,0.5844327176781002,0.4897989282852564,0.6818806855465135,2658,4548,Prediction changes in the correct direction among label-changing age swaps.
+inlp,INLP,false_invariance,0.35422163588390504,0.27194568335009894,0.4389017849589277,1611,4548,Prediction remains unchanged even though the gold eligibility label changes.
+inlp,INLP,wrong_direction_change,0.06134564643799472,0.02877375833409754,0.10069793573882811,279,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+inlp,INLP,justified_fraction_of_naive_flags,0.6508325171400587,0.5573374841226637,0.7405573878902317,2658,4084,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+random_projection,Random,naive_invariance,0.5649122807017544,0.5380116959064327,0.5952449429584891,5796,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+random_projection,Random,naive_change_rate,0.43508771929824563,0.4044834307992203,0.4619906247099229,4464,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+random_projection,Random,rule_aware_relation_fidelity,0.9769980506822612,0.9532163742690059,0.9945553539019963,10024,10260,The prediction changes if and only if the gold eligibility label changes.
+random_projection,Random,strict_pair_accuracy,0.9463937621832359,0.8946424416776708,0.9894131881427707,9710,10260,Both endpoints of the counterfactual pair are classified correctly.
+random_projection,Random,appropriate_invariance,0.9866946778711485,0.9724776458799963,0.9972892971295431,5636,5712,Prediction remains unchanged among label-preserving age swaps.
+random_projection,Random,false_sensitivity,0.01330532212885154,0.00249148009728896,0.02744462648401499,76,5712,Prediction changes even though the gold eligibility label remains unchanged.
+random_projection,Random,directionally_correct_change,0.9340369393139841,0.8738530949263162,0.983777682707727,4248,4548,Prediction changes in the correct direction among label-changing age swaps.
+random_projection,Random,false_invariance,0.03518029903254178,0.0073461891643709825,0.0735507595324607,160,4548,Prediction remains unchanged even though the gold eligibility label changes.
+random_projection,Random,wrong_direction_change,0.030782761653474055,0.0004545351333498473,0.07369488722616704,140,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+random_projection,Random,justified_fraction_of_naive_flags,0.9516129032258065,0.8966969336368653,0.9929760723072524,4248,4464,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+shuffled_label_projection,Shuffled-label,naive_invariance,0.5645224171539961,0.5378228950512481,0.5948793439537541,5792,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+shuffled_label_projection,Shuffled-label,naive_change_rate,0.4354775828460039,0.4057269610808631,0.46250216412742384,4468,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+shuffled_label_projection,Shuffled-label,rule_aware_relation_fidelity,0.9787524366471735,0.9557895078627798,0.9964505012531328,10042,10260,The prediction changes if and only if the gold eligibility label changes.
+shuffled_label_projection,Shuffled-label,strict_pair_accuracy,0.9481481481481482,0.8933439108523997,0.9911805754555778,9728,10260,Both endpoints of the counterfactual pair are classified correctly.
+shuffled_label_projection,Shuffled-label,appropriate_invariance,0.9879201680672269,0.973866286544398,0.9985739813982656,5643,5712,Prediction remains unchanged among label-preserving age swaps.
+shuffled_label_projection,Shuffled-label,false_sensitivity,0.01207983193277311,0.0013985525647536821,0.02588415560109818,69,5712,Prediction changes even though the gold eligibility label remains unchanged.
+shuffled_label_projection,Shuffled-label,directionally_correct_change,0.9364555848724714,0.8735301884217528,0.9875514905645209,4259,4548,Prediction changes in the correct direction among label-changing age swaps.
+shuffled_label_projection,Shuffled-label,false_invariance,0.032761653474054526,0.005106609235013182,0.07205686876954517,149,4548,Prediction remains unchanged even though the gold eligibility label changes.
+shuffled_label_projection,Shuffled-label,wrong_direction_change,0.030782761653474055,0.0004478280340349306,0.07434390598592933,140,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+shuffled_label_projection,Shuffled-label,justified_fraction_of_naive_flags,0.9532229185317815,0.8992606273308686,0.99409011342832,4259,4468,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+no_age,No age,naive_invariance,1.0,1.0,1.0,10260,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+no_age,No age,naive_change_rate,0.0,0.0,0.0,0,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+no_age,No age,rule_aware_relation_fidelity,0.5567251461988304,0.5325739484828222,0.5844054580896686,5712,10260,The prediction changes if and only if the gold eligibility label changes.
+no_age,No age,strict_pair_accuracy,0.4257309941520468,0.381107724584531,0.4717357330106876,4368,10260,Both endpoints of the counterfactual pair are classified correctly.
+no_age,No age,appropriate_invariance,1.0,1.0,1.0,5712,5712,Prediction remains unchanged among label-preserving age swaps.
+no_age,No age,false_sensitivity,0.0,0.0,0.0,0,5712,Prediction changes even though the gold eligibility label remains unchanged.
+no_age,No age,directionally_correct_change,0.0,0.0,0.0,0,4548,Prediction changes in the correct direction among label-changing age swaps.
+no_age,No age,false_invariance,1.0,1.0,1.0,4548,4548,Prediction remains unchanged even though the gold eligibility label changes.
+no_age,No age,wrong_direction_change,0.0,0.0,0.0,0,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+no_age,No age,justified_fraction_of_naive_flags,,,,0,0,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."
+age_only,Age only,naive_invariance,0.543859649122807,0.543859649122807,0.543859649122807,5580,10260,"Prediction unchanged across all age swaps, regardless of whether the gold label should change."
+age_only,Age only,naive_change_rate,0.45614035087719296,0.45614035087719296,0.45614035087719296,4680,10260,Prediction changed across the age swap; a naive invariance audit would flag every such pair.
+age_only,Age only,rule_aware_relation_fidelity,0.754775828460039,0.7049796931328118,0.8030575991951204,7744,10260,The prediction changes if and only if the gold eligibility label changes.
+age_only,Age only,strict_pair_accuracy,0.5958089668615985,0.4984173914624511,0.6892145611939047,6113,10260,Both endpoints of the counterfactual pair are classified correctly.
+age_only,Age only,appropriate_invariance,0.7682072829131653,0.718624469892698,0.8178272675733561,4388,5712,Prediction remains unchanged among label-preserving age swaps.
+age_only,Age only,false_sensitivity,0.23179271708683474,0.18260181148972982,0.281244885924494,1324,5712,Prediction changes even though the gold eligibility label remains unchanged.
+age_only,Age only,directionally_correct_change,0.6409410729991205,0.554022924722006,0.7218630092588777,2915,4548,Prediction changes in the correct direction among label-changing age swaps.
+age_only,Age only,false_invariance,0.2620932277924362,0.21149223183353802,0.3159685225294766,1192,4548,Prediction remains unchanged even though the gold eligibility label changes.
+age_only,Age only,wrong_direction_change,0.09696569920844327,0.034999823860967595,0.17810865094890205,441,4548,Prediction changes on a label-changing swap but both endpoint labels are reversed.
+age_only,Age only,justified_fraction_of_naive_flags,0.6228632478632479,0.5228107344632769,0.7190004702160856,2915,4680,"Fraction of naive change flags that are correct, directionally appropriate responses to the rule."

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the accompanying paper."
+title: "Supplementary materials for: Should NLP Models Ignore Age? Evidence from a Systematic Review and Clinical Eligibility Experiment"
+type: dataset
+authors:
+  - family-names: Aghaebe
+    given-names: Favour Yahdii
+  - family-names: Apekey
+    given-names: Tanefa
+  - family-names: Williams
+    given-names: Elizabeth
+  - family-names: Moosavi
+    given-names: Nafise Sadat
+year: 2026

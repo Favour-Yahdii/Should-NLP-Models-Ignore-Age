@@ -1,0 +1,50 @@
+{
+  "remove_from_wider_corpus": [
+    {
+      "item_id": "FTV-012",
+      "title": "LVLM-Compress-Bench: Benchmarking the Broader Impact of Large Vision-Language Model Compression"
+    },
+    {
+      "item_id": "FTV-014",
+      "title": "Resampled Datasets Are Not Enough: Mitigating Societal Bias Beyond Single Attributes"
+    },
+    {
+      "item_id": "FTV-017",
+      "title": "BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models"
+    },
+    {
+      "item_id": "FTV-020",
+      "title": "Multi-Modal Bias: Introducing a Framework for Stereotypical Bias Assessment beyond Gender and Race in Vision\u2013Language Models"
+    },
+    {
+      "item_id": "FTV-022",
+      "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects"
+    },
+    {
+      "item_id": "FTV-024",
+      "title": "What are Foundation Models Cooking in the Post-Soviet World?"
+    }
+  ],
+  "axis_code_corrections_for_retained_papers": [
+    {
+      "item_id": "FTV-004",
+      "title": "GrandGuard: Taxonomy, Benchmark, and Safeguards for Elderly-Chatbot Interaction Safety",
+      "changes": {
+        "gender_sex_mentioned": {
+          "model": "no",
+          "human": "yes"
+        }
+      }
+    },
+    {
+      "item_id": "FTV-016",
+      "title": "Understanding and Mitigating Bias Inheritance inLLM-based Data Augmentation on Downstream Tasks",
+      "changes": {
+        "race_ethnicity_tested": {
+          "model": "no",
+          "human": "yes"
+        }
+      }
+    }
+  ]
+}

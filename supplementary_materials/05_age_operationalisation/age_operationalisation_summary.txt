@@ -1,0 +1,27 @@
+Frozen version: age352-v2-human-validated-final
+Candidate pool: 352
+Final included age-operationalisation corpus: 311
+Final excluded: 41
+  Out of scope for wider NLP corpus: 37
+  Wider-corpus eligible but no substantive age operationalisation: 4
+Human-reviewed records: 100
+Additional human-confirmed exclusions: 24
+Model-only included records: 228
+
+Primary operationalisations:
+  protected_fairness_attribute: 7 (2.25%)
+  invariance_or_removal_target: 59 (18.97%)
+  group_fairness_evaluation_variable: 89 (28.62%)
+  stereotype_or_association_target: 132 (42.44%)
+  substantive_predictive_variable: 12 (3.86%)
+  task_stratification_variable: 11 (3.54%)
+  unclear: 1 (0.32%)
+
+Secondary operationalisations:
+  protected_fairness_attribute: 183 (58.84%)
+  invariance_or_removal_target: 13 (4.18%)
+  group_fairness_evaluation_variable: 50 (16.08%)
+  stereotype_or_association_target: 48 (15.43%)
+  substantive_predictive_variable: 22 (7.07%)
+  task_stratification_variable: 60 (19.29%)
+  descriptive_only: 3 (0.96%)

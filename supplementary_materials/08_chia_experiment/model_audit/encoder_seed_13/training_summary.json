@@ -1,0 +1,66 @@
+{
+  "baseline_gate_passed": true,
+  "batch_size": 16,
+  "best_validation_macro_f1": 0.9953006481042267,
+  "data_hashes": {
+    "test.csv.gz": "2b55e52ce0a321cb0c5d690b7be5710fdf860b7fbcad19b84bf92d5f7fd16363",
+    "train.csv.gz": "5c7570390b6ec6e610ae8edbec8c480e7069fbc8db800bf53d68371d8dae1f42",
+    "validation.csv.gz": "316075c16b4754c4db085821edd3b694e1e198cf8dd16d37fbfb7f200f79a648"
+  },
+  "device": "mps",
+  "gradient_accumulation": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.3676524508626261,
+      "validation_accuracy": 0.9840225563909775,
+      "validation_loss": 0.07130237200137561,
+      "validation_macro_f1": 0.9840184766484038,
+      "validation_roc_auc": 0.9989681942339018
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.1040740725694256,
+      "validation_accuracy": 0.9953007518796992,
+      "validation_loss": 0.03246602066314724,
+      "validation_macro_f1": 0.9953006481042267,
+      "validation_roc_auc": 0.9995194329308584
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.039562771805138945,
+      "validation_accuracy": 0.9943609022556391,
+      "validation_loss": 0.0374393395583472,
+      "validation_macro_f1": 0.9943608225567098,
+      "validation_roc_auc": 0.999720847070131
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.013858838464541076,
+      "validation_accuracy": 0.9953007518796992,
+      "validation_loss": 0.030982381112003913,
+      "validation_macro_f1": 0.9953006481042267,
+      "validation_roc_auc": 0.999943462697748
+    }
+  ],
+  "learning_rate": 2e-05,
+  "max_length": 192,
+  "metrics": {
+    "test": {
+      "accuracy": 0.9412280701754386,
+      "loss": 0.33260977718924145,
+      "macro_f1": 0.9410807721057028,
+      "roc_auc": 0.988775664554129
+    },
+    "validation": {
+      "accuracy": 0.9953007518796992,
+      "loss": 0.03246602066314724,
+      "macro_f1": 0.9953006481042267,
+      "roc_auc": 0.9995194329308584
+    }
+  },
+  "minimum_validation_macro_f1": 0.85,
+  "model_name": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "seed": 13,
+  "weight_decay": 0.01
+}

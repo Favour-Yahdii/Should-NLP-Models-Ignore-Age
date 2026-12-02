@@ -1,0 +1,56 @@
+{
+  "corpus_size": 311,
+  "human_validated_sample_size": 60,
+  "model_coded_not_human_verified": 251,
+  "review_complete": 60,
+  "fully_agree": 60,
+  "fully_agree_percent": 100.0,
+  "fully_agree_wilson_95_ci_percent": [
+    93.98,
+    100.0
+  ],
+  "evidence_verified": 60,
+  "evidence_verified_percent": 100.0,
+  "evidence_verified_wilson_95_ci_percent": [
+    93.98,
+    100.0
+  ],
+  "records_with_corrections": 0,
+  "reviewer_confidence_counts": {
+    "high": 59,
+    "medium": 1
+  },
+  "sample_components_nonexclusive": {
+    "original_purposive_sample": 39,
+    "logical_consistency_cases": 12,
+    "low_model_confidence_cases": 2,
+    "rare_category_cases": 12
+  },
+  "conceptual_category_counts": {
+    "measurement_audit_or_detection_use": 203,
+    "potentially_overbroad_invariance": 52,
+    "conditionally_justified_sensitivity": 26,
+    "justified_invariance": 18,
+    "contestable_tradeoff": 6,
+    "justified_sensitivity": 4,
+    "insufficiently_justified_sensitivity": 1,
+    "privacy_motivated_removal": 1
+  },
+  "paper_position_counts": {
+    "preserve_for_measurement_or_audit": 139,
+    "remove_or_suppress": 62,
+    "compare_or_audit_without_recommendation": 47,
+    "conditionally_use_when_relevant": 37,
+    "detect_or_prevent_discrimination": 16,
+    "preserve_for_task": 10
+  },
+  "practical_recommendation_counts": {
+    "retain_for_audit_or_measurement": 193,
+    "conditionally_preserve": 62,
+    "separate_audit_from_deployment_use": 32,
+    "mitigate_or_remove": 21,
+    "preserve_for_task": 2,
+    "replace_with_more_direct_variable": 1
+  },
+  "important_limitation": "The 60-paper sample was purposively selected and reviewed by one reviewer. The 100% agreement rate is a validation result for this targeted sample, not an unbiased estimate of error across all 311 papers or an inter-rater reliability statistic."
+}

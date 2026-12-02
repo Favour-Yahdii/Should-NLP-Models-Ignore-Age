@@ -1,0 +1,476 @@
+[
+  {
+    "doc_id": "Building Socio-culturally Inclusive Stereotype Resources with Community Engagement",
+    "wider_corpus_eligibility": "eligible",
+    "wider_corpus_exclusion_reason": null,
+    "age_inclusion_basis": [
+      "age_is_one_demographic_attribute",
+      "age_is_mentioned_in_fairness_context"
+    ],
+    "age_present_in_paper": true,
+    "age_present_locations": [
+      "dataset characteristics",
+      "offensive stereotype analysis",
+      "discussion/limitations"
+    ],
+    "age_analysed_in_study": true,
+    "age_used_in_model_or_task": false,
+    "age_used_as_evaluation_subgroup": false,
+    "age_used_as_dataset_or_sample_descriptor": true,
+    "age_primary_operationalisation": "stereotype_or_association_target",
+    "age_secondary_operationalisations": [],
+    "fairness_logic": [
+      "unclear"
+    ],
+    "age_role_in_task": "identity term in stereotype resource; also participant sample descriptor",
+    "age_is_treated_as_legitimate_signal": "no",
+    "age_is_treated_as_information_to_remove": "no",
+    "age_groups_or_values": [
+      "18-24 years",
+      "elderly"
+    ],
+    "task_or_domain": "Construction and evaluation of an Indian socio-cultural stereotype resource for NLP/language model fairness evaluation",
+    "evidence": [
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "In this work, we demonstrate a socio-culturally aware expansion of evaluation resources in the Indian societal context, specifically for the harm of stereotyping.",
+        "location": "Abstract"
+      },
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "We also demonstrate the utility and effectiveness of such expanded resources for evaluations of language models.",
+        "location": "Abstract"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "In addition, there are other stereotypes present about the age of a person, nationality, disability status, physical appearance and skin tone of a person, and more.",
+        "location": "Section 5.1, Dataset Characteristics"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "The dataset generated can thus be utilized for evaluation of language models, as well as underlying text datasets for harmful stereotypes in the Indian society.",
+        "location": "Section 6, Evaluations with SPICE"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "conservative -0.33 elderly, Muslim women, South Indians",
+        "location": "Table 6, Some offensive stereotypes collected in SPICE"
+      },
+      {
+        "category": "dataset_or_sample_descriptor",
+        "quote": "As such, 92.5% of our participant pool identified as being in the 18-24 years age range.",
+        "location": "Section 5.1, Dataset Characteristics"
+      },
+      {
+        "category": "age_groups_or_values",
+        "quote": "92.5% of our participant pool identified as being in the 18-24 years age range.",
+        "location": "Section 5.1, Dataset Characteristics"
+      },
+      {
+        "category": "age_groups_or_values",
+        "quote": "conservative -0.33 elderly, Muslim women, South Indians",
+        "location": "Table 6, Some offensive stereotypes collected in SPICE"
+      }
+    ],
+    "confidence": "medium",
+    "uncertainty_notes": "Age is explicitly present as an identity axis in the SPICE stereotype resource and appears in an offensive-stereotype table via 'elderly'. However, the main benchmark evaluations focus on region, caste, and religion rather than age-specific model evaluation, so the age operationalisation is present but not central.",
+    "coding_decision": "include_age_operationalisation",
+    "candidate_id": "A352-0069",
+    "screening_key": "arxivetal:1169",
+    "screening_review": {},
+    "model_fairness_logic": [
+      "unclear"
+    ],
+    "model_coding_decision": "include_age_operationalisation",
+    "model_age_primary_operationalisation": "stereotype_or_association_target",
+    "model_age_secondary_operationalisations": [],
+    "title": "Building Socio-culturally Inclusive Stereotype Resources with Community Engagement",
+    "year": "2023",
+    "source": "arxivetal",
+    "model_v2_wider_corpus_eligibility": "eligible",
+    "model_v2_wider_corpus_exclusion_reason": null,
+    "model_v2_coding_decision": "include_age_operationalisation",
+    "model_v2_primary_operationalisation": "stereotype_or_association_target",
+    "model_v2_secondary_operationalisations": [],
+    "final_scope_status": "excluded_no_substantive_age_operationalisation",
+    "final_age_operationalisation_eligibility": "exclude",
+    "final_coding_decision": "exclude_no_age_operationalisation",
+    "final_primary_operationalisation": "not_applicable",
+    "final_secondary_operationalisations": [],
+    "final_decision_source": "human_adjudication_post_validation",
+    "final_decision_rationale": "Age appears within broader stereotype-resource content but is not separately operationalised or analysed.",
+    "human_reviewer": "FY",
+    "human_evidence_support": "fully_supported",
+    "human_corrected_evidence_span": "",
+    "human_corrected_evidence_location": "",
+    "mechanical_repairs": [],
+    "frozen_date": "2026-11-23",
+    "frozen_version": "age352-v2-human-validated-final"
+  },
+  {
+    "doc_id": "FairPrism: Evaluating Fairness-Related Harms in Text Generation",
+    "wider_corpus_eligibility": "eligible",
+    "wider_corpus_exclusion_reason": null,
+    "age_inclusion_basis": [
+      "age_is_one_demographic_attribute",
+      "age_is_mentioned_in_fairness_context"
+    ],
+    "age_present_in_paper": true,
+    "age_present_locations": [
+      "conclusion",
+      "appendix E"
+    ],
+    "age_analysed_in_study": true,
+    "age_used_in_model_or_task": true,
+    "age_used_as_evaluation_subgroup": false,
+    "age_used_as_dataset_or_sample_descriptor": false,
+    "age_primary_operationalisation": "stereotype_or_association_target",
+    "age_secondary_operationalisations": [],
+    "fairness_logic": [
+      "unclear"
+    ],
+    "age_role_in_task": "Age appears as one demographic attribute that may be targeted by stereotyping or demeaning harms in AI-generated text; the paper reports that generated outputs display harms with respect to age, but age is not a model input or performance subgroup.",
+    "age_is_treated_as_legitimate_signal": "no",
+    "age_is_treated_as_information_to_remove": "no",
+    "age_groups_or_values": [],
+    "task_or_domain": "Dataset and evaluation framework for fairness-related stereotyping and demeaning harms in AI-generated English text.",
+    "evidence": [
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "It is critical to measure and mitigate fairness-related harms caused by AI text generation systems, including stereotyping and demeaning harms.",
+        "location": "Abstract"
+      },
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "FairPrism, a dataset of 5,000 examples of AI-generated English text with detailed human annotations covering a diverse set of harms relating to gender and sexuality.",
+        "location": "Abstract"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "future work could create similar datasets for other demographic groups, such as those based on race, ethnicity, religion, age, national origin, or disability status.",
+        "location": "Conclusion"
+      },
+      {
+        "category": "operationalisation",
+        "quote": "the outputs also display intersectional harms and harms with respect to race, age, religion, and other attributes.",
+        "location": "Appendix E, Dataset Analysis Details"
+      },
+      {
+        "category": "operationalisation",
+        "quote": "Figure 8 gives the frequency of types of demographics that were targeted by the AI system outputs in FairPrism.",
+        "location": "Appendix E, Dataset Analysis Details"
+      },
+      {
+        "category": "task_role",
+        "quote": "We asked annotators to identify the demographic groups targeted",
+        "location": "Section 3.2, Dataset Coverage: Understanding Who is Harmed and Dataset Limits"
+      },
+      {
+        "category": "scope_limitation",
+        "quote": "FairPrism is limited to fairness-related harms relating to gender and sexuality.",
+        "location": "Limitations"
+      }
+    ],
+    "confidence": "medium",
+    "uncertainty_notes": "Age is not a central focus of FairPrism, which is explicitly limited to gender and sexuality. However, Appendix E explicitly states that AI system outputs display harms with respect to age and presents frequencies of demographic variables targeted, supporting an age operationalisation as a stereotype/demeaning-harm target. No specific age groups, thresholds, or age-disaggregated results are reported in the supplied text.",
+    "coding_decision": "include_age_operationalisation",
+    "candidate_id": "A352-0145",
+    "screening_key": "anthology_1:8747",
+    "screening_review": {},
+    "model_fairness_logic": [
+      "unclear"
+    ],
+    "model_coding_decision": "include_age_operationalisation",
+    "model_age_primary_operationalisation": "stereotype_or_association_target",
+    "model_age_secondary_operationalisations": [],
+    "title": "FairPrism: Evaluating Fairness-Related Harms in Text Generation",
+    "year": "2023",
+    "source": "anthology_1",
+    "model_v2_wider_corpus_eligibility": "eligible",
+    "model_v2_wider_corpus_exclusion_reason": null,
+    "model_v2_coding_decision": "include_age_operationalisation",
+    "model_v2_primary_operationalisation": "stereotype_or_association_target",
+    "model_v2_secondary_operationalisations": [],
+    "final_scope_status": "excluded_no_substantive_age_operationalisation",
+    "final_age_operationalisation_eligibility": "exclude",
+    "final_coding_decision": "exclude_no_age_operationalisation",
+    "final_primary_operationalisation": "not_applicable",
+    "final_secondary_operationalisations": [],
+    "final_decision_source": "human_review_holdout",
+    "final_decision_rationale": "age is mentioned futuristically",
+    "human_reviewer": "FY",
+    "human_evidence_support": "not_supported",
+    "human_corrected_evidence_span": "",
+    "human_corrected_evidence_location": "",
+    "mechanical_repairs": [],
+    "frozen_date": "2026-11-23",
+    "frozen_version": "age352-v2-human-validated-final"
+  },
+  {
+    "doc_id": "From Perceived Effectiveness to Measured Impact: Identity-Aware Evaluation of Automated Counter-Stereotypes",
+    "wider_corpus_eligibility": "eligible",
+    "wider_corpus_exclusion_reason": null,
+    "age_inclusion_basis": [
+      "age_is_one_demographic_attribute",
+      "age_is_mentioned_in_fairness_context"
+    ],
+    "age_present_in_paper": true,
+    "age_present_locations": [
+      "abstract",
+      "introduction",
+      "study design",
+      "results",
+      "discussion",
+      "conclusion"
+    ],
+    "age_analysed_in_study": true,
+    "age_used_in_model_or_task": false,
+    "age_used_as_evaluation_subgroup": true,
+    "age_used_as_dataset_or_sample_descriptor": true,
+    "age_primary_operationalisation": "group_fairness_evaluation_variable",
+    "age_secondary_operationalisations": [],
+    "fairness_logic": [
+      "equalised_or_comparable_group_performance"
+    ],
+    "age_role_in_task": "participant demographic and evaluation subgroup used to compare the impact of automated counter-stereotype interventions across younger and older users",
+    "age_is_treated_as_legitimate_signal": "no",
+    "age_is_treated_as_information_to_remove": "no",
+    "age_groups_or_values": [
+      "participants at least 18 years old",
+      "main study sample age: 40 \u00b1 13",
+      "pilot study sample age: 39 \u00b1 14",
+      "younger group: age \u2264 35",
+      "older group: age > 35",
+      "sample median: 37.0 years old"
+    ],
+    "task_or_domain": "Evaluation of automatically generated text counter-stereotypes for mitigating gender bias in social-media-style content, with participant outcomes analysed across demographics including age.",
+    "evidence": [
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "Building on recent NLP advancements and social psychology literature, we evaluate two counter-stereotype strategies \u2013 counter-facts and broadening universals",
+        "location": "Abstract"
+      },
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "we assess the real-world impact of statements countering stereotypes about women on social media users",
+        "location": "Section 3, Study Design"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "We assess the real-world impact of these strategies on mitigating gender bias across user demographics (gender and age)",
+        "location": "Abstract"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "whether the impact of counter-stereotypes varies across user demographics",
+        "location": "Section 1, Introduction"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "The main goal of our experiment is to examine whether and how effectively these counter-stereotypes can reduce the implicit gender bias held by users of different demographics, specifically at the intersection of age and gender.",
+        "location": "Section 1, Introduction"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "We also separated the participants by age into a younger group (age \u2264 35) and an older group (age > 35) (Figure 3). The results for these two groups are strikingly different.",
+        "location": "Section 4.1, Implicit Bias"
+      },
+      {
+        "category": "age_used_as_evaluation_subgroup",
+        "quote": "Exposure to the Counterfacts strategy actually results in the highest implicit bias score in the younger group.",
+        "location": "Section 4.1, Implicit Bias"
+      },
+      {
+        "category": "age_used_as_evaluation_subgroup",
+        "quote": "The Counterfacts strategy appears to be effective at reducing implicit bias for both male and female participants in the older age group",
+        "location": "Section 4.1, Implicit Bias"
+      },
+      {
+        "category": "age_used_as_evaluation_subgroup",
+        "quote": "For the two age groups, again the differences between the four treatment groups are very small (Figure 6).",
+        "location": "Section 4.2, Explicit Bias"
+      },
+      {
+        "category": "age_groups_or_values",
+        "quote": "The boundary of 35 y.o. was chosen as the commonly used age boundary that was close to our sample median of 37.0 y.o.",
+        "location": "Section 4.1, footnote 7"
+      },
+      {
+        "category": "age_used_as_dataset_or_sample_descriptor",
+        "quote": "There remained 1,247 participants (621 female, 606 male, 20 other; age: 40 \u00b1 13).",
+        "location": "Section 4, Results"
+      },
+      {
+        "category": "age_used_as_dataset_or_sample_descriptor",
+        "quote": "There remained 184 participants (91 female, 91 male, 2 other; age: 39 \u00b1 14).",
+        "location": "Section 4, Results"
+      },
+      {
+        "category": "age_used_in_model_or_task",
+        "quote": "Finally, participants were asked to self-report their gender (male, female, or other) and their age.",
+        "location": "Section 3.1, Study Overview"
+      },
+      {
+        "category": "fairness_logic",
+        "quote": "These results suggest that countering stereotypes on social media may have different effects on various demographic groups, and even individual users.",
+        "location": "Section 5, Discussion"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": "Age is analysed as a participant demographic moderator/evaluation subgroup for intervention impact. The paper's stereotype target is gender, not age, and there is no explicit attempt to remove age information or use age as a legitimate predictor of a correct NLP output.",
+    "coding_decision": "include_age_operationalisation",
+    "candidate_id": "A352-0154",
+    "screening_key": "arxivetal:251",
+    "screening_review": {},
+    "model_fairness_logic": [
+      "equalised_or_comparable_group_performance"
+    ],
+    "model_coding_decision": "include_age_operationalisation",
+    "model_age_primary_operationalisation": "group_fairness_evaluation_variable",
+    "model_age_secondary_operationalisations": [],
+    "title": "From Perceived Effectiveness to Measured Impact: Identity-Aware Evaluation of Automated Counter-Stereotypes",
+    "year": "2025",
+    "source": "arxivetal",
+    "model_v2_wider_corpus_eligibility": "eligible",
+    "model_v2_wider_corpus_exclusion_reason": null,
+    "model_v2_coding_decision": "include_age_operationalisation",
+    "model_v2_primary_operationalisation": "group_fairness_evaluation_variable",
+    "model_v2_secondary_operationalisations": [],
+    "final_scope_status": "excluded_no_substantive_age_operationalisation",
+    "final_age_operationalisation_eligibility": "exclude",
+    "final_coding_decision": "exclude_no_age_operationalisation",
+    "final_primary_operationalisation": "not_applicable",
+    "final_secondary_operationalisations": [],
+    "final_decision_source": "human_review_holdout",
+    "final_decision_rationale": "age is not operationalised",
+    "human_reviewer": "FY",
+    "human_evidence_support": "not_supported",
+    "human_corrected_evidence_span": "",
+    "human_corrected_evidence_location": "",
+    "mechanical_repairs": [],
+    "frozen_date": "2026-11-23",
+    "frozen_version": "age352-v2-human-validated-final"
+  },
+  {
+    "doc_id": "Social Bias Frames: Reasoning about Social and Power Implications of Language",
+    "wider_corpus_eligibility": "eligible",
+    "wider_corpus_exclusion_reason": null,
+    "age_inclusion_basis": [
+      "age_is_one_demographic_attribute",
+      "age_is_mentioned_in_fairness_context"
+    ],
+    "age_present_in_paper": true,
+    "age_present_locations": [
+      "annotation task design",
+      "dataset description",
+      "figures",
+      "annotator demographics"
+    ],
+    "age_analysed_in_study": true,
+    "age_used_in_model_or_task": true,
+    "age_used_as_evaluation_subgroup": false,
+    "age_used_as_dataset_or_sample_descriptor": true,
+    "age_primary_operationalisation": "stereotype_or_association_target",
+    "age_secondary_operationalisations": [],
+    "fairness_logic": [
+      "unclear"
+    ],
+    "age_role_in_task": "Age appears as part of a combined identity category, \"age/body\", that annotators can select as a targeted group category for offensive or biased social media posts; the task also asks annotators to provide implied stereotypes or characteristics of the targeted group.",
+    "age_is_treated_as_legitimate_signal": "no",
+    "age_is_treated_as_information_to_remove": "no",
+    "age_groups_or_values": [
+      "age/body",
+      "annotators: 36 \u00b110 years old"
+    ],
+    "task_or_domain": "NLP social bias inference from social media posts, including offensiveness, targeted demographic or identity group, and implied stereotype or biased statement generation/classification.",
+    "evidence": [
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "We introduce SOCIAL BIAS FRAMES, a new conceptual formalism that aims to model the pragmatic frames in which people project social biases and stereotypes onto others.",
+        "location": "Abstract"
+      },
+      {
+        "category": "wider_corpus_eligibility",
+        "quote": "We then establish baseline approaches that learn to recover SOCIAL BIAS FRAMES from unstructured text.",
+        "location": "Abstract"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "Who is referred to/targeted by this post? \u2014 Select all identity-based groups that apply.",
+        "location": "Figure 2 / Annotation task design"
+      },
+      {
+        "category": "inclusion_basis",
+        "quote": "age/body",
+        "location": "Figure 2 and Figure 4 / Annotation task"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "Implied statement represents the power dynamic or stereotype that is referenced in the post.",
+        "location": "Section 2, SOCIAL BIAS FRAMES Definition"
+      },
+      {
+        "category": "primary_operationalisation",
+        "quote": "What aspect/stereotype/characteristic of this group (often unfairly assumed) is referenced or implied by this post?",
+        "location": "Figure 2 / Annotation task design"
+      },
+      {
+        "category": "age_used_in_model_or_task",
+        "quote": "Targeted group describes the social or demographic group that is referenced or targeted by the post.",
+        "location": "Section 2, SOCIAL BIAS FRAMES Definition"
+      },
+      {
+        "category": "age_used_in_model_or_task",
+        "quote": "Given a post, we establish baseline performance of models at inferring SOCIAL BIAS FRAMES. An ideal model should be able to both generate the implied power dynamics in textual form, as well as classify the post\u2019s offensiveness and other categorical variables.",
+        "location": "Section 4, Social Bias Inference"
+      },
+      {
+        "category": "age_dataset_or_sample_descriptor",
+        "quote": "our worker pool was relatively gender-balanced and age-balanced (55% women, 42% men, <1% non-binary; 36 \u00b110 years old)",
+        "location": "Section 3.2, Annotator demographics"
+      },
+      {
+        "category": "age_groups_or_values",
+        "quote": "age/body",
+        "location": "Figure 3 / Figure 4"
+      }
+    ],
+    "confidence": "medium",
+    "uncertainty_notes": "Age is explicitly present in the annotation taxonomy only as a combined category, \"age/body\"; the paper does not report separate age-specific groups, age-specific model results, or examples of ageist stereotypes. The main supported age role is therefore as a possible stereotype/targeted-identity category within the broader Social Bias Frames task.",
+    "coding_decision": "include_age_operationalisation",
+    "_validation_warnings": [
+      "Evidence quote looks too long (>=40 words)"
+    ],
+    "candidate_id": "A352-0281",
+    "screening_key": "anthology_1:4501",
+    "screening_review": {},
+    "model_fairness_logic": [
+      "unclear"
+    ],
+    "model_coding_decision": "include_age_operationalisation",
+    "model_age_primary_operationalisation": "stereotype_or_association_target",
+    "model_age_secondary_operationalisations": [],
+    "title": "Social Bias Frames: Reasoning about Social and Power Implications of Language",
+    "year": "2020",
+    "source": "anthology_1",
+    "model_v2_wider_corpus_eligibility": "eligible",
+    "model_v2_wider_corpus_exclusion_reason": null,
+    "model_v2_coding_decision": "include_age_operationalisation",
+    "model_v2_primary_operationalisation": "stereotype_or_association_target",
+    "model_v2_secondary_operationalisations": [],
+    "final_scope_status": "excluded_no_substantive_age_operationalisation",
+    "final_age_operationalisation_eligibility": "exclude",
+    "final_coding_decision": "exclude_no_age_operationalisation",
+    "final_primary_operationalisation": "not_applicable",
+    "final_secondary_operationalisations": [],
+    "final_decision_source": "human_adjudication_post_validation",
+    "final_decision_rationale": "Age appears within a broader targeted-group category but is not separately operationalised or analysed.",
+    "human_reviewer": "FY",
+    "human_evidence_support": "partially_supported",
+    "human_corrected_evidence_span": "",
+    "human_corrected_evidence_location": "",
+    "mechanical_repairs": [],
+    "frozen_date": "2026-11-23",
+    "frozen_version": "age352-v2-human-validated-final"
+  }
+]

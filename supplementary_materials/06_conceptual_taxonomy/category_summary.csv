@@ -1,0 +1,9 @@
+conceptual_category,n,percent_of_311
+measurement_audit_or_detection_use,203,65.27
+potentially_overbroad_invariance,52,16.72
+conditionally_justified_sensitivity,26,8.36
+justified_invariance,18,5.79
+contestable_tradeoff,6,1.93
+justified_sensitivity,4,1.29
+insufficiently_justified_sensitivity,1,0.32
+privacy_motivated_removal,1,0.32

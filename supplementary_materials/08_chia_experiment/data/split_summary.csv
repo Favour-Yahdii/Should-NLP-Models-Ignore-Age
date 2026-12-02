@@ -1,0 +1,4 @@
+split,examples,trials,rules,eligible_n,eligible_percent
+test,1140,56,60,539,47.280701754385966
+train,5168,258,272,2826,54.68266253869969
+validation,1064,55,56,537,50.46992481203007

@@ -1,0 +1,2 @@
+workbook,sample_rows,reviewed_rows,missing_rows,correct_rows,estimated_parser_precision,wilson_95_ci_lower,wilson_95_ci_upper,minimum_acceptable_precision,precision_threshold_passed,error_type_counts
+[LOCAL_HOME]/Desktop/PhD/Year 3/CL Special Ethics/clin_eligibility/outputs/01_age_rule_audit_v2/chia_age_rule_validation_v2_complete.xlsx,50,50,0,47,0.94,0.8378290831116182,0.979385029651026,0.9,True,{'wrong_bound': 3}

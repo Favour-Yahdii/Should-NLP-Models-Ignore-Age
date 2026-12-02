@@ -1,0 +1,65 @@
+{
+  "frozen_version": "age352-v2-human-validated-final",
+  "frozen_date": "2026-11-23",
+  "candidate_pool": 352,
+  "final_included_age_operationalisation": 311,
+  "final_excluded": 41,
+  "excluded_out_of_scope_wider": 37,
+  "excluded_no_substantive_age_operationalisation": 4,
+  "human_reviewed_records": 100,
+  "additional_human_confirmed_exclusions": 24,
+  "model_only_included_records": 228,
+  "decision_source_counts": {
+    "model_v2_unreviewed": 228,
+    "human_review_development": 49,
+    "human_confirmation_outstanding_exclusion": 24,
+    "human_adjudication_post_validation": 3,
+    "human_review_holdout": 48
+  },
+  "primary_operationalisation_counts": {
+    "protected_fairness_attribute": 7,
+    "invariance_or_removal_target": 59,
+    "group_fairness_evaluation_variable": 89,
+    "stereotype_or_association_target": 132,
+    "substantive_predictive_variable": 12,
+    "task_stratification_variable": 11,
+    "unclear": 1
+  },
+  "primary_operationalisation_percent": {
+    "protected_fairness_attribute": 2.2508038585209005,
+    "invariance_or_removal_target": 18.971061093247588,
+    "group_fairness_evaluation_variable": 28.617363344051448,
+    "stereotype_or_association_target": 42.443729903536976,
+    "substantive_predictive_variable": 3.8585209003215435,
+    "task_stratification_variable": 3.536977491961415,
+    "unclear": 0.3215434083601286
+  },
+  "secondary_operationalisation_counts": {
+    "protected_fairness_attribute": 183,
+    "invariance_or_removal_target": 13,
+    "group_fairness_evaluation_variable": 50,
+    "stereotype_or_association_target": 48,
+    "substantive_predictive_variable": 22,
+    "task_stratification_variable": 60,
+    "descriptive_only": 3
+  },
+  "secondary_operationalisation_percent": {
+    "protected_fairness_attribute": 58.842443729903536,
+    "invariance_or_removal_target": 4.180064308681672,
+    "group_fairness_evaluation_variable": 16.077170418006432,
+    "stereotype_or_association_target": 15.434083601286174,
+    "substantive_predictive_variable": 7.07395498392283,
+    "task_stratification_variable": 19.292604501607716,
+    "descriptive_only": 0.9646302250803859
+  },
+  "post_validation_exclusions": {
+    "A352-0069": "Age appears within broader stereotype-resource content but is not separately operationalised or analysed.",
+    "A352-0281": "Age appears within a broader targeted-group category but is not separately operationalised or analysed."
+  },
+  "post_validation_inclusions": {
+    "A352-0187": "Retained following human adjudication: the study evaluates LLM fairness across multiple clinical datasets."
+  },
+  "mechanical_repairs": {
+    "A352-0275": "Missing coding_decision repaired to include_age_operationalisation; primary role retained as task_stratification_variable."
+  }
+}

@@ -1,0 +1,71 @@
+## INCLUSION CRITERIA
+A paper must satisfy ALL of the following:
+
+1. **Paper Focus** - An NLP fairness or bias paper involving demographic or protected attributes.
+
+2. **Paper type** — is empirical, theoretical/position, or a benchmark paper (primary 
+   evidence). Narrative reviews and systematic reviews/surveys are NOT counted as primary 
+   evidence — label these "include for background literature only" if topically relevant 
+   to a strand, else "exclude".
+
+4. **Publication window** — published, or posted as an arXiv preprint, in 2016 or later.
+
+5. **Language** — available in English, or in full English translation.
+
+6. **Peer review status** — peer-reviewed, OR an arXiv preprint in cs.CL or cs.LG.
+
+7. **Publication type** — a full academic paper. Posters, extended abstracts, and theses 
+   are excluded regardless of content.
+
+8. **Modality** — uses text as the primary modality.
+
+## EXCLUSION CRITERIA
+Exclude (or downgrade to background-only, per the paper-type rule above) if ANY apply:
+
+1. The paper does not discuss fairness or bias in NLP.
+2. The paper does not involve any demographic or protected attribute.
+3. Non-textual clinical prediction models — pure tabular/structured EHR models with no NLP 
+   component.
+4. Non-English-language papers with no available English translation.
+5. Non-peer-reviewed grey literature other than arXiv preprints — posters, theses, 
+   extended abstracts, non-archival workshop notes.
+6. Papers focusing solely on audio, visual, or other non-textual modalities.
+7. The paper surfaces via keyword match but does not substantively engage with NLP 
+   methodology (e.g., the keyword appears only in a background citation, not in the 
+   paper's actual contribution).
+
+## PUBLICATION YEAR
+2016 - 2026
+
+## DATA SOURCES
+- arXiv
+- ACL Anthology
+- Open Alex
+- PubMed
+- Semantic Scholar
+
+scp [REDACTED_EMAIL]:[LOCAL_PATH_REMOVED]'[LOCAL_PATH_REMOVED]'
+
+python wider_undecided_judge.py submit \
+  --input auto_screen_results/disagreement_anon_wider.json \
+  --output disagreement_anon_results.json \
+  --backend batch \
+  --api-model gpt-5.6-terra
+
+cd [LOCAL_PATH_REMOVED]
+
+NEW_VENV=[LOCAL_PATH_REMOVED]
+SUITE="$PWD/configs/qwen3-4b-kv.json"
+
+sbatch \
+  --export=VENV_DIR="$NEW_VENV",SUITE="$SUITE",ACTION=pilot,RUN_NAME=qwen3-4b-kv-pilot-v2 \
+  hpc/reason_eval_hf_dcs.sbatch
+
+cd [LOCAL_PATH_REMOVED]
+
+NEW_VENV=[LOCAL_PATH_REMOVED]
+EXT_SUITE="$PWD/configs/qwen3-4b-kv-extended.json"
+
+sbatch \
+  --export=VENV_DIR="$NEW_VENV",SUITE="$EXT_SUITE",ACTION=pilot,RUN_NAME=qwen3-4b-kv-extended-pilot-alloc,PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+  hpc/reason_eval_hf_dcs.sbatch

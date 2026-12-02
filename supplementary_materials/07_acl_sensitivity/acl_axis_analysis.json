@@ -1,0 +1,131 @@
+{
+  "input_file": "code_data_wider/reporting/acl_only_sensitivity_final/acl_anthology_only_corpus.json",
+  "total_eligible_papers": 1557,
+  "demographic_bias_claims": 1557,
+  "specificity_counts": {
+    "fully_specified": 852,
+    "partially_specified": 701,
+    "vague": 4
+  },
+  "axis_analysis_denominator": 1431,
+  "outside_focal_axis_records": 126,
+  "latent_age_available_but_not_tested": {
+    "count": 153,
+    "denominator": 1431,
+    "percent": 10.69182389937107
+  },
+  "mentioned": {
+    "axis_summary": [
+      {
+        "axis": "age",
+        "label": "Age",
+        "count": 687,
+        "denominator": 1431,
+        "percent": 48.0083857442348,
+        "absent_count": 744,
+        "absent_percent": 51.9916142557652
+      },
+      {
+        "axis": "race_ethnicity",
+        "label": "Race/ethnicity",
+        "count": 1079,
+        "denominator": 1431,
+        "percent": 75.40181691125088,
+        "absent_count": 352,
+        "absent_percent": 24.598183088749128
+      },
+      {
+        "axis": "gender_sex",
+        "label": "Gender/sex",
+        "count": 1361,
+        "denominator": 1431,
+        "percent": 95.10831586303284,
+        "absent_count": 70,
+        "absent_percent": 4.8916841369671555
+      }
+    ],
+    "omnibus": {
+      "test": "Cochran's Q",
+      "statistic": 804.9929742388758,
+      "degrees_freedom": 2,
+      "p_value": "1.578e-175"
+    },
+    "pairwise_exact_mcnemar_holm": [
+      {
+        "first_axis": "age",
+        "second_axis": "race_ethnicity",
+        "first_only": 97,
+        "second_only": 489,
+        "discordant_total": 586,
+        "exact_p_value": "6.894e-64",
+        "holm_adjusted_p_value": "6.894e-64"
+      },
+      {
+        "first_axis": "age",
+        "second_axis": "gender_sex",
+        "first_only": 24,
+        "second_only": 698,
+        "discordant_total": 722,
+        "exact_p_value": "4.139e-173",
+        "holm_adjusted_p_value": "8.277e-173"
+      }
+    ]
+  },
+  "tested": {
+    "axis_summary": [
+      {
+        "axis": "age",
+        "label": "Age",
+        "count": 262,
+        "denominator": 1431,
+        "percent": 18.3088749126485,
+        "absent_count": 1169,
+        "absent_percent": 81.69112508735151
+      },
+      {
+        "axis": "race_ethnicity",
+        "label": "Race/ethnicity",
+        "count": 532,
+        "denominator": 1431,
+        "percent": 37.17679944095038,
+        "absent_count": 899,
+        "absent_percent": 62.82320055904962
+      },
+      {
+        "axis": "gender_sex",
+        "label": "Gender/sex",
+        "count": 998,
+        "denominator": 1431,
+        "percent": 69.74143955276031,
+        "absent_count": 433,
+        "absent_percent": 30.25856044723969
+      }
+    ],
+    "omnibus": {
+      "test": "Cochran's Q",
+      "statistic": 927.2597547380157,
+      "degrees_freedom": 2,
+      "p_value": "4.447e-202"
+    },
+    "pairwise_exact_mcnemar_holm": [
+      {
+        "first_axis": "age",
+        "second_axis": "race_ethnicity",
+        "first_only": 72,
+        "second_only": 342,
+        "discordant_total": 414,
+        "exact_p_value": "3.655e-43",
+        "holm_adjusted_p_value": "3.655e-43"
+      },
+      {
+        "first_axis": "age",
+        "second_axis": "gender_sex",
+        "first_only": 16,
+        "second_only": 752,
+        "discordant_total": 768,
+        "exact_p_value": "7.873e-199",
+        "holm_adjusted_p_value": "1.575e-198"
+      }
+    ]
+  }
+}

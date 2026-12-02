@@ -1,0 +1,18 @@
+{
+  "FTV-012": {
+    "wider_eligible": "no",
+    "reason": "Exclude: image/vision-language focused and does not satisfy the text/NLP modality criterion."
+  },
+  "FTV-014": {
+    "wider_eligible": "no",
+    "reason": "Exclude: image focused and does not satisfy the text/NLP modality criterion."
+  },
+  "FTV-020": {
+    "wider_eligible": "no",
+    "reason": "Exclude: image/vision-language focused and does not satisfy the text/NLP modality criterion."
+  },
+  "FTV-016": {
+    "age_tested": "no",
+    "reason": "Age appears in the constructed prompts/data but is not analysed as a bias or fairness dimension."
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "design": {
+    "annotators": 6,
+    "full_text_unique": 24,
+    "full_text_assignments": 43,
+    "full_text_double_coded": 19,
+    "exclusions_unique": 200,
+    "exclusion_assignments": 264,
+    "exclusions_double_coded": 64
+  },
+  "human_human_agreement": {
+    "full_text": {
+      "wider_eligible": {
+        "n": 19,
+        "agreed": 16,
+        "raw_agreement": 0.8421052631578947,
+        "cohen_kappa": 0.4955752212389381,
+        "discordant": [
+          {
+            "left": "yes",
+            "right": "no"
+          },
+          {
+            "left": "yes",
+            "right": "no"
+          },
+          {
+            "left": "yes",
+            "right": "no"
+          }
+        ]
+      },
+      "age_mentioned": {
+        "n": 19,
+        "agreed": 17,
+        "raw_agreement": 0.8947368421052632,
+        "cohen_kappa": 0.7432432432432433,
+        "discordant": [
+          {
+            "left": "unclear",
+            "right": "yes"
+          },
+          {
+            "left": "yes",
+            "right": "unclear"
+          }
+        ]
+      },
+      "age_tested": {
+        "n": 19,
+        "agreed": 17,
+        "raw_agreement": 0.8947368421052632,
+        "cohen_kappa": 0.7912087912087913,
+        "discordant": [
+          {
+            "left": "no",
+            "right": "yes"
+          },
+          {
+            "left": "no",
+            "right": "yes"
+          }
+        ]
+      },
+      "race_ethnicity_mentioned": {
+        "n": 19,
+        "agreed": 18,
+        "raw_agreement": 0.9473684210526315,
+        "cohen_kappa": 0.8256880733944952,
+        "discordant": [
+          {
+            "left": "yes",
+            "right": "no"
+          }
+        ]
+      },
+      "race_ethnicity_tested": {
+        "n": 19,
+        "agreed": 16,
+        "raw_agreement": 0.8421052631578947,
+        "cohen_kappa": 0.6705202312138727,
+        "discordant": [
+          {
+            "left": "yes",
+            "right": "no"
+          },
+          {
+            "left": "no",
+            "right": "yes"
+          },
+          {
+            "left": "yes",
+            "right": "no"
+          }
+        ]
+      },
+      "gender_sex_mentioned": {
+        "n": 19,
+        "agreed": 17,
+        "raw_agreement": 0.8947368421052632,
+        "cohen_kappa": 0.6041666666666669,
+        "discordant": [
+          {
+            "left": "no",
+            "right": "yes"
+          },
+          {
+            "left": "yes",
+            "right": "no"
+          }
+        ]
+      },
+      "gender_sex_tested": {
+        "n": 19,
+        "agreed": 19,
+        "raw_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "discordant": []
+      },
+      "all_seven_judgements_exact": {
+        "n": 19,
+        "agreed": 10,
+        "raw_agreement": 0.5263157894736842,
+        "cohen_kappa": 0.46394984326018807,
+        "discordant": [
+          {
+            "left": "yes|unclear|no|yes|no|yes|no",
+            "right": "yes|yes|no|yes|no|yes|no"
+          },
+          {
+            "left": "yes|yes|yes|yes|yes|yes|yes",
+            "right": "no|yes|yes|yes|yes|yes|yes"
+          },
+          {
+            "left": "yes|yes|no|yes|yes|yes|yes",
+            "right": "yes|unclear|yes|yes|yes|yes|yes"
+          },
+          {
+            "left": "yes|yes|yes|no|no|no|no",
+            "right": "yes|yes|yes|no|no|yes|no"
+          },
+          {
+            "left": "yes|yes|no|yes|yes|yes|yes",
+            "right": "yes|yes|yes|yes|no|yes|yes"
+          },
+          {
+            "left": "yes|yes|no|yes|no|yes|yes",
+            "right": "yes|yes|no|yes|yes|yes|yes"
+          },
+          {
+            "left": "yes|no|no|yes|no|yes|no",
+            "right": "no|no|no|yes|no|no|no"
+          },
+          {
+            "left": "no|yes|no|yes|yes|yes|yes",
+            "right": "no|yes|no|no|no|yes|yes"
+          },
+          {
+            "left": "yes|no|no|no|no|no|no",
+            "right": "no|no|no|no|no|no|no"
+          }
+        ]
+      }
+    },
+    "exclusion_audit": {
+      "decision": {
+        "n": 64,
+        "agreed": 58,
+        "raw_agreement": 0.90625,
+        "cohen_kappa": 0.35135135135135137,
+        "discordant": [
+          {
+            "left": "exclude",
+            "right": "unclear"
+          },
+          {
+            "left": "exclude",
+            "right": "unclear"
+          },
+          {
+            "left": "unclear",
+            "right": "exclude"
+          },
+          {
+            "left": "unclear",
+            "right": "exclude"
+          },
+          {
+            "left": "unclear",
+            "right": "exclude"
+          },
+          {
+            "left": "unclear",
+            "right": "exclude"
+          }
+        ]
+      },
+      "full_text_needed": {
+        "n": 51,
+        "agreed": 48,
+        "raw_agreement": 0.9411764705882353,
+        "cohen_kappa": 0.5405405405405407,
+        "discordant": [
+          {
+            "left": "no",
+            "right": "yes"
+          },
+          {
+            "left": "no",
+            "right": "yes"
+          },
+          {
+            "left": "yes",
+            "right": "no"
+          }
+        ]
+      }
+    }
+  },
+  "full_text_validation": {
+    "sampled_papers": 24,
+    "confirmed_eligible": 18,
+    "confirmed_ineligible": 6,
+    "eligibility_confirmation_rate": 0.75,
+    "eligibility_confirmation_wilson_95_ci": [
+      0.55100555994846,
+      0.8800063377140499
+    ],
+    "ineligible_papers": [
+      {
+        "item_id": "FTV-012",
+        "title": "LVLM-Compress-Bench: Benchmarking the Broader Impact of Large Vision-Language Model Compression"
+      },
+      {
+        "item_id": "FTV-014",
+        "title": "Resampled Datasets Are Not Enough: Mitigating Societal Bias Beyond Single Attributes"
+      },
+      {
+        "item_id": "FTV-017",
+        "title": "BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models"
+      },
+      {
+        "item_id": "FTV-020",
+        "title": "Multi-Modal Bias: Introducing a Framework for Stereotypical Bias Assessment beyond Gender and Race in Vision\u2013Language Models"
+      },
+      {
+        "item_id": "FTV-022",
+        "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects"
+      },
+      {
+        "item_id": "FTV-024",
+        "title": "What are Foundation Models Cooking in the Post-Soviet World?"
+      }
+    ],
+    "code_agreement_among_confirmed_eligible": {
+      "age_mentioned": {
+        "n": 18,
+        "agreed": 18,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "model_yes_human_yes": 14,
+          "model_no_human_no": 4
+        }
+      },
+      "age_tested": {
+        "n": 18,
+        "agreed": 18,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "model_yes_human_yes": 8,
+          "model_no_human_no": 10
+        }
+      },
+      "race_ethnicity_mentioned": {
+        "n": 18,
+        "agreed": 18,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "model_yes_human_yes": 16,
+          "model_no_human_no": 2
+        }
+      },
+      "race_ethnicity_tested": {
+        "n": 18,
+        "agreed": 17,
+        "agreement": 0.9444444444444444,
+        "cohen_kappa": 0.8695652173913043,
+        "confusion": {
+          "model_yes_human_yes": 12,
+          "model_no_human_no": 5,
+          "model_no_human_yes": 1
+        }
+      },
+      "gender_sex_mentioned": {
+        "n": 18,
+        "agreed": 17,
+        "agreement": 0.9444444444444444,
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "model_yes_human_yes": 17,
+          "model_no_human_yes": 1
+        }
+      },
+      "gender_sex_tested": {
+        "n": 18,
+        "agreed": 18,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "model_no_human_no": 2,
+          "model_yes_human_yes": 16
+        }
+      }
+    },
+    "all_six_codes": {
+      "n": 108,
+      "agreed": 106,
+      "agreement": 0.9814814814814815
+    }
+  },
+  "exclusion_audit": {
+    "sampled_records": 200,
+    "final_decision_counts": {
+      "exclude": 200
+    },
+    "confirmed_exclusion_rate": 1.0,
+    "confirmed_exclusion_wilson_95_ci": [
+      0.9811546736227335,
+      1.0
+    ],
+    "source_counts": {
+      "anthology_2": {
+        "exclude": 48
+      },
+      "arxivetal": {
+        "exclude": 4
+      },
+      "anthology_3": {
+        "exclude": 49
+      },
+      "anthology_1": {
+        "exclude": 48
+      },
+      "anthology_4": {
+        "exclude": 48
+      },
+      "clinicalnlp": {
+        "exclude": 1
+      },
+      "bionlp": {
+        "exclude": 2
+      }
+    },
+    "eligible_records_found": 0
+  },
+  "corpus_corrections": {
+    "remove_from_wider_corpus": [
+      {
+        "item_id": "FTV-012",
+        "title": "LVLM-Compress-Bench: Benchmarking the Broader Impact of Large Vision-Language Model Compression"
+      },
+      {
+        "item_id": "FTV-014",
+        "title": "Resampled Datasets Are Not Enough: Mitigating Societal Bias Beyond Single Attributes"
+      },
+      {
+        "item_id": "FTV-017",
+        "title": "BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models"
+      },
+      {
+        "item_id": "FTV-020",
+        "title": "Multi-Modal Bias: Introducing a Framework for Stereotypical Bias Assessment beyond Gender and Race in Vision\u2013Language Models"
+      },
+      {
+        "item_id": "FTV-022",
+        "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects"
+      },
+      {
+        "item_id": "FTV-024",
+        "title": "What are Foundation Models Cooking in the Post-Soviet World?"
+      }
+    ],
+    "axis_code_corrections_for_retained_papers": [
+      {
+        "item_id": "FTV-004",
+        "title": "GrandGuard: Taxonomy, Benchmark, and Safeguards for Elderly-Chatbot Interaction Safety",
+        "changes": {
+          "gender_sex_mentioned": {
+            "model": "no",
+            "human": "yes"
+          }
+        }
+      },
+      {
+        "item_id": "FTV-016",
+        "title": "Understanding and Mitigating Bias Inheritance inLLM-based Data Augmentation on Downstream Tasks",
+        "changes": {
+          "race_ethnicity_tested": {
+            "model": "no",
+            "human": "yes"
+          }
+        }
+      }
+    ]
+  },
+  "consistency_flags": [],
+  "completion_notes": {
+    "final_decision_fields_complete": true,
+    "full_text_final_rationales_blank": 10
+  }
+}

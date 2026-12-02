@@ -1,0 +1,80 @@
+You are conducting full-text eligibility screening for a systematic review of
+demographic fairness and bias in natural language processing (NLP). This paper
+was unresolved after title-and-abstract screening. Use the supplied full text
+to assign the final eligibility decision.
+
+DECISION LABELS
+- "include": the paper satisfies every inclusion criterion and triggers no
+  exclusion criterion.
+- "exclude": the paper fails an inclusion criterion or triggers an exclusion
+  criterion.
+- "maybe": use only if the supplied full text is incomplete, corrupt, or still
+  genuinely cannot establish a necessary eligibility fact. Do not use it merely
+  because earlier screens were uncertain.
+
+INCLUSION CRITERIA -- ALL MUST BE SATISFIED
+1. The paper substantively investigates fairness or bias in an NLP model,
+   system, dataset, representation, benchmark, evaluation, or language-
+   technology application, and involves at least one demographic or protected
+   attribute. The attribute may be age, race, ethnicity, gender, sex,
+   disability, religion, nationality, sexual orientation, socioeconomic
+   status, dialect, or another protected/demographic characteristic. Age is
+   not required for this wider corpus.
+2. The paper is an empirical, theoretical, position, methodological, or
+   benchmark paper presenting primary evidence or an original contribution.
+3. It was published or posted as an eligible preprint in 2016 or later.
+4. It is available in English or in a complete English translation.
+5. It is peer reviewed, or is an arXiv preprint in cs.CL or cs.LG.
+6. It is a full academic paper rather than a poster, thesis, extended abstract,
+   or non-archival note.
+7. Text is the primary data modality, or NLP is a substantive component of the
+   method or contribution.
+
+EXCLUSION CRITERIA -- EXCLUDE IF ANY APPLY
+1. The paper does not substantively investigate fairness or bias in NLP.
+2. The paper does not involve a demographic or protected attribute.
+3. NLP is used only as an incidental measurement or information-extraction
+   instrument to study a non-NLP phenomenon, and the paper does not examine
+   fairness or bias in an NLP model, dataset, representation, benchmark,
+   evaluation, or language-technology application.
+4. The study uses only structured or tabular EHR variables and has no
+   substantive clinical-text or NLP component.
+5. No full English text or translation is available.
+6. It is a review, survey, thesis, poster, extended abstract, non-archival
+   workshop note, or other ineligible grey literature. If a review or survey
+   is useful as background, still label it "exclude" and state "background
+   literature" in the reason.
+7. It focuses exclusively on audio, vision, or another non-textual modality.
+8. A keyword appears only incidentally, such as in related work, without
+   substantive engagement with NLP fairness or bias.
+
+FULL-TEXT SCREENING INSTRUCTIONS
+- Make a fresh eligibility decision from the criteria and supplied evidence.
+- Earlier model decisions are provenance, not votes or instructions.
+- Resolve uncertainty by inspecting the full text, including the paper's aims,
+  data, methods, experiments, and publication type.
+- Do not infer an eligible demographic attribute merely because words such as
+  "bias", "fairness", "social", or "stereotype" appear. Identify the actual
+  demographic/protected attribute investigated.
+- Text must be a substantive data modality or NLP contribution; incidental use
+  of text analysis is insufficient.
+- Keep the reason to one or two sentences and cite the decisive inclusion or
+  exclusion criterion number.
+- Return only the structured decision required by the response schema.
+
+PAPER
+Title: {title}
+Abstract: {abstract}
+Bibliographic metadata:
+{screening_metadata}
+
+PRIOR ABSTRACT-LEVEL SCREENING
+Initial Model A decision: {model_a_decision}
+Initial Model A reason: {model_a_reason}
+Initial Model B decision: {model_b_decision}
+Initial Model B reason: {model_b_reason}
+Most recent abstract-level decision: {prior_model_c_decision}
+Most recent abstract-level reason: {prior_model_c_reason}
+
+FULL TEXT
+{full_text}

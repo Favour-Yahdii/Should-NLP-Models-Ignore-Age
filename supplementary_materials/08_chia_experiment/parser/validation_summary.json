@@ -1,0 +1,15 @@
+{
+  "correct_rows": 47,
+  "error_type_counts": {
+    "wrong_bound": 3
+  },
+  "estimated_parser_precision": 0.94,
+  "minimum_acceptable_precision": 0.9,
+  "missing_rows": 0,
+  "precision_threshold_passed": true,
+  "reviewed_rows": 50,
+  "sample_rows": 50,
+  "wilson_95_ci_lower": 0.8378290831116182,
+  "wilson_95_ci_upper": 0.979385029651026,
+  "workbook": "[LOCAL_PATH_REMOVED]"
+}

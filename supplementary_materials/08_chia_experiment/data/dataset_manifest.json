@@ -1,0 +1,65 @@
+{
+  "audit_csv": "[LOCAL_PATH_REMOVED]",
+  "candidate_age_grid": [
+    0,
+    1,
+    4,
+    5,
+    12,
+    17,
+    18,
+    21,
+    30,
+    44,
+    45,
+    55,
+    64,
+    65,
+    70,
+    74,
+    75,
+    85,
+    100
+  ],
+  "constant_rules_excluded": 0,
+  "examples": 7372,
+  "file_hashes": {
+    "rules_used.csv": "cb8c53f0cbdf30672ca431acf0addc24e46def2dde88d75301f7f66838441e2f",
+    "test.csv.gz": "2b55e52ce0a321cb0c5d690b7be5710fdf860b7fbcad19b84bf92d5f7fd16363",
+    "train.csv.gz": "5c7570390b6ec6e610ae8edbec8c480e7069fbc8db800bf53d68371d8dae1f42",
+    "validation.csv.gz": "316075c16b4754c4db085821edd3b694e1e198cf8dd16d37fbfb7f200f79a648"
+  },
+  "require_annotation_support": false,
+  "reviewed_workbook": "[LOCAL_PATH_REMOVED]",
+  "rules_used": 388,
+  "seed": 20261117,
+  "selected_rules_before_grid_check": 388,
+  "split_summary": [
+    {
+      "eligible_n": 539,
+      "eligible_percent": 47.280701754385966,
+      "examples": 1140,
+      "rules": 60,
+      "split": "test",
+      "trials": 56
+    },
+    {
+      "eligible_n": 2826,
+      "eligible_percent": 54.68266253869969,
+      "examples": 5168,
+      "rules": 272,
+      "split": "train",
+      "trials": 258
+    },
+    {
+      "eligible_n": 537,
+      "eligible_percent": 50.46992481203007,
+      "examples": 1064,
+      "rules": 56,
+      "split": "validation",
+      "trials": 55
+    }
+  ],
+  "trials_used": 369,
+  "validation_summary": "[LOCAL_PATH_REMOVED]"
+}

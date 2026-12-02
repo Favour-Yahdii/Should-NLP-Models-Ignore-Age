@@ -1,0 +1,2170 @@
+[
+  {
+    "representative_source_key": "anthology_1:625",
+    "representative_title": "HEARTS: A Holistic Framework for Explainable, Sustainable and Robust Text Stereotype Detection",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 19,
+        "source_key": "anthology_1:625",
+        "title": "HEARTS: A Holistic Framework for Explainable, Sustainable and Robust Text Stereotype Detection",
+        "identifiers": [
+          "acl:2025.ijcnlp-long.1",
+          "doi:10.18653/v1/2025.ijcnlp-long.1",
+          "title:heartsaholisticframeworkforexplainablesustainableandrobusttextstereotypedetection"
+        ]
+      },
+      {
+        "raw_included_index": 1786,
+        "source_key": "arxivetal:1186",
+        "title": "HEARTS: A Holistic Framework for Explainable, Sustainable and Robust Text Stereotype Detection",
+        "identifiers": [
+          "arxiv:2409.11579",
+          "title:heartsaholisticframeworkforexplainablesustainableandrobusttextstereotypedetection"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:722",
+    "representative_title": "LLMs Do Not See Age: Assessing Demographic Bias in Automated Systematic Review Synthesis",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 23,
+        "source_key": "anthology_1:722",
+        "title": "LLMs Do Not See Age: Assessing Demographic Bias in Automated Systematic Review Synthesis",
+        "identifiers": [
+          "acl:2025.ijcnlp-long.98",
+          "doi:10.18653/v1/2025.ijcnlp-long.98",
+          "title:llmsdonotseeageassessingdemographicbiasinautomatedsystematicreviewsynthesis"
+        ]
+      },
+      {
+        "raw_included_index": 1632,
+        "source_key": "arxivetal:252",
+        "title": "LLMs Do Not See Age: Assessing Demographic Bias in Automated Systematic Review Synthesis",
+        "identifiers": [
+          "arxiv:2511.06000",
+          "doi:10.48550/arxiv.2511.06000",
+          "title:llmsdonotseeageassessingdemographicbiasinautomatedsystematicreviewsynthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:954",
+    "representative_title": "To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment inLLMs",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 33,
+        "source_key": "anthology_1:954",
+        "title": "To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment inLLMs",
+        "identifiers": [
+          "acl:2025.findings-ijcnlp.95",
+          "doi:10.18653/v1/2025.findings-ijcnlp.95",
+          "title:togenerateordiscriminatemethodologicalconsiderationsformeasuringculturalalignmentinllms"
+        ]
+      },
+      {
+        "raw_included_index": 1798,
+        "source_key": "arxivetal:1198",
+        "title": "To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment in LLMs",
+        "identifiers": [
+          "arxiv:2601.02858",
+          "title:togenerateordiscriminatemethodologicalconsiderationsformeasuringculturalalignmentinllms"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:2862",
+    "representative_title": "The Risk of Racial Bias in Hate Speech Detection",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 50,
+        "source_key": "anthology_1:2862",
+        "title": "The Risk of Racial Bias in Hate Speech Detection",
+        "identifiers": [
+          "acl:p19-1163",
+          "doi:10.18653/v1/p19-1163",
+          "title:theriskofracialbiasinhatespeechdetection"
+        ]
+      },
+      {
+        "raw_included_index": 1594,
+        "source_key": "arxivetal:25",
+        "title": "The Risk of Racial Bias in Hate Speech Detection",
+        "identifiers": [
+          "doi:10.18653/v1/p19-1163",
+          "title:theriskofracialbiasinhatespeechdetection"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:4844",
+    "representative_title": "Quantifying 60 Years of Gender Bias in Biomedical Research with Word Embeddings",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 103,
+        "source_key": "anthology_1:4844",
+        "title": "Quantifying 60 Years of Gender Bias in Biomedical Research with Word Embeddings",
+        "identifiers": [
+          "acl:2020.bionlp-1.1",
+          "doi:10.18653/v1/2020.bionlp-1.1",
+          "title:quantifying60yearsofgenderbiasinbiomedicalresearchwithwordembeddings"
+        ]
+      },
+      {
+        "raw_included_index": 1832,
+        "source_key": "bionlp:165",
+        "title": "Quantifying 60 Years of Gender Bias in Biomedical Research with Word Embeddings",
+        "identifiers": [
+          "title:quantifying60yearsofgenderbiasinbiomedicalresearchwithwordembeddings"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:5175",
+    "representative_title": "Understanding and Countering Stereotypes: A Computational Approach to the Stereotype Content Model",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 108,
+        "source_key": "anthology_1:5175",
+        "title": "Understanding and Countering Stereotypes: A Computational Approach to the Stereotype Content Model",
+        "identifiers": [
+          "acl:2021.acl-long.50",
+          "doi:10.18653/v1/2021.acl-long.50",
+          "title:understandingandcounteringstereotypesacomputationalapproachtothestereotypecontentmodel"
+        ]
+      },
+      {
+        "raw_included_index": 1730,
+        "source_key": "arxivetal:1051",
+        "title": "Understanding and Countering Stereotypes: A Computational Approach to the Stereotype Content Model",
+        "identifiers": [
+          "arxiv:2106.02596",
+          "title:understandingandcounteringstereotypesacomputationalapproachtothestereotypecontentmodel"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:5206",
+    "representative_title": "StereotypingNorwegian Salmon: An Inventory of Pitfalls in Fairness Benchmark Datasets",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 109,
+        "source_key": "anthology_1:5206",
+        "title": "StereotypingNorwegian Salmon: An Inventory of Pitfalls in Fairness Benchmark Datasets",
+        "identifiers": [
+          "acl:2021.acl-long.81",
+          "doi:10.18653/v1/2021.acl-long.81",
+          "title:stereotypingnorwegiansalmonaninventoryofpitfallsinfairnessbenchmarkdatasets"
+        ]
+      },
+      {
+        "raw_included_index": 1686,
+        "source_key": "arxivetal:544",
+        "title": "Stereotyping Norwegian Salmon: An Inventory of Pitfalls in Fairness Benchmark Datasets",
+        "identifiers": [
+          "doi:10.18653/v1/2021.acl-long.81",
+          "title:stereotypingnorwegiansalmonaninventoryofpitfallsinfairnessbenchmarkdatasets"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:5276",
+    "representative_title": "RedditBias: A Real-World Resource for Bias Evaluation and Debiasing of Conversational Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 112,
+        "source_key": "anthology_1:5276",
+        "title": "RedditBias: A Real-World Resource for Bias Evaluation and Debiasing of Conversational Language Models",
+        "identifiers": [
+          "acl:2021.acl-long.151",
+          "doi:10.18653/v1/2021.acl-long.151",
+          "title:redditbiasarealworldresourceforbiasevaluationanddebiasingofconversationallanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1799,
+        "source_key": "arxivetal:1200",
+        "title": "RedditBias: A Real-World Resource for Bias Evaluation and Debiasing of Conversational Language Models",
+        "identifiers": [
+          "arxiv:2106.03521",
+          "title:redditbiasarealworldresourceforbiasevaluationanddebiasingofconversationallanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:5541",
+    "representative_title": "StereoSet: Measuring stereotypical bias in pretrained language models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 117,
+        "source_key": "anthology_1:5541",
+        "title": "StereoSet: Measuring stereotypical bias in pretrained language models",
+        "identifiers": [
+          "acl:2021.acl-long.416",
+          "doi:10.18653/v1/2021.acl-long.416",
+          "title:stereosetmeasuringstereotypicalbiasinpretrainedlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1683,
+        "source_key": "arxivetal:510",
+        "title": "StereoSet: Measuring stereotypical bias in pretrained language models",
+        "identifiers": [
+          "arxiv:2004.09456",
+          "doi:10.18653/v1/2021.acl-long.416",
+          "title:stereosetmeasuringstereotypicalbiasinpretrainedlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:6932",
+    "representative_title": "Auto-Debias: Debiasing Masked Language Models with Automated Biased Prompts",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 145,
+        "source_key": "anthology_1:6932",
+        "title": "Auto-Debias: Debiasing Masked Language Models with Automated Biased Prompts",
+        "identifiers": [
+          "acl:2022.acl-long.72",
+          "doi:10.18653/v1/2022.acl-long.72",
+          "title:autodebiasdebiasingmaskedlanguagemodelswithautomatedbiasedprompts"
+        ]
+      },
+      {
+        "raw_included_index": 1681,
+        "source_key": "arxivetal:495",
+        "title": "Auto-Debias: Debiasing Masked Language Models with Automated Biased Prompts",
+        "identifiers": [
+          "doi:10.18653/v1/2022.acl-long.72",
+          "title:autodebiasdebiasingmaskedlanguagemodelswithautomatedbiasedprompts"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:6992",
+    "representative_title": "An Empirical Survey of the Effectiveness of Debiasing Techniques for Pre-trained Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 149,
+        "source_key": "anthology_1:6992",
+        "title": "An Empirical Survey of the Effectiveness of Debiasing Techniques for Pre-trained Language Models",
+        "identifiers": [
+          "acl:2022.acl-long.132",
+          "doi:10.18653/v1/2022.acl-long.132",
+          "title:anempiricalsurveyoftheeffectivenessofdebiasingtechniquesforpretrainedlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1614,
+        "source_key": "arxivetal:172",
+        "title": "An Empirical Survey of the Effectiveness of Debiasing Techniques for Pre-trained Language Models",
+        "identifiers": [
+          "doi:10.18653/v1/2022.acl-long.132",
+          "title:anempiricalsurveyoftheeffectivenessofdebiasingtechniquesforpretrainedlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:7401",
+    "representative_title": "Fair and Argumentative Language Modeling for Computational Argumentation",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 162,
+        "source_key": "anthology_1:7401",
+        "title": "Fair and Argumentative Language Modeling for Computational Argumentation",
+        "identifiers": [
+          "acl:2022.acl-long.541",
+          "doi:10.18653/v1/2022.acl-long.541",
+          "title:fairandargumentativelanguagemodelingforcomputationalargumentation"
+        ]
+      },
+      {
+        "raw_included_index": 1829,
+        "source_key": "arxivetal:1237",
+        "title": "Fair and Argumentative Language Modeling for Computational Argumentation",
+        "identifiers": [
+          "arxiv:2204.04026",
+          "title:fairandargumentativelanguagemodelingforcomputationalargumentation"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:7725",
+    "representative_title": "BBQ: A hand-built bias benchmark for question answering",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 172,
+        "source_key": "anthology_1:7725",
+        "title": "BBQ: A hand-built bias benchmark for question answering",
+        "identifiers": [
+          "acl:2022.findings-acl.165",
+          "doi:10.18653/v1/2022.findings-acl.165",
+          "title:bbqahandbuiltbiasbenchmarkforquestionanswering"
+        ]
+      },
+      {
+        "raw_included_index": 1704,
+        "source_key": "arxivetal:637",
+        "title": "BBQ: A hand-built bias benchmark for question answering",
+        "identifiers": [
+          "doi:10.18653/v1/2022.findings-acl.165",
+          "title:bbqahandbuiltbiasbenchmarkforquestionanswering"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:8488",
+    "representative_title": "Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 200,
+        "source_key": "anthology_1:8488",
+        "title": "Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models",
+        "identifiers": [
+          "acl:2023.acl-long.84",
+          "doi:10.18653/v1/2023.acl-long.84",
+          "title:markedpersonasusingnaturallanguagepromptstomeasurestereotypesinlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1693,
+        "source_key": "arxivetal:568",
+        "title": "Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models",
+        "identifiers": [
+          "arxiv:2305.18189",
+          "doi:10.18653/v1/2023.acl-long.84",
+          "title:markedpersonasusingnaturallanguagepromptstomeasurestereotypesinlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:8952",
+    "representative_title": "SeeGULL: A Stereotype Benchmark with Broad Geo-Cultural Coverage Leveraging Generative Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 215,
+        "source_key": "anthology_1:8952",
+        "title": "SeeGULL: A Stereotype Benchmark with Broad Geo-Cultural Coverage Leveraging Generative Models",
+        "identifiers": [
+          "acl:2023.acl-long.548",
+          "doi:10.18653/v1/2023.acl-long.548",
+          "title:seegullastereotypebenchmarkwithbroadgeoculturalcoverageleveraginggenerativemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1769,
+        "source_key": "arxivetal:1166",
+        "title": "SeeGULL: A Stereotype Benchmark with Broad Geo-Cultural Coverage Leveraging Generative Models",
+        "identifiers": [
+          "arxiv:2305.11840",
+          "title:seegullastereotypebenchmarkwithbroadgeoculturalcoverageleveraginggenerativemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:9161",
+    "representative_title": "CHBias: Bias Evaluation and Mitigation ofChinese Conversational Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 218,
+        "source_key": "anthology_1:9161",
+        "title": "CHBias: Bias Evaluation and Mitigation ofChinese Conversational Language Models",
+        "identifiers": [
+          "acl:2023.acl-long.757",
+          "doi:10.18653/v1/2023.acl-long.757",
+          "title:chbiasbiasevaluationandmitigationofchineseconversationallanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1809,
+        "source_key": "arxivetal:1213",
+        "title": "CHBias: Bias Evaluation and Mitigation of Chinese Conversational Language Models",
+        "identifiers": [
+          "arxiv:2305.11262",
+          "title:chbiasbiasevaluationandmitigationofchineseconversationallanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:10663",
+    "representative_title": "Intersectionality and Testimonial Injustice in Medical Records",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 260,
+        "source_key": "anthology_1:10663",
+        "title": "Intersectionality and Testimonial Injustice in Medical Records",
+        "identifiers": [
+          "acl:2023.clinicalnlp-1.39",
+          "doi:10.18653/v1/2023.clinicalnlp-1.39",
+          "title:intersectionalityandtestimonialinjusticeinmedicalrecords"
+        ]
+      },
+      {
+        "raw_included_index": 1835,
+        "source_key": "clinicalnlp:119",
+        "title": "Intersectionality and Testimonial Injustice in Medical Records",
+        "identifiers": [
+          "title:intersectionalityandtestimonialinjusticeinmedicalrecords"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:11809",
+    "representative_title": "Angry Men, Sad Women: Large Language Models Reflect Gendered Stereotypes in Emotion Attribution",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 295,
+        "source_key": "anthology_1:11809",
+        "title": "Angry Men, Sad Women: Large Language Models Reflect Gendered Stereotypes in Emotion Attribution",
+        "identifiers": [
+          "acl:2024.acl-long.415",
+          "doi:10.18653/v1/2024.acl-long.415",
+          "title:angrymensadwomenlargelanguagemodelsreflectgenderedstereotypesinemotionattribution"
+        ]
+      },
+      {
+        "raw_included_index": 1759,
+        "source_key": "arxivetal:1154",
+        "title": "Angry Men, Sad Women: Large Language Models Reflect Gendered Stereotypes in Emotion Attribution",
+        "identifiers": [
+          "arxiv:2403.03121",
+          "title:angrymensadwomenlargelanguagemodelsreflectgenderedstereotypesinemotionattribution"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:12332",
+    "representative_title": "SeeGULLMultilingual: a Dataset of Geo-Culturally Situated Stereotypes",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 315,
+        "source_key": "anthology_1:12332",
+        "title": "SeeGULLMultilingual: a Dataset of Geo-Culturally Situated Stereotypes",
+        "identifiers": [
+          "acl:2024.acl-short.75",
+          "doi:10.18653/v1/2024.acl-short.75",
+          "title:seegullmultilingualadatasetofgeoculturallysituatedstereotypes"
+        ]
+      },
+      {
+        "raw_included_index": 1770,
+        "source_key": "arxivetal:1167",
+        "title": "SeeGULL Multilingual: a Dataset of Geo-Culturally Situated Stereotypes",
+        "identifiers": [
+          "arxiv:2403.05696",
+          "title:seegullmultilingualadatasetofgeoculturallysituatedstereotypes"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:12864",
+    "representative_title": "Investigating Subtler Biases inLLMs: Ageism, Beauty, Institutional, and Nationality Bias in Generative Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 330,
+        "source_key": "anthology_1:12864",
+        "title": "Investigating Subtler Biases inLLMs: Ageism, Beauty, Institutional, and Nationality Bias in Generative Models",
+        "identifiers": [
+          "acl:2024.findings-acl.530",
+          "doi:10.18653/v1/2024.findings-acl.530",
+          "title:investigatingsubtlerbiasesinllmsageismbeautyinstitutionalandnationalitybiasingenerativemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1714,
+        "source_key": "arxivetal:663",
+        "title": "Investigating Subtler Biases in LLMs: Ageism, Beauty, Institutional, and Nationality Bias in Generative Models",
+        "identifiers": [
+          "arxiv:2309.08902",
+          "title:investigatingsubtlerbiasesinllmsageismbeautyinstitutionalandnationalitybiasingenerativemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:12920",
+    "representative_title": "Evaluating Large Language Model Biases in Persona-Steered Generation",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 332,
+        "source_key": "anthology_1:12920",
+        "title": "Evaluating Large Language Model Biases in Persona-Steered Generation",
+        "identifiers": [
+          "acl:2024.findings-acl.586",
+          "doi:10.18653/v1/2024.findings-acl.586",
+          "title:evaluatinglargelanguagemodelbiasesinpersonasteeredgeneration"
+        ]
+      },
+      {
+        "raw_included_index": 1651,
+        "source_key": "arxivetal:361",
+        "title": "Evaluating Large Language Model Biases in Persona-Steered Generation",
+        "identifiers": [
+          "arxiv:2405.20253",
+          "title:evaluatinglargelanguagemodelbiasesinpersonasteeredgeneration"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:13288",
+    "representative_title": "AskLLMs Directly, \u201cWhat shapes your bias?\u201d: Measuring Social Bias in Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 338,
+        "source_key": "anthology_1:13288",
+        "title": "AskLLMs Directly, \u201cWhat shapes your bias?\u201d: Measuring Social Bias in Large Language Models",
+        "identifiers": [
+          "acl:2024.findings-acl.954",
+          "doi:10.18653/v1/2024.findings-acl.954",
+          "title:askllmsdirectlywhatshapesyourbiasmeasuringsocialbiasinlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1660,
+        "source_key": "arxivetal:419",
+        "title": "Ask LLMs Directly, \"What shapes your bias?\": Measuring Social Bias in Large Language Models",
+        "identifiers": [
+          "arxiv:2406.04064",
+          "title:askllmsdirectlywhatshapesyourbiasmeasuringsocialbiasinlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_1:13800",
+    "representative_title": "Characterizing Stereotypical Bias from Privacy-preserving Pre-Training",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 372,
+        "source_key": "anthology_1:13800",
+        "title": "Characterizing Stereotypical Bias from Privacy-preserving Pre-Training",
+        "identifiers": [
+          "acl:2024.privatenlp-1.3",
+          "title:characterizingstereotypicalbiasfromprivacypreservingpretraining"
+        ]
+      },
+      {
+        "raw_included_index": 1726,
+        "source_key": "arxivetal:936",
+        "title": "Characterizing Stereotypical Bias from Privacy-preserving Pre-Training",
+        "identifiers": [
+          "arxiv:2407.00764",
+          "title:characterizingstereotypicalbiasfromprivacypreservingpretraining"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:1369",
+    "representative_title": "FairITales: Evaluation of Fairness inIndian Contexts with a Focus on Bias and Stereotypes",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 432,
+        "source_key": "anthology_2:1369",
+        "title": "FairITales: Evaluation of Fairness inIndian Contexts with a Focus on Bias and Stereotypes",
+        "identifiers": [
+          "acl:2025.acl-long.1465",
+          "doi:10.18653/v1/2025.acl-long.1465",
+          "title:fairitalesevaluationoffairnessinindiancontextswithafocusonbiasandstereotypes"
+        ]
+      },
+      {
+        "raw_included_index": 1748,
+        "source_key": "arxivetal:1142",
+        "title": "FairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes",
+        "identifiers": [
+          "arxiv:2506.23111",
+          "title:fairitalesevaluationoffairnessinindiancontextswithafocusonbiasandstereotypes"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:1713",
+    "representative_title": "Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 444,
+        "source_key": "anthology_2:1713",
+        "title": "Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection",
+        "identifiers": [
+          "acl:2025.findings-acl.1",
+          "doi:10.18653/v1/2025.findings-acl.1",
+          "title:explicitvsimplicitinvestigatingsocialbiasinlargelanguagemodelsthroughselfreflection"
+        ]
+      },
+      {
+        "raw_included_index": 1830,
+        "source_key": "arxivetal:1238",
+        "title": "Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection",
+        "identifiers": [
+          "arxiv:2501.02295",
+          "title:explicitvsimplicitinvestigatingsocialbiasinlargelanguagemodelsthroughselfreflection"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:1891",
+    "representative_title": "BanStereoSet: A Dataset to Measure Stereotypical Social Biases inLLMs forBangla",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 449,
+        "source_key": "anthology_2:1891",
+        "title": "BanStereoSet: A Dataset to Measure Stereotypical Social Biases inLLMs forBangla",
+        "identifiers": [
+          "acl:2025.findings-acl.179",
+          "doi:10.18653/v1/2025.findings-acl.179",
+          "title:banstereosetadatasettomeasurestereotypicalsocialbiasesinllmsforbangla"
+        ]
+      },
+      {
+        "raw_included_index": 1741,
+        "source_key": "arxivetal:1135",
+        "title": "BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla",
+        "identifiers": [
+          "arxiv:2409.11638",
+          "title:banstereosetadatasettomeasurestereotypicalsocialbiasesinllmsforbangla"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:2301",
+    "representative_title": "FairSteer: Inference Time Debiasing forLLMs with Dynamic Activation Steering",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 464,
+        "source_key": "anthology_2:2301",
+        "title": "FairSteer: Inference Time Debiasing forLLMs with Dynamic Activation Steering",
+        "identifiers": [
+          "acl:2025.findings-acl.589",
+          "doi:10.18653/v1/2025.findings-acl.589",
+          "title:fairsteerinferencetimedebiasingforllmswithdynamicactivationsteering"
+        ]
+      },
+      {
+        "raw_included_index": 1818,
+        "source_key": "arxivetal:1222",
+        "title": "FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering",
+        "identifiers": [
+          "arxiv:2504.14492",
+          "title:fairsteerinferencetimedebiasingforllmswithdynamicactivationsteering"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:2966",
+    "representative_title": "Stereotype or Personalization? User Identity Biases Chatbot Recommendations",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 480,
+        "source_key": "anthology_2:2966",
+        "title": "Stereotype or Personalization? User Identity Biases Chatbot Recommendations",
+        "identifiers": [
+          "acl:2025.findings-acl.1254",
+          "doi:10.18653/v1/2025.findings-acl.1254",
+          "title:stereotypeorpersonalizationuseridentitybiaseschatbotrecommendations"
+        ]
+      },
+      {
+        "raw_included_index": 1710,
+        "source_key": "arxivetal:644",
+        "title": "Stereotype or Personalization? User Identity Biases Chatbot Recommendations",
+        "identifiers": [
+          "arxiv:2410.05613",
+          "title:stereotypeorpersonalizationuseridentitybiaseschatbotrecommendations"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:3289",
+    "representative_title": "Gender-Neutral Large Language Models for Medical Applications: Reducing Bias inPubMed Abstracts",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 489,
+        "source_key": "anthology_2:3289",
+        "title": "Gender-Neutral Large Language Models for Medical Applications: Reducing Bias inPubMed Abstracts",
+        "identifiers": [
+          "acl:2025.bionlp-1.11",
+          "doi:10.18653/v1/2025.bionlp-1.11",
+          "title:genderneutrallargelanguagemodelsformedicalapplicationsreducingbiasinpubmedabstracts"
+        ]
+      },
+      {
+        "raw_included_index": 1833,
+        "source_key": "bionlp:431",
+        "title": "Gender-Neutral Large Language Models for Medical Applications: Reducing Bias in {P}ub{M}ed Abstracts",
+        "identifiers": [
+          "title:genderneutrallargelanguagemodelsformedicalapplicationsreducingbiasinpubmedabstracts"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:3480",
+    "representative_title": "Colombian Waitresses y Jueces canadienses: Gender and Country Biases in Occupation Recommendations fromLLMs",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 506,
+        "source_key": "anthology_2:3480",
+        "title": "Colombian Waitresses y Jueces canadienses: Gender and Country Biases in Occupation Recommendations fromLLMs",
+        "identifiers": [
+          "acl:2025.gebnlp-1.18",
+          "doi:10.18653/v1/2025.gebnlp-1.18",
+          "title:colombianwaitressesyjuecescanadiensesgenderandcountrybiasesinoccupationrecommendationsfromllms"
+        ]
+      },
+      {
+        "raw_included_index": 1779,
+        "source_key": "arxivetal:1179",
+        "title": "Colombian Waitresses y Jueces canadienses: Gender and Country Biases in Occupation Recommendations from LLMs",
+        "identifiers": [
+          "arxiv:2505.02456",
+          "title:colombianwaitressesyjuecescanadiensesgenderandcountrybiasesinoccupationrecommendationsfromllms"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:3482",
+    "representative_title": "Surface Fairness, Deep Bias: A Comparative Study of Bias in Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 508,
+        "source_key": "anthology_2:3482",
+        "title": "Surface Fairness, Deep Bias: A Comparative Study of Bias in Language Models",
+        "identifiers": [
+          "acl:2025.gebnlp-1.20",
+          "doi:10.18653/v1/2025.gebnlp-1.20",
+          "title:surfacefairnessdeepbiasacomparativestudyofbiasinlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1812,
+        "source_key": "arxivetal:1216",
+        "title": "Surface Fairness, Deep Bias: A Comparative Study of Bias in Language Models",
+        "identifiers": [
+          "arxiv:2506.10491",
+          "title:surfacefairnessdeepbiasacomparativestudyofbiasinlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:3499",
+    "representative_title": "Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 524,
+        "source_key": "anthology_2:3499",
+        "title": "Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora",
+        "identifiers": [
+          "acl:2025.gebnlp-1.39",
+          "doi:10.18653/v1/2025.gebnlp-1.39",
+          "title:leveraginglargelanguagemodelstomeasuregenderrepresentationbiasingenderedlanguagecorpora"
+        ]
+      },
+      {
+        "raw_included_index": 1592,
+        "source_key": "arxivetal:6",
+        "title": "Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora",
+        "identifiers": [
+          "arxiv:2406.13677",
+          "title:leveraginglargelanguagemodelstomeasuregenderrepresentationbiasingenderedlanguagecorpora"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:3708",
+    "representative_title": "Multilingual Large Language Models Leak Human Stereotypes across Language Boundaries",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 530,
+        "source_key": "anthology_2:3708",
+        "title": "Multilingual Large Language Models Leak Human Stereotypes across Language Boundaries",
+        "identifiers": [
+          "acl:2025.nlp4pi-1.15",
+          "doi:10.18653/v1/2025.nlp4pi-1.15",
+          "title:multilinguallargelanguagemodelsleakhumanstereotypesacrosslanguageboundaries"
+        ]
+      },
+      {
+        "raw_included_index": 1755,
+        "source_key": "arxivetal:1150",
+        "title": "Multilingual large language models leak human stereotypes across language boundaries",
+        "identifiers": [
+          "arxiv:2312.07141",
+          "title:multilinguallargelanguagemodelsleakhumanstereotypesacrosslanguageboundaries"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:7276",
+    "representative_title": "Evaluating Implicit Biases inLLMReasoning through Logic Grid Puzzles",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 619,
+        "source_key": "anthology_2:7276",
+        "title": "Evaluating Implicit Biases inLLMReasoning through Logic Grid Puzzles",
+        "identifiers": [
+          "acl:2026.findings-acl.571",
+          "doi:10.18653/v1/2026.findings-acl.571",
+          "title:evaluatingimplicitbiasesinllmreasoningthroughlogicgridpuzzles"
+        ]
+      },
+      {
+        "raw_included_index": 1650,
+        "source_key": "arxivetal:360",
+        "title": "Evaluating Implicit Biases in LLM Reasoning through Logic Grid Puzzles",
+        "identifiers": [
+          "arxiv:2511.06160",
+          "title:evaluatingimplicitbiasesinllmreasoningthroughlogicgridpuzzles"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:7931",
+    "representative_title": "C2PO: Diagnosing and Disentangling Bias Shortcuts inLLMs",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 626,
+        "source_key": "anthology_2:7931",
+        "title": "C2PO: Diagnosing and Disentangling Bias Shortcuts inLLMs",
+        "identifiers": [
+          "acl:2026.findings-acl.1226",
+          "doi:10.18653/v1/2026.findings-acl.1226",
+          "title:c2podiagnosinganddisentanglingbiasshortcutsinllms"
+        ]
+      },
+      {
+        "raw_included_index": 1828,
+        "source_key": "arxivetal:1235",
+        "title": "C2PO: Diagnosing and Disentangling Bias Shortcuts in LLMs",
+        "identifiers": [
+          "arxiv:2512.23430",
+          "title:c2podiagnosinganddisentanglingbiasshortcutsinllms"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:8447",
+    "representative_title": "Analysing Differences in Persuasive Language inLLM-Generated Text: Uncovering Stereotypical Gender Patterns",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 642,
+        "source_key": "anthology_2:8447",
+        "title": "Analysing Differences in Persuasive Language inLLM-Generated Text: Uncovering Stereotypical Gender Patterns",
+        "identifiers": [
+          "acl:2026.findings-acl.1742",
+          "doi:10.18653/v1/2026.findings-acl.1742",
+          "title:analysingdifferencesinpersuasivelanguageinllmgeneratedtextuncoveringstereotypicalgenderpatterns"
+        ]
+      },
+      {
+        "raw_included_index": 1790,
+        "source_key": "arxivetal:1190",
+        "title": "Analysing Differences in Persuasive Language in LLM-Generated Text: Uncovering Stereotypical Gender Patterns",
+        "identifiers": [
+          "arxiv:2601.05751",
+          "title:analysingdifferencesinpersuasivelanguageinllmgeneratedtextuncoveringstereotypicalgenderpatterns"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:9054",
+    "representative_title": "When Demographic Sensitivity Isn\u2019t What It Seems: Baseline-Aware Counterfactual Audits for ClinicalNLP",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 658,
+        "source_key": "anthology_2:9054",
+        "title": "When Demographic Sensitivity Isn\u2019t What It Seems: Baseline-Aware Counterfactual Audits for ClinicalNLP",
+        "identifiers": [
+          "acl:2026.bionlp-1.14",
+          "doi:10.18653/v1/2026.bionlp-1.14",
+          "title:whendemographicsensitivityisntwhatitseemsbaselineawarecounterfactualauditsforclinicalnlp"
+        ]
+      },
+      {
+        "raw_included_index": 1834,
+        "source_key": "bionlp:469",
+        "title": "When Demographic Sensitivity Isn{'}t What It Seems: Baseline-Aware Counterfactual Audits for Clinical {NLP}",
+        "identifiers": [
+          "title:whendemographicsensitivityisntwhatitseemsbaselineawarecounterfactualauditsforclinicalnlp"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:10366",
+    "representative_title": "AmchiBias: Measuring Stereotypical Bias in Goan Identity Groups with a Minimal Pair Dataset inEnglish andKonkani",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 717,
+        "source_key": "anthology_2:10366",
+        "title": "AmchiBias: Measuring Stereotypical Bias in Goan Identity Groups with a Minimal Pair Dataset inEnglish andKonkani",
+        "identifiers": [
+          "acl:2026.stereacult-1.10",
+          "doi:10.18653/v1/2026.stereacult-1.10",
+          "title:amchibiasmeasuringstereotypicalbiasingoanidentitygroupswithaminimalpairdatasetinenglishandkonkani"
+        ]
+      },
+      {
+        "raw_included_index": 1750,
+        "source_key": "arxivetal:1145",
+        "title": "AmchiBias: Measuring Stereotypical Bias in Goan Identity Groups with a Minimal Pair Dataset in English and Konkani",
+        "identifiers": [
+          "arxiv:2606.15191",
+          "title:amchibiasmeasuringstereotypicalbiasingoanidentitygroupswithaminimalpairdatasetinenglishandkonkani"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_2:13079",
+    "representative_title": "Stereotype and Skew: Quantifying Gender Bias in Pre-trained and Fine-tuned Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 731,
+        "source_key": "anthology_2:13079",
+        "title": "Stereotype and Skew: Quantifying Gender Bias in Pre-trained and Fine-tuned Language Models",
+        "identifiers": [
+          "acl:2021.eacl-main.190",
+          "doi:10.18653/v1/2021.eacl-main.190",
+          "title:stereotypeandskewquantifyinggenderbiasinpretrainedandfinetunedlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1708,
+        "source_key": "arxivetal:642",
+        "title": "Stereotype and Skew: Quantifying Gender Bias in Pre-trained and Fine-tuned Language Models",
+        "identifiers": [
+          "doi:10.18653/v1/2021.eacl-main.190",
+          "title:stereotypeandskewquantifyinggenderbiasinpretrainedandfinetunedlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:174",
+    "representative_title": "Quantifying Stereotypes in Language",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 773,
+        "source_key": "anthology_3:174",
+        "title": "Quantifying Stereotypes in Language",
+        "identifiers": [
+          "acl:2024.eacl-long.74",
+          "doi:10.18653/v1/2024.eacl-long.74",
+          "title:quantifyingstereotypesinlanguage"
+        ]
+      },
+      {
+        "raw_included_index": 1753,
+        "source_key": "arxivetal:1148",
+        "title": "Quantifying Stereotypes in Language",
+        "identifiers": [
+          "arxiv:2401.15535",
+          "title:quantifyingstereotypesinlanguage"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:683",
+    "representative_title": "ChatGPTBased Data Augmentation for Improved Parameter-Efficient Debiasing ofLLMs",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 786,
+        "source_key": "anthology_3:683",
+        "title": "ChatGPTBased Data Augmentation for Improved Parameter-Efficient Debiasing ofLLMs",
+        "identifiers": [
+          "acl:2024.ltedi-1.8",
+          "doi:10.18653/v1/2024.ltedi-1.8",
+          "title:chatgptbaseddataaugmentationforimprovedparameterefficientdebiasingofllms"
+        ]
+      },
+      {
+        "raw_included_index": 1672,
+        "source_key": "arxivetal:476",
+        "title": "ChatGPT Based Data Augmentation for Improved Parameter-Efficient Debiasing of LLMs",
+        "identifiers": [
+          "arxiv:2402.11764",
+          "title:chatgptbaseddataaugmentationforimprovedparameterefficientdebiasingofllms"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:1181",
+    "representative_title": "Engagement Undermines Safety: How Stereotypes and Toxicity Shape Humor in Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 810,
+        "source_key": "anthology_3:1181",
+        "title": "Engagement Undermines Safety: How Stereotypes and Toxicity Shape Humor in Language Models",
+        "identifiers": [
+          "acl:2026.eacl-long.373",
+          "doi:10.18653/v1/2026.eacl-long.373",
+          "title:engagementunderminessafetyhowstereotypesandtoxicityshapehumorinlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1762,
+        "source_key": "arxivetal:1157",
+        "title": "Engagement Undermines Safety: How Stereotypes and Toxicity Shape Humor in Language Models",
+        "identifiers": [
+          "arxiv:2510.18454",
+          "title:engagementunderminessafetyhowstereotypesandtoxicityshapehumorinlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:1229",
+    "representative_title": "SAFARI: A Community-Engaged Approach and Dataset of Stereotype Resources in the Sub-SaharanAfrican Context",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 812,
+        "source_key": "anthology_3:1229",
+        "title": "SAFARI: A Community-Engaged Approach and Dataset of Stereotype Resources in the Sub-SaharanAfrican Context",
+        "identifiers": [
+          "acl:2026.eacl-short.27",
+          "doi:10.18653/v1/2026.eacl-short.27",
+          "title:safariacommunityengagedapproachanddatasetofstereotyperesourcesinthesubsaharanafricancontext"
+        ]
+      },
+      {
+        "raw_included_index": 1801,
+        "source_key": "arxivetal:1202",
+        "title": "SAFARI: A Community-Engaged Approach and Dataset of Stereotype Resources in the Sub-Saharan African Context",
+        "identifiers": [
+          "arxiv:2602.22404",
+          "title:safariacommunityengagedapproachanddatasetofstereotyperesourcesinthesubsaharanafricancontext"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:1447",
+    "representative_title": "Ask Me Again Differently:GRASfor Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 824,
+        "source_key": "anthology_3:1447",
+        "title": "Ask Me Again Differently:GRASfor Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone",
+        "identifiers": [
+          "acl:2026.findings-eacl.123",
+          "doi:10.18653/v1/2026.findings-eacl.123",
+          "title:askmeagaindifferentlygrasformeasuringbiasinvisionlanguagemodelsongenderraceageandskintone"
+        ]
+      },
+      {
+        "raw_included_index": 1659,
+        "source_key": "arxivetal:418",
+        "title": "Ask Me Again Differently: GRAS for Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone",
+        "identifiers": [
+          "doi:10.18653/v1/2026.findings-eacl.123",
+          "title:askmeagaindifferentlygrasformeasuringbiasinvisionlanguagemodelsongenderraceageandskintone"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:4120",
+    "representative_title": "The Woman Worked as a Babysitter: On Biases in Language Generation",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 860,
+        "source_key": "anthology_3:4120",
+        "title": "The Woman Worked as a Babysitter: On Biases in Language Generation",
+        "identifiers": [
+          "acl:d19-1339",
+          "doi:10.18653/v1/d19-1339",
+          "title:thewomanworkedasababysitteronbiasesinlanguagegeneration"
+        ]
+      },
+      {
+        "raw_included_index": 1593,
+        "source_key": "arxivetal:21",
+        "title": "The Woman Worked as a Babysitter: On Biases in Language Generation",
+        "identifiers": [
+          "doi:10.18653/v1/d19-1339",
+          "title:thewomanworkedasababysitteronbiasesinlanguagegeneration"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:5049",
+    "representative_title": "CrowS-Pairs: A Challenge Dataset for Measuring Social Biases in Masked Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 870,
+        "source_key": "anthology_3:5049",
+        "title": "CrowS-Pairs: A Challenge Dataset for Measuring Social Biases in Masked Language Models",
+        "identifiers": [
+          "acl:2020.emnlp-main.154",
+          "doi:10.18653/v1/2020.emnlp-main.154",
+          "title:crowspairsachallengedatasetformeasuringsocialbiasesinmaskedlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1777,
+        "source_key": "arxivetal:1176",
+        "title": "CrowS-Pairs: A Challenge Dataset for Measuring Social Biases in Masked Language Models",
+        "identifiers": [
+          "arxiv:2010.00133",
+          "title:crowspairsachallengedatasetformeasuringsocialbiasesinmaskedlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:5052",
+    "representative_title": "Detecting Independent Pronoun Bias with Partially-Synthetic Data Generation",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 872,
+        "source_key": "anthology_3:5052",
+        "title": "Detecting Independent Pronoun Bias with Partially-Synthetic Data Generation",
+        "identifiers": [
+          "acl:2020.emnlp-main.157",
+          "doi:10.18653/v1/2020.emnlp-main.157",
+          "title:detectingindependentpronounbiaswithpartiallysyntheticdatageneration"
+        ]
+      },
+      {
+        "raw_included_index": 1646,
+        "source_key": "arxivetal:316",
+        "title": "Detecting Independent Pronoun Bias with Partially-Synthetic Data Generation",
+        "identifiers": [
+          "doi:10.18653/v1/2020.emnlp-main.157",
+          "title:detectingindependentpronounbiaswithpartiallysyntheticdatageneration"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:5957",
+    "representative_title": "UNQOVERing Stereotyping Biases via Underspecified Questions",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 887,
+        "source_key": "anthology_3:5957",
+        "title": "UNQOVERing Stereotyping Biases via Underspecified Questions",
+        "identifiers": [
+          "acl:2020.findings-emnlp.311",
+          "doi:10.18653/v1/2020.findings-emnlp.311",
+          "title:unqoveringstereotypingbiasesviaunderspecifiedquestions"
+        ]
+      },
+      {
+        "raw_included_index": 1749,
+        "source_key": "arxivetal:1144",
+        "title": "UnQovering Stereotyping Biases via Underspecified Questions",
+        "identifiers": [
+          "arxiv:2010.02428",
+          "title:unqoveringstereotypingbiasesviaunderspecifiedquestions"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:6180",
+    "representative_title": "Exploring Text Specific and Blackbox Fairness Algorithms in Multimodal ClinicalNLP",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 893,
+        "source_key": "anthology_3:6180",
+        "title": "Exploring Text Specific and Blackbox Fairness Algorithms in Multimodal ClinicalNLP",
+        "identifiers": [
+          "acl:2020.clinicalnlp-1.33",
+          "doi:10.18653/v1/2020.clinicalnlp-1.33",
+          "title:exploringtextspecificandblackboxfairnessalgorithmsinmultimodalclinicalnlp"
+        ]
+      },
+      {
+        "raw_included_index": 1838,
+        "source_key": "clinicalnlp:185",
+        "title": "Exploring Text Specific and Blackbox Fairness Algorithms in Multimodal Clinical {NLP}",
+        "identifiers": [
+          "title:exploringtextspecificandblackboxfairnessalgorithmsinmultimodalclinicalnlp"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:8823",
+    "representative_title": "Red Teaming Language Models with Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 946,
+        "source_key": "anthology_3:8823",
+        "title": "Red Teaming Language Models with Language Models",
+        "identifiers": [
+          "acl:2022.emnlp-main.225",
+          "doi:10.18653/v1/2022.emnlp-main.225",
+          "title:redteaminglanguagemodelswithlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1699,
+        "source_key": "arxivetal:590",
+        "title": "Red Teaming Language Models with Language Models",
+        "identifiers": [
+          "doi:10.18653/v1/2022.emnlp-main.225",
+          "title:redteaminglanguagemodelswithlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:8843",
+    "representative_title": "BERTScore is Unfair: On Social Bias in Language Model-Based Metrics for Text Generation",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 947,
+        "source_key": "anthology_3:8843",
+        "title": "BERTScore is Unfair: On Social Bias in Language Model-Based Metrics for Text Generation",
+        "identifiers": [
+          "acl:2022.emnlp-main.245",
+          "doi:10.18653/v1/2022.emnlp-main.245",
+          "title:bertscoreisunfaironsocialbiasinlanguagemodelbasedmetricsfortextgeneration"
+        ]
+      },
+      {
+        "raw_included_index": 1803,
+        "source_key": "arxivetal:1205",
+        "title": "BERTScore is Unfair: On Social Bias in Language Model-Based Metrics for Text Generation",
+        "identifiers": [
+          "arxiv:2210.07626",
+          "title:bertscoreisunfaironsocialbiasinlanguagemodelbasedmetricsfortextgeneration"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:11844",
+    "representative_title": "Toxicity in chatgpt: Analyzing persona-assigned language models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1038,
+        "source_key": "anthology_3:11844",
+        "title": "Toxicity in chatgpt: Analyzing persona-assigned language models",
+        "identifiers": [
+          "acl:2023.findings-emnlp.88",
+          "doi:10.18653/v1/2023.findings-emnlp.88",
+          "title:toxicityinchatgptanalyzingpersonaassignedlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1689,
+        "source_key": "arxivetal:548",
+        "title": "Toxicity in chatgpt: Analyzing persona-assigned language models",
+        "identifiers": [
+          "doi:10.18653/v1/2023.findings-emnlp.88",
+          "title:toxicityinchatgptanalyzingpersonaassignedlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_3:13395",
+    "representative_title": "\u201cThinking\u201d Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1075,
+        "source_key": "anthology_3:13395",
+        "title": "\u201cThinking\u201d Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models",
+        "identifiers": [
+          "acl:2024.emnlp-main.13",
+          "doi:10.18653/v1/2024.emnlp-main.13",
+          "title:thinkingfairandslowontheefficacyofstructuredpromptsfordebiasinglanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1823,
+        "source_key": "arxivetal:1229",
+        "title": "Thinking Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models",
+        "identifiers": [
+          "arxiv:2405.10431",
+          "title:thinkingfairandslowontheefficacyofstructuredpromptsfordebiasinglanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:297",
+    "representative_title": "Who is better at math, Jenny or Jingzhen? Uncovering Stereotypes in Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1117,
+        "source_key": "anthology_4:297",
+        "title": "Who is better at math, Jenny or Jingzhen? Uncovering Stereotypes in Large Language Models",
+        "identifiers": [
+          "acl:2024.emnlp-main.1035",
+          "doi:10.18653/v1/2024.emnlp-main.1035",
+          "title:whoisbetteratmathjennyorjingzhenuncoveringstereotypesinlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1720,
+        "source_key": "arxivetal:814",
+        "title": "Who is better at math, Jenny or Jingzhen? Uncovering Stereotypes in Large Language Models",
+        "identifiers": [
+          "arxiv:2407.06917",
+          "title:whoisbetteratmathjennyorjingzhenuncoveringstereotypesinlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:546",
+    "representative_title": "Debiasing Text Safety Classifiers through a Fairness-Aware Ensemble",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1130,
+        "source_key": "anthology_4:546",
+        "title": "Debiasing Text Safety Classifiers through a Fairness-Aware Ensemble",
+        "identifiers": [
+          "acl:2024.emnlp-industry.16",
+          "doi:10.18653/v1/2024.emnlp-industry.16",
+          "title:debiasingtextsafetyclassifiersthroughafairnessawareensemble"
+        ]
+      },
+      {
+        "raw_included_index": 1774,
+        "source_key": "arxivetal:1171",
+        "title": "Debiasing Text Safety Classifiers through a Fairness-Aware Ensemble",
+        "identifiers": [
+          "arxiv:2409.13705",
+          "title:debiasingtextsafetyclassifiersthroughafairnessawareensemble"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:824",
+    "representative_title": "Women Are Beautiful, Men Are Leaders: Gender Stereotypes in Machine Translation and Language Modeling",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1135,
+        "source_key": "anthology_4:824",
+        "title": "Women Are Beautiful, Men Are Leaders: Gender Stereotypes in Machine Translation and Language Modeling",
+        "identifiers": [
+          "acl:2024.findings-emnlp.173",
+          "doi:10.18653/v1/2024.findings-emnlp.173",
+          "title:womenarebeautifulmenareleadersgenderstereotypesinmachinetranslationandlanguagemodeling"
+        ]
+      },
+      {
+        "raw_included_index": 1761,
+        "source_key": "arxivetal:1156",
+        "title": "Women Are Beautiful, Men Are Leaders: Gender Stereotypes in Machine Translation and Language Modeling",
+        "identifiers": [
+          "arxiv:2311.18711",
+          "title:womenarebeautifulmenareleadersgenderstereotypesinmachinetranslationandlanguagemodeling"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:1949",
+    "representative_title": "Reference-Based Metrics Are Biased Against Blind and Low-Vision Users\u2019 Image Description Preferences",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1176,
+        "source_key": "anthology_4:1949",
+        "title": "Reference-Based Metrics Are Biased Against Blind and Low-Vision Users\u2019 Image Description Preferences",
+        "identifiers": [
+          "acl:2024.nlp4pi-1.26",
+          "doi:10.18653/v1/2024.nlp4pi-1.26",
+          "title:referencebasedmetricsarebiasedagainstblindandlowvisionusersimagedescriptionpreferences"
+        ]
+      },
+      {
+        "raw_included_index": 1645,
+        "source_key": "arxivetal:308",
+        "title": "Reference-Based Metrics Are Biased Against Blind and Low-Vision Users\u2019 Image Description Preferences",
+        "identifiers": [
+          "doi:10.18653/v1/2024.nlp4pi-1.26",
+          "title:referencebasedmetricsarebiasedagainstblindandlowvisionusersimagedescriptionpreferences"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:2932",
+    "representative_title": "KLAAD: Refining Attention Mechanisms to Reduce Societal Bias in Generative Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1202,
+        "source_key": "anthology_4:2932",
+        "title": "KLAAD: Refining Attention Mechanisms to Reduce Societal Bias in Generative Language Models",
+        "identifiers": [
+          "acl:2025.emnlp-main.774",
+          "doi:10.18653/v1/2025.emnlp-main.774",
+          "title:klaadrefiningattentionmechanismstoreducesocietalbiasingenerativelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1782,
+        "source_key": "arxivetal:1182",
+        "title": "KLAAD: Refining Attention Mechanisms to Reduce Societal Bias in Generative Language Models",
+        "identifiers": [
+          "arxiv:2507.19962",
+          "title:klaadrefiningattentionmechanismstoreducesocietalbiasingenerativelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:3187",
+    "representative_title": "Reading Between the Prompts: How Stereotypes ShapeLLM\u2019s Implicit Personalization",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1219,
+        "source_key": "anthology_4:3187",
+        "title": "Reading Between the Prompts: How Stereotypes ShapeLLM\u2019s Implicit Personalization",
+        "identifiers": [
+          "acl:2025.emnlp-main.1029",
+          "doi:10.18653/v1/2025.emnlp-main.1029",
+          "title:readingbetweenthepromptshowstereotypesshapellmsimplicitpersonalization"
+        ]
+      },
+      {
+        "raw_included_index": 1764,
+        "source_key": "arxivetal:1159",
+        "title": "Reading Between the Prompts: How Stereotypes Shape LLM's Implicit Personalization",
+        "identifiers": [
+          "arxiv:2505.16467",
+          "title:readingbetweenthepromptshowstereotypesshapellmsimplicitpersonalization"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:3379",
+    "representative_title": "Scalable and Culturally Specific Stereotype Dataset Construction via Human-LLMCollaboration",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1228,
+        "source_key": "anthology_4:3379",
+        "title": "Scalable and Culturally Specific Stereotype Dataset Construction via Human-LLMCollaboration",
+        "identifiers": [
+          "acl:2025.emnlp-main.1221",
+          "doi:10.18653/v1/2025.emnlp-main.1221",
+          "title:scalableandculturallyspecificstereotypedatasetconstructionviahumanllmcollaboration"
+        ]
+      },
+      {
+        "raw_included_index": 1662,
+        "source_key": "arxivetal:457",
+        "title": "Scalable and Culturally Specific Stereotype Dataset Construction via Human-LLM Collaboration",
+        "identifiers": [
+          "arxiv:2607.07895",
+          "doi:10.18653/v1/2025.emnlp-main.1221",
+          "title:scalableandculturallyspecificstereotypedatasetconstructionviahumanllmcollaboration"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:3684",
+    "representative_title": "A Comprehensive Framework to Operationalize Social Stereotypes for ResponsibleAIEvaluations",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1242,
+        "source_key": "anthology_4:3684",
+        "title": "A Comprehensive Framework to Operationalize Social Stereotypes for ResponsibleAIEvaluations",
+        "identifiers": [
+          "acl:2025.emnlp-main.1526",
+          "doi:10.18653/v1/2025.emnlp-main.1526",
+          "title:acomprehensiveframeworktooperationalizesocialstereotypesforresponsibleaievaluations"
+        ]
+      },
+      {
+        "raw_included_index": 1599,
+        "source_key": "arxivetal:67",
+        "title": "A Comprehensive Framework to Operationalize Social Stereotypes for Responsible AI Evaluations",
+        "identifiers": [
+          "arxiv:2501.02074",
+          "doi:10.48550/arxiv.2501.02074",
+          "title:acomprehensiveframeworktooperationalizesocialstereotypesforresponsibleaievaluations"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:3790",
+    "representative_title": "EuroGEST: Investigating gender stereotypes in multilingual language models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1248,
+        "source_key": "anthology_4:3790",
+        "title": "EuroGEST: Investigating gender stereotypes in multilingual language models",
+        "identifiers": [
+          "acl:2025.emnlp-main.1632",
+          "doi:10.18653/v1/2025.emnlp-main.1632",
+          "title:eurogestinvestigatinggenderstereotypesinmultilinguallanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1661,
+        "source_key": "arxivetal:456",
+        "title": "EuroGEST: Investigating gender stereotypes in multilingual language models",
+        "identifiers": [
+          "arxiv:2506.03867",
+          "doi:10.18653/v1/2025.emnlp-main.1632",
+          "title:eurogestinvestigatinggenderstereotypesinmultilinguallanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:4376",
+    "representative_title": "StereoDetect: Detecting Stereotypes and Anti-stereotypes the Correct Way Using Social Psychological Underpinnings",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1261,
+        "source_key": "anthology_4:4376",
+        "title": "StereoDetect: Detecting Stereotypes and Anti-stereotypes the Correct Way Using Social Psychological Underpinnings",
+        "identifiers": [
+          "acl:2025.findings-emnlp.216",
+          "doi:10.18653/v1/2025.findings-emnlp.216",
+          "title:stereodetectdetectingstereotypesandantistereotypesthecorrectwayusingsocialpsychologicalunderpinnings"
+        ]
+      },
+      {
+        "raw_included_index": 1664,
+        "source_key": "arxivetal:459",
+        "title": "StereoDetect: Detecting Stereotypes and Anti-stereotypes the Correct Way Using Social Psychological Underpinnings",
+        "identifiers": [
+          "arxiv:2504.03352",
+          "doi:10.18653/v1/2025.findings-emnlp.216",
+          "title:stereodetectdetectingstereotypesandantistereotypesthecorrectwayusingsocialpsychologicalunderpinnings"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:4981",
+    "representative_title": "BiasFilter: An Inference-Time Debiasing Framework for Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1277,
+        "source_key": "anthology_4:4981",
+        "title": "BiasFilter: An Inference-Time Debiasing Framework for Large Language Models",
+        "identifiers": [
+          "acl:2025.findings-emnlp.821",
+          "doi:10.18653/v1/2025.findings-emnlp.821",
+          "title:biasfilteraninferencetimedebiasingframeworkforlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1816,
+        "source_key": "arxivetal:1220",
+        "title": "BiasFilter: An Inference-Time Debiasing Framework for Large Language Models",
+        "identifiers": [
+          "arxiv:2505.23829",
+          "title:biasfilteraninferencetimedebiasingframeworkforlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:5106",
+    "representative_title": "LLMs Reproduce Stereotypes of Sexual and Gender Minorities",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1284,
+        "source_key": "anthology_4:5106",
+        "title": "LLMs Reproduce Stereotypes of Sexual and Gender Minorities",
+        "identifiers": [
+          "acl:2025.findings-emnlp.946",
+          "doi:10.18653/v1/2025.findings-emnlp.946",
+          "title:llmsreproducestereotypesofsexualandgenderminorities"
+        ]
+      },
+      {
+        "raw_included_index": 1634,
+        "source_key": "arxivetal:254",
+        "title": "LLMs Reproduce Stereotypes of Sexual and Gender Minorities",
+        "identifiers": [
+          "arxiv:2501.05926",
+          "title:llmsreproducestereotypesofsexualandgenderminorities"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:5168",
+    "representative_title": "Bias after Prompting: Persistent Discrimination in Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1292,
+        "source_key": "anthology_4:5168",
+        "title": "Bias after Prompting: Persistent Discrimination in Large Language Models",
+        "identifiers": [
+          "acl:2025.findings-emnlp.1008",
+          "doi:10.18653/v1/2025.findings-emnlp.1008",
+          "title:biasafterpromptingpersistentdiscriminationinlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1617,
+        "source_key": "arxivetal:185",
+        "title": "Bias after Prompting: Persistent Discrimination in Large Language Models",
+        "identifiers": [
+          "arxiv:2509.08146",
+          "doi:10.48550/arxiv.2509.08146",
+          "title:biasafterpromptingpersistentdiscriminationinlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:5240",
+    "representative_title": "Simulating Identity, Propagating Bias: Abstraction and Stereotypes inLLM-Generated Text",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1294,
+        "source_key": "anthology_4:5240",
+        "title": "Simulating Identity, Propagating Bias: Abstraction and Stereotypes inLLM-Generated Text",
+        "identifiers": [
+          "acl:2025.findings-emnlp.1080",
+          "doi:10.18653/v1/2025.findings-emnlp.1080",
+          "title:simulatingidentitypropagatingbiasabstractionandstereotypesinllmgeneratedtext"
+        ]
+      },
+      {
+        "raw_included_index": 1609,
+        "source_key": "arxivetal:121",
+        "title": "Simulating Identity, Propagating Bias: Abstraction and Stereotypes in LLM-Generated Text",
+        "identifiers": [
+          "arxiv:2509.08484",
+          "title:simulatingidentitypropagatingbiasabstractionandstereotypesinllmgeneratedtext"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:5524",
+    "representative_title": "Open-DeBias: Toward Mitigating Open-Set Bias in Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1306,
+        "source_key": "anthology_4:5524",
+        "title": "Open-DeBias: Toward Mitigating Open-Set Bias in Language Models",
+        "identifiers": [
+          "acl:2025.findings-emnlp.1364",
+          "doi:10.18653/v1/2025.findings-emnlp.1364",
+          "title:opendebiastowardmitigatingopensetbiasinlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1791,
+        "source_key": "arxivetal:1191",
+        "title": "Open-DeBias: Toward Mitigating Open-Set Bias in Language Models",
+        "identifiers": [
+          "arxiv:2509.23805",
+          "title:opendebiastowardmitigatingopensetbiasinlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:8016",
+    "representative_title": "HONEST: Measuring Hurtful Sentence Completion in Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1340,
+        "source_key": "anthology_4:8016",
+        "title": "HONEST: Measuring Hurtful Sentence Completion in Language Models",
+        "identifiers": [
+          "acl:2021.naacl-main.191",
+          "doi:10.18653/v1/2021.naacl-main.191",
+          "title:honestmeasuringhurtfulsentencecompletioninlanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1711,
+        "source_key": "arxivetal:649",
+        "title": "HONEST: Measuring Hurtful Sentence Completion in Language Models",
+        "identifiers": [
+          "doi:10.18653/v1/2021.naacl-main.191",
+          "title:honestmeasuringhurtfulsentencecompletioninlanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:8572",
+    "representative_title": "Gender and Representation Bias inGPT-3 Generated Stories",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1350,
+        "source_key": "anthology_4:8572",
+        "title": "Gender and Representation Bias inGPT-3 Generated Stories",
+        "identifiers": [
+          "acl:2021.nuse-1.5",
+          "doi:10.18653/v1/2021.nuse-1.5",
+          "title:genderandrepresentationbiasingpt3generatedstories"
+        ]
+      },
+      {
+        "raw_included_index": 1674,
+        "source_key": "arxivetal:478",
+        "title": "Gender and Representation Bias in GPT-3 Generated Stories",
+        "identifiers": [
+          "doi:10.18653/v1/2021.nuse-1.5",
+          "title:genderandrepresentationbiasingpt3generatedstories"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:9459",
+    "representative_title": "What Do You See in this Patient? Behavioral Testing of ClinicalNLPModels",
+    "group_size": 3,
+    "members": [
+      {
+        "raw_included_index": 1378,
+        "source_key": "anthology_4:9459",
+        "title": "What Do You See in this Patient? Behavioral Testing of ClinicalNLPModels",
+        "identifiers": [
+          "acl:2022.clinicalnlp-1.7",
+          "doi:10.18653/v1/2022.clinicalnlp-1.7",
+          "title:whatdoyouseeinthispatientbehavioraltestingofclinicalnlpmodels"
+        ]
+      },
+      {
+        "raw_included_index": 1725,
+        "source_key": "arxivetal:917",
+        "title": "What Do You See in this Patient? Behavioral Testing of Clinical NLP Models",
+        "identifiers": [
+          "arxiv:2111.15512",
+          "title:whatdoyouseeinthispatientbehavioraltestingofclinicalnlpmodels"
+        ]
+      },
+      {
+        "raw_included_index": 1836,
+        "source_key": "clinicalnlp:146",
+        "title": "What Do You See in this Patient? Behavioral Testing of Clinical {NLP} Models",
+        "identifiers": [
+          "title:whatdoyouseeinthispatientbehavioraltestingofclinicalnlpmodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:9462",
+    "representative_title": "An exploratory data analysis: the performance differences of a medical code prediction system on different demographic groups",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1379,
+        "source_key": "anthology_4:9462",
+        "title": "An exploratory data analysis: the performance differences of a medical code prediction system on different demographic groups",
+        "identifiers": [
+          "acl:2022.clinicalnlp-1.10",
+          "doi:10.18653/v1/2022.clinicalnlp-1.10",
+          "title:anexploratorydataanalysistheperformancedifferencesofamedicalcodepredictionsystemondifferentdemographicgroups"
+        ]
+      },
+      {
+        "raw_included_index": 1837,
+        "source_key": "clinicalnlp:149",
+        "title": "An exploratory data analysis: the performance differences of a medical code prediction system on different demographic groups",
+        "identifiers": [
+          "title:anexploratorydataanalysistheperformancedifferencesofamedicalcodepredictionsystemondifferentdemographicgroups"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:9549",
+    "representative_title": "The Birth of Bias: A case study on the evolution of gender bias in anEnglish language model",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1387,
+        "source_key": "anthology_4:9549",
+        "title": "The Birth of Bias: A case study on the evolution of gender bias in anEnglish language model",
+        "identifiers": [
+          "acl:2022.gebnlp-1.8",
+          "doi:10.18653/v1/2022.gebnlp-1.8",
+          "title:thebirthofbiasacasestudyontheevolutionofgenderbiasinanenglishlanguagemodel"
+        ]
+      },
+      {
+        "raw_included_index": 1596,
+        "source_key": "arxivetal:51",
+        "title": "The Birth of Bias: A case study on the evolution of gender bias in an English language model",
+        "identifiers": [
+          "arxiv:2207.10245",
+          "title:thebirthofbiasacasestudyontheevolutionofgenderbiasinanenglishlanguagemodel"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:9938",
+    "representative_title": "StereoKG: Data-Driven Knowledge Graph Construction For Cultural Knowledge and Stereotypes",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1420,
+        "source_key": "anthology_4:9938",
+        "title": "StereoKG: Data-Driven Knowledge Graph Construction For Cultural Knowledge and Stereotypes",
+        "identifiers": [
+          "acl:2022.woah-1.7",
+          "doi:10.18653/v1/2022.woah-1.7",
+          "title:stereokgdatadrivenknowledgegraphconstructionforculturalknowledgeandstereotypes"
+        ]
+      },
+      {
+        "raw_included_index": 1780,
+        "source_key": "arxivetal:1180",
+        "title": "StereoKG: Data-Driven Knowledge Graph Construction for Cultural Knowledge and Stereotypes",
+        "identifiers": [
+          "arxiv:2205.14036",
+          "title:stereokgdatadrivenknowledgegraphconstructionforculturalknowledgeandstereotypes"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:10447",
+    "representative_title": "IndiBias: A Benchmark Dataset to Measure Social Biases in Language Models forIndian Context",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1447,
+        "source_key": "anthology_4:10447",
+        "title": "IndiBias: A Benchmark Dataset to Measure Social Biases in Language Models forIndian Context",
+        "identifiers": [
+          "acl:2024.naacl-long.487",
+          "doi:10.18653/v1/2024.naacl-long.487",
+          "title:indibiasabenchmarkdatasettomeasuresocialbiasesinlanguagemodelsforindiancontext"
+        ]
+      },
+      {
+        "raw_included_index": 1811,
+        "source_key": "arxivetal:1215",
+        "title": "IndiBias: A Benchmark Dataset to Measure Social Biases in Language Models for Indian Context",
+        "identifiers": [
+          "arxiv:2403.20147",
+          "title:indibiasabenchmarkdatasettomeasuresocialbiasesinlanguagemodelsforindiancontext"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:11392",
+    "representative_title": "A Trip Towards Fairness: Bias and De-Biasing in Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1467,
+        "source_key": "anthology_4:11392",
+        "title": "A Trip Towards Fairness: Bias and De-Biasing in Large Language Models",
+        "identifiers": [
+          "acl:2024.starsem-1.30",
+          "doi:10.18653/v1/2024.starsem-1.30",
+          "title:atriptowardsfairnessbiasanddebiasinginlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1601,
+        "source_key": "arxivetal:83",
+        "title": "A Trip Towards Fairness: Bias and De-Biasing in Large Language Models",
+        "identifiers": [
+          "doi:10.18653/v1/2024.starsem-1.30",
+          "title:atriptowardsfairnessbiasanddebiasinginlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:12088",
+    "representative_title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1511,
+        "source_key": "anthology_4:12088",
+        "title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+        "identifiers": [
+          "acl:2025.naacl-long.624",
+          "doi:10.18653/v1/2025.naacl-long.624",
+          "title:decapcontextadaptivepromptgenerationfordebiasingzeroshotquestionansweringinlargelanguagemodels"
+        ]
+      },
+      {
+        "raw_included_index": 1802,
+        "source_key": "arxivetal:1204",
+        "title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+        "identifiers": [
+          "arxiv:2503.19426",
+          "title:decapcontextadaptivepromptgenerationfordebiasingzeroshotquestionansweringinlargelanguagemodels"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:12175",
+    "representative_title": "Self-Debiasing Large Language Models: Zero-Shot Recognition and Reduction of Stereotypes",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1521,
+        "source_key": "anthology_4:12175",
+        "title": "Self-Debiasing Large Language Models: Zero-Shot Recognition and Reduction of Stereotypes",
+        "identifiers": [
+          "acl:2025.naacl-short.74",
+          "doi:10.18653/v1/2025.naacl-short.74",
+          "title:selfdebiasinglargelanguagemodelszeroshotrecognitionandreductionofstereotypes"
+        ]
+      },
+      {
+        "raw_included_index": 1739,
+        "source_key": "arxivetal:1133",
+        "title": "Self-Debiasing Large Language Models: Zero-Shot Recognition and Reduction of Stereotypes",
+        "identifiers": [
+          "arxiv:2402.01981",
+          "title:selfdebiasinglargelanguagemodelszeroshotrecognitionandreductionofstereotypes"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:12442",
+    "representative_title": "A Practical Method for Generating String Counterfactuals",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1531,
+        "source_key": "anthology_4:12442",
+        "title": "A Practical Method for Generating String Counterfactuals",
+        "identifiers": [
+          "acl:2025.findings-naacl.180",
+          "doi:10.18653/v1/2025.findings-naacl.180",
+          "title:apracticalmethodforgeneratingstringcounterfactuals"
+        ]
+      },
+      {
+        "raw_included_index": 1607,
+        "source_key": "arxivetal:114",
+        "title": "A Practical Method for Generating String Counterfactuals",
+        "identifiers": [
+          "arxiv:2402.11355",
+          "title:apracticalmethodforgeneratingstringcounterfactuals"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:12577",
+    "representative_title": "LLMs are Biased Teachers: EvaluatingLLMBias in Personalized Education",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1539,
+        "source_key": "anthology_4:12577",
+        "title": "LLMs are Biased Teachers: EvaluatingLLMBias in Personalized Education",
+        "identifiers": [
+          "acl:2025.findings-naacl.314",
+          "doi:10.18653/v1/2025.findings-naacl.314",
+          "title:llmsarebiasedteachersevaluatingllmbiasinpersonalizededucation"
+        ]
+      },
+      {
+        "raw_included_index": 1635,
+        "source_key": "arxivetal:255",
+        "title": "LLMs are Biased Teachers: Evaluating LLM Bias in Personalized Education",
+        "identifiers": [
+          "arxiv:2410.14012",
+          "title:llmsarebiasedteachersevaluatingllmbiasinpersonalizededucation"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:12952",
+    "representative_title": "LinguAIsts@DravidianLangTech 2025: AbusiveTamil andMalayalam Text targeting Women on Social Media",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1557,
+        "source_key": "anthology_4:12952",
+        "title": "LinguAIsts@DravidianLangTech 2025: AbusiveTamil andMalayalam Text targeting Women on Social Media",
+        "identifiers": [
+          "acl:2025.dravidianlangtech-1.51",
+          "doi:10.18653/v1/2025.dravidianlangtech-1.51",
+          "title:linguaistsdravidianlangtech2025abusivetamilandmalayalamtexttargetingwomenonsocialmedia"
+        ]
+      },
+      {
+        "raw_included_index": 1563,
+        "source_key": "anthology_4:13017",
+        "title": "LinguAIsts@DravidianLangTech 2025: AbusiveTamil andMalayalam Text targeting Women on Social Media",
+        "identifiers": [
+          "acl:2025.dravidianlangtech-1.116",
+          "doi:10.18653/v1/2025.dravidianlangtech-1.116",
+          "title:linguaistsdravidianlangtech2025abusivetamilandmalayalamtexttargetingwomenonsocialmedia"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:13239",
+    "representative_title": "BiasEdit: Debiasing Stereotyped Language Models via Model Editing",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1573,
+        "source_key": "anthology_4:13239",
+        "title": "BiasEdit: Debiasing Stereotyped Language Models via Model Editing",
+        "identifiers": [
+          "acl:2025.trustnlp-main.13",
+          "doi:10.18653/v1/2025.trustnlp-main.13",
+          "title:biaseditdebiasingstereotypedlanguagemodelsviamodelediting"
+        ]
+      },
+      {
+        "raw_included_index": 1737,
+        "source_key": "arxivetal:1131",
+        "title": "BiasEdit: Debiasing Stereotyped Language Models via Model Editing",
+        "identifiers": [
+          "arxiv:2503.08588",
+          "title:biaseditdebiasingstereotypedlanguagemodelsviamodelediting"
+        ]
+      }
+    ]
+  },
+  {
+    "representative_source_key": "anthology_4:13915",
+    "representative_title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+    "group_size": 2,
+    "members": [
+      {
+        "raw_included_index": 1590,
+        "source_key": "anthology_4:13915",
+        "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+        "identifiers": [
+          "acl:q18-1041",
+          "doi:10.1162/tacl_a_00041",
+          "title:datastatementsfornaturallanguageprocessingtowardmitigatingsystembiasandenablingbetterscience"
+        ]
+      },
+      {
+        "raw_included_index": 1611,
+        "source_key": "arxivetal:152",
+        "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+        "identifiers": [
+          "doi:10.1162/tacl_a_00041",
+          "title:datastatementsfornaturallanguageprocessingtowardmitigatingsystembiasandenablingbetterscience"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+FINAL DEMOGRAPHIC-AXIS ANALYSIS
+=======================================
+Eligible papers: 1710
+Specified demographic-bias claims: 1582
+Outside-focal-axis papers excluded from axis comparisons: 128
+
+MENTIONED
+Age: 783/1582 (49.5%); absent 799 (50.5%)
+Race/ethnicity: 1213/1582 (76.7%); absent 369 (23.3%)
+Gender/sex: 1512/1582 (95.6%); absent 70 (4.4%)
+Cochran's Q(2)=881.56, p=3.738e-192
+Age vs Race/ethnicity: first-only=102, second-only=532, exact p=4.332e-71, Holm p=4.332e-71
+Age vs Gender/sex: first-only=24, second-only=753, exact p=6.86e-189, Holm p=1.372e-188
+
+TESTED
+Age: 311/1582 (19.7%); absent 1271 (80.3%)
+Race/ethnicity: 618/1582 (39.1%); absent 964 (60.9%)
+Gender/sex: 1125/1582 (71.1%); absent 457 (28.9%)
+Cochran's Q(2)=1015.93, p=2.48e-221
+Age vs Race/ethnicity: first-only=86, second-only=393, exact p=6.425e-48, Holm p=6.425e-48
+Age vs Gender/sex: first-only=19, second-only=833, exact p=2.182e-218, Holm p=4.365e-218

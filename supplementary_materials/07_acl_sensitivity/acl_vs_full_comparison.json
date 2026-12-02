@@ -1,0 +1,50 @@
+{
+  "full_corpus_n": 1710,
+  "full_axis_denominator": 1582,
+  "acl_corpus_n": 1557,
+  "acl_axis_denominator": 1431,
+  "non_acl_corpus_n": 153,
+  "axis_comparison": [
+    {
+      "axis": "age",
+      "label": "Age",
+      "full_mention_percent": 49.49431099873578,
+      "acl_mention_percent": 48.0083857442348,
+      "mention_difference_pp": -1.4859252545009767,
+      "full_tested_percent": 19.65865992414665,
+      "acl_tested_percent": 18.3088749126485,
+      "tested_difference_pp": -1.3497850114981524
+    },
+    {
+      "axis": "race_ethnicity",
+      "label": "Race/ethnicity",
+      "full_mention_percent": 76.67509481668773,
+      "acl_mention_percent": 75.40181691125088,
+      "mention_difference_pp": -1.2732779054368564,
+      "full_tested_percent": 39.06447534766119,
+      "acl_tested_percent": 37.17679944095038,
+      "tested_difference_pp": -1.887675906710804
+    },
+    {
+      "axis": "gender_sex",
+      "label": "Gender/sex",
+      "full_mention_percent": 95.57522123893806,
+      "acl_mention_percent": 95.10831586303284,
+      "mention_difference_pp": -0.4669053759052133,
+      "full_tested_percent": 71.11251580278129,
+      "acl_tested_percent": 69.74143955276031,
+      "tested_difference_pp": -1.3710762500209768
+    }
+  ],
+  "gaps": {
+    "mention_age_vs_race_full_pp": 27.180783817951955,
+    "mention_age_vs_race_acl_pp": 27.393431167016075,
+    "mention_age_vs_gender_full_pp": 46.08091024020228,
+    "mention_age_vs_gender_acl_pp": 47.09993011879804,
+    "tested_age_vs_race_full_pp": 19.405815423514536,
+    "tested_age_vs_race_acl_pp": 18.867924528301884,
+    "tested_age_vs_gender_full_pp": 51.45385587863464,
+    "tested_age_vs_gender_acl_pp": 51.43256464011181
+  },
+  "interpretation": "The ACL Anthology-only analysis preserves the ordering and nearly the same age-versus-race and age-versus-gender gaps as the complete corpus. The headline result is therefore not attributable to the non-ACL sources."
+}

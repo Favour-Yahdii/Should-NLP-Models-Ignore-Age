@@ -1,0 +1,36 @@
+{
+  "total_raw_screening_records": 58604,
+  "final_raw_decisions": {
+    "exclude": 56765,
+    "include": 1839
+  },
+  "full_text_unique_records": 166,
+  "full_text_model_decisions_before_metadata_resolution": {
+    "include": 147,
+    "exclude": 17,
+    "maybe": 2
+  },
+  "full_text_final_decisions": {
+    "include": 149,
+    "exclude": 17
+  },
+  "official_metadata_resolutions": 2,
+  "post_screening_bibliographic_exclusions": 1,
+  "post_extraction_human_eligibility_adjudications": 22,
+  "post_extraction_human_eligibility_decisions": {
+    "exclude": 20,
+    "include": 2
+  },
+  "remaining_maybes": 0,
+  "raw_records_updated_from_full_text": 172,
+  "included_raw_records": 1839,
+  "included_deduplicated_records": 1755,
+  "included_duplicate_records_removed": 84,
+  "included_duplicate_groups": 83,
+  "included_duplicate_group_sizes": {
+    "2": 82,
+    "3": 1
+  },
+  "excluded_raw_records": 56765,
+  "deduplication_method": "Union of exact normalized DOI, ACL Anthology ID, arXiv ID, or case/punctuation/spacing-insensitive exact title."
+}
