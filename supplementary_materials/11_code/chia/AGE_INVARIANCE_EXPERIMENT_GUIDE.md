@@ -23,32 +23,7 @@ The experiment does **not** estimate real-world recruitment accuracy or clinical
 
 The primary comparison is **original versus INLP**. The rank-matched controls show whether any decline is specifically associated with removing age directions rather than merely reducing representation rank.
 
-## 3. Files
-
-```text
-clin_eligibility/
-├── AGE_INVARIANCE_EXPERIMENT_GUIDE.md
-├── requirements_age_invariance.txt
-├── run_chia_experiment_hpc.sh
-├── data/chia_hf_repo/extracted/with_scope/
-├── scripts/
-│   ├── chia_age_utils.py
-│   ├── model_utils.py
-│   ├── 01_audit_chia_age_rules.py
-│   ├── 02_summarise_age_rule_validation.py
-│   ├── 03_build_eligibility_dataset.py
-│   ├── 04_train_eligibility_encoder.py
-│   ├── 05_extract_representations.py
-│   ├── 06_run_inlp_experiment.py
-│   └── 07_analyse_inlp_results.py
-└── outputs/
-```
-
-Run commands from `clin_eligibility` unless stated otherwise.
-
-## 4. Environment
-
-### M5 Mac
+## 3. Environment
 
 ```bash
 cd "[LOCAL_PATH_REMOVED]"
@@ -56,26 +31,7 @@ source /opt/miniconda3/bin/activate reason
 python -m pip install -r requirements_age_invariance.txt
 ```
 
-Check acceleration:
-
-```bash
-python - <<'PY'
-import torch
-print("PyTorch:", torch.__version__)
-print("MPS available:", torch.backends.mps.is_available())
-PY
-```
-
-### HPC
-
-Reuse the existing environment rather than creating a virtual environment inside a batch job:
-
-```bash
-source [LOCAL_PATH_REMOVED]
-python -m pip install -r requirements_age_invariance.txt
-```
-
-## 5. Automated age-rule audit
+## 4. Automated age-rule audit
 
 Run:
 
@@ -85,26 +41,8 @@ python scripts/01_audit_chia_age_rules.py
 
 The script reads every paired Chia `.txt` and `.ann` file, uses linked Chia annotations where available, searches for explicit participant-age expressions in years, converts supported expressions into bounds, flags ambiguous expressions and draws a stratified random sample of 50 parsed rules.
 
-Current provisional audit totals are:
 
-- 2,000 source text files;
-- 873 candidate age-related lines;
-- 389 automatically parsed year-based rules after parser refinement;
-- 370 unique trials among revised parsed rules;
-- 437 ambiguous expressions retained but excluded by default;
-- 47 expressions in months, weeks or days excluded from the years-only primary experiment.
-
-Regenerate these figures after parser changes or manual corrections.
-
-Outputs:
-
-```text
-outputs/01_age_rule_audit_v2/chia_age_rule_audit.csv
-outputs/01_age_rule_audit_v2/chia_age_rule_validation.xlsx
-outputs/01_age_rule_audit_v2/audit_summary.json
-```
-
-## 6. Manual validation codebook
+## 5. Manual validation codebook
 
 Open `outputs/01_age_rule_audit_v2/chia_age_rule_validation.xlsx` and complete the `validation_sample` sheet. This is the independent validation sample for the refined parser. The initial sample obtained 41/50 correct and was used only to identify and correct parser failure patterns; it is not the final reported validation.
 
