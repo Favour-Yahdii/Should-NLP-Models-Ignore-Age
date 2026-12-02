@@ -2,10 +2,18 @@
 
 ## Project-authored code and tables
 
-No blanket open-source or open-data licence is asserted by this archive.
-Unless and until the authors add a licence, reuse of project-authored code,
-tables and annotations requires permission from the corresponding author,
-apart from uses otherwise allowed by law.
+Project-authored software and analysis scripts are licensed under the
+MIT License. 
+
+Project-authored annotations, coding decisions, tables, documentation,
+and derived data files are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). 
+
+These licences apply only to materials for which the project authors
+hold the necessary rights. Third-party article text, abstracts,
+bibliographic records, datasets, and other source materials remain
+subject to their original licences and terms. Copyrighted article PDFs
+and extracted full texts are not redistributed.
 
 ## CHIA-derived material
 
